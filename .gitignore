@@ -1,0 +1,9 @@
+# ignore contents of output folders in all directories, but not the folders themselves
+**/output/*
+!**/output/.gitkeep
+
+# ignore node modules
+node_modules
+
+# ignore ds store files
+.DS_Store
