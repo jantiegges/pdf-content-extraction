@@ -198,8 +198,6 @@ def main(args):
         stop_token_ids=stop_token_ids,
     )
 
-    assert args.num_prompts > 0
-
     # Iterate over all folders
     if not os.path.isdir(args.input_path):
         print(f"The provided path '{args.input_path}' is not a valid directory.")
@@ -216,13 +214,13 @@ def main(args):
             all_image_names = []
 
             # Iterate over all jpgs
-            for file_name in sorted(os.listdir(args.input_path)):
+            for file_name in sorted(os.listdir(folder_path)):
 
                 if file_name.lower().endswith(".jpg"):
 
                     all_image_names.append(file_name)
 
-                    image_path: str = os.path.join(args.input_path, file_name)
+                    image_path: str = os.path.join(folder_path, file_name)
 
                     try:
                         img = Image.open(image_path).convert("RGB")
@@ -263,11 +261,11 @@ def main(args):
             )
 
             # Write to Excel file
-            excel_filename = image_path + "/output_" + args.model_type + ".xlsx"
+            excel_filename = folder_path + "/output_" + args.model_type + ".xlsx"
             df.to_excel(excel_filename, index=False, header=True)
 
             # Write Markdown files
-            markdown_path = os.path.join(image_path, "markdowns")
+            markdown_path = os.path.join(folder_path, "markdowns")
             os.makedirs(markdown_path, exist_ok=True)
 
             for index, entry in enumerate(all_responses):
