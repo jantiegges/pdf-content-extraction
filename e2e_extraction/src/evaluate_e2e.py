@@ -93,6 +93,7 @@ def run_llava_onevision72(questions: list[str], modality: str):
     llm = LLM(
         model=model_folderpath + "/llava-onevision_72B",
         max_model_len=16384,
+        tensor_parallel_size=2,
         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
     )
     stop_token_ids = None
@@ -149,6 +150,7 @@ def run_qwen2_5_vl(questions: list[str], modality: str):
             "max_pixels": 1280 * 28 * 28,
             "fps": 1,
         },
+        tensor_parallel_size=2,
         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
     )
 
@@ -315,12 +317,6 @@ if __name__ == "__main__":
         "--max-tokens",
         type=int,
         default=500,
-        required=False,
-    )
-    parser.add_argument(
-        "--tensor-parallelism",
-        type=int,
-        default=1,
         required=False,
     )
     parser.add_argument(
