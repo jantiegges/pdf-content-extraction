@@ -1,7 +1,36 @@
 #!/bin/bash
-python aux.py --model-type "molmo" --image-path "./tmp_attention" --prompt "Please summarize this image. Also capture mathmatical formulas if present. If images are present, enumerate them. Output everything in markdown format. Do it very carefully and make no mistakes."
-python aux.py --model-type "molmo" --image-path "./tmp_ecommerce" --prompt "Please summarize this image. Also capture mathmatical formulas if present. If images are present, enumerate them. Output everything in markdown format. Do it very carefully and make no mistakes."
-python aux.py --model-type "molmo" --image-path "./tmp_emotion" --prompt "Please summarize this image. Also capture mathmatical formulas if present. If images are present, enumerate them. Output everything in markdown format. Do it very carefully and make no mistakes."
-python aux.py --model-type "molmo" --image-path "./tmp_harvardecon" --prompt "Please summarize this image. Also capture mathmatical formulas if present. If images are present, enumerate them. Output everything in markdown format. Do it very carefully and make no mistakes."
-python aux.py --model-type "molmo" --image-path "./tmp_linearealgebra" --prompt "Please summarize this image. Also capture mathmatical formulas if present. If images are present, enumerate them. Output everything in markdown format. Do it very carefully and make no mistakes."
-python aux.py --model-type "molmo" --image-path "./tmp_rechnungslegung" --prompt "Please summarize this image. Also capture mathmatical formulas if present. If images are present, enumerate them. Output everything in markdown format. Do it very carefully and make no mistakes."
+python ../src/aux.py \
+--model-type "qwen2_vl_7B" \
+--input-path "../input" \
+--max-tokens 2048 \
+--prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
+
+python ../src/aux.py \
+--model-type "llava-onevision_8B" \
+--input-path "../input" \
+--max-tokens 2048 \
+--prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
+
+# python ../src/aux.py \
+# --model-type "deepseek_vl_v2_16B" \
+# --input-path "../input" \
+# --max-tokens 2048 \
+# --prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
+
+# python ../src/aux.py \
+# --model-type "InternVL2_5_38B" \
+# --input-path "../input" \
+# --max-tokens 2048 \
+# --prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
+
+# python ../src/aux.py \
+# --model-type "qwen2_5_vl_72B" \
+# --input-path "../input" \
+# --max-tokens 2048 \
+# --prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
+
+# python ../src/aux.py \
+# --model-type "llava-onevision72_72B" \
+# --input-path "../input" \
+# --max-tokens 2048 \
+# --prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
