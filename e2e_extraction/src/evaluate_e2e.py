@@ -265,7 +265,7 @@ def main(args):
             df.to_excel(excel_filename, index=False, header=True)
 
             # Write Markdown files
-            markdown_path = os.path.join(folder_path, "markdowns")
+            markdown_path = os.path.join(folder_path, "markdowns" + args.model_type)
             os.makedirs(markdown_path, exist_ok=True)
 
             for index, entry in enumerate(all_responses):
