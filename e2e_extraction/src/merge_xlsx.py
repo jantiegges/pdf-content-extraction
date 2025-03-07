@@ -16,7 +16,7 @@ for folder_name in os.listdir(toplvl_folder_path):
         xlsx_files = [f for f in os.listdir(folder_path) if f.endswith(".xlsx")]
 
         if len(xlsx_files) < 1:
-            print("No .xlsx files found in the specified folder.")
+            print("No .xlsx files found in " + folder_path + ".")
         else:
             # Load the first file as the base
             base_file = os.path.join(folder_path, xlsx_files[0])
