@@ -24,8 +24,14 @@ pip install vllm pandas openpyxl timm
 
 ## 📥 Download models
 
-use scripts/download_model.sh for model download
+use 
+```
+scripts/download_model.sh 
+```
 
 ## 🚀 Run evaluation
 
-use scripts/run_evaluation.sh for test data inference
+use 
+```
+scripts/run_evaluation.sh
+```
