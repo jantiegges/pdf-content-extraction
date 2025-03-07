@@ -14,10 +14,6 @@ python ../src/download_model.py --model-name llava-hf/llava-onevision-qwen2-7b-o
 --local-model-name llava-onevision_8B \
 --save-path ../models
 
-python ../src/download_model.py --model-name llava-hf/llava-onevision-qwen2-72b-ov-hf \
---local-model-name llava-onevision \
---save-path ../models
-
 python ../src/download_model.py --model-name Qwen/Qwen2.5-VL-7B-Instruct \
 --local-model-name qwen_vl2_5_7B \
 --save-path ../models

@@ -35,3 +35,31 @@ use
 ```
 scripts/run_evaluation.sh
 ```
+
+## Evaluation Results
+
+Results of the evaluation are stored together with the input images in the input folder.
+The .xlsx contains all generated texts of the corresponding model(s) - the markdown folder contains the generated text for the respective input image.
+
+Model selection based on:
+https://huggingface.co/spaces/opencompass/MMBench
+
+So far evaluated models are:
+
+- 7B: qwen2_vl
+https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct
+
+- 7B: llava-onevision
+https://huggingface.co/llava-hf/llava-onevision-qwen2-7b-ov-hf
+ 
+- 16B: deepseek_vl_v2
+https://huggingface.co/deepseek-ai/deepseek-vl2-small
+
+- 38B: InternVL2_5
+https://huggingface.co/OpenGVLab/InternVL2_5-38B
+
+- 72B: qwen2_5_vl
+https://huggingface.co/Qwen/Qwen2.5-VL-72B-Instruct
+
+- 72B: llava-onevision
+https://huggingface.co/llava-hf/llava-onevision-qwen2-72b-ov-hf
