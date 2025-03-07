@@ -35,11 +35,12 @@ use
 ```
 scripts/run_evaluation.sh
 ```
+run `src/merge_xlsx.py` to merge all model-specific .xlsx files into one after a finished evaluation run.
 
 ## Evaluation Results
 
 Results of the evaluation are stored together with the input images in the `input` folder.
-The `.xlsx` files contain all generated texts of the corresponding model(s) for all inputs - the `markdowns_*` folders contain the generated texts for the respective input image. Use `src/merge_xlsx.py` to merge all .xlsx files into one after a finished evaluation run.
+The `.xlsx` files contain all generated texts of the corresponding model(s) for all inputs - the `markdowns_*` folders contain the generated texts for the respective input image.
 
 Model selection based on:
 https://huggingface.co/spaces/opencompass/MMBench
