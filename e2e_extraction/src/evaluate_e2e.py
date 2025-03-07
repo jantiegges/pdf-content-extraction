@@ -30,10 +30,40 @@ def run_deepseek_vl2(questions: list[str], modality: str):
 
 
 # InternVL InternVL2.5-38B
-def run_internvl(questions: list[str], modality: str):
+def run_internvl38(questions: list[str], modality: str):
     assert modality == "image"
 
-    model_name = model_folderpath + "/intern_vl2_5"
+    model_name = model_folderpath + "/intern_vl2_5_38B"
+
+    llm = LLM(
+        model=model_name,
+        trust_remote_code=True,
+        max_model_len=4096,
+        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+    )
+
+    tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
+    messages = [
+        [{"role": "user", "content": f"<image>\n{question}"}] for question in questions
+    ]
+    prompts = tokenizer.apply_chat_template(
+        messages, tokenize=False, add_generation_prompt=True
+    )
+
+    # Stop tokens for InternVL
+    # models variants may have different stop tokens
+    # please refer to the model card for the correct "stop words":
+    # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
+    stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
+    stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
+    return llm, prompts, stop_token_ids
+
+
+# InternVL InternVL2.5-8B
+def run_internvl8(questions: list[str], modality: str):
+    assert modality == "image"
+
+    model_name = model_folderpath + "/intern_vl2_5_8B"
 
     llm = LLM(
         model=model_name,
@@ -173,7 +203,8 @@ model_map = {
     "qwen2_vl_7B": run_qwen2_vl,  # 7B
     "llava-onevision_8B": run_llava_onevision8,  # 8B
     "deepseek_vl_v2_16B": run_deepseek_vl2,  # 16B
-    "InternVL2_5_38B": run_internvl,  # 38B
+    "InternVL2_5_38B": run_internvl38,  # 38B
+    "InternVL2_5_8B": run_internvl8,  # 8B
     "qwen2_5_vl_72B": run_qwen2_5_vl,  # 72B
     "llava-onevision72_72B": run_llava_onevision72,  # 72B
 }

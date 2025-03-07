@@ -1,0 +1,3 @@
+# Entry 42
+
+ “The American black bear (Ursus americanus) is a large mammal native to North America. It is the continent's largest land carnivore and the third largest overall after the polar bear and the giant panda. The American black bear is a omnivore, feeding on a variety of foods including plants, berries, nuts, insects, and small mammals. It is an excellent climber and swimmer, and its range includes forests, swamps, and mountains. The American black bear is listed as vulnerable by the International Union for Conservation of Nature (IUCN) due to habitat loss and hunting.”

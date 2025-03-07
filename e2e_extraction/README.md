@@ -51,6 +51,9 @@ https://huggingface.co/Qwen/Qwen2.5-VL-7B-Instruct
 
 - 7B: llava-onevision
 https://huggingface.co/llava-hf/llava-onevision-qwen2-7b-ov-hf
+
+- 8B: InternVL2_5
+https://huggingface.co/OpenGVLab/InternVL2_5-8B
  
 - 16B: deepseek_vl_v2
 https://huggingface.co/deepseek-ai/deepseek-vl2-small

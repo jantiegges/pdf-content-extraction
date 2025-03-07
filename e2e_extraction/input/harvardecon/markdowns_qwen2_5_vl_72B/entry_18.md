@@ -1,0 +1,5 @@
+# Entry 18
+
+[image: A graph showing the intersection of supply and demand curves, labeled as "Market equilibrium" at point (P*, Q*). The supply curve is labeled as S(p) and the demand curve as D(p).]
+
+The image depicts a standard supply and demand graph. The x-axis represents quantity (Q) and the y-axis represents price (P). The supply curve, labeled as \( S(p) \), is upward sloping, indicating that as the price increases, the quantity supplied increases. The demand curve, labeled as \( D(p) \), is downward sloping, indicating that as the price increases, the quantity demanded decreases. The point where the supply and demand curves intersect is labeled as "Market equilibrium" and is denoted by the coordinates \( (P^*, Q^*) \). This point represents the equilibrium price and quantity in the market where the quantity supplied equals the quantity demanded.

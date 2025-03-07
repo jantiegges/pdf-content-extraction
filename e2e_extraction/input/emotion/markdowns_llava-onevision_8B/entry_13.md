@@ -1,0 +1,271 @@
+# Entry 13
+
+```markdown
+# Handlungssysteme Wirkung
+
+## aus evolutionsorientierter Sicht: Motivation eins Verhaltens auch eine Einstellung in die biologische Notwendigkeit
+
+- Exploriere
+  - Ermittlung, Hinfahrt
+  - Überprüfung
+- Orientierung
+  - Überprüfung
+  - Überprüfung
+- Angemessenheit
+  - Überprüfung
+  - Überprüfung
+- Reizereignis
+  - Verwirklichung
+  - Verwirklichung
+- Unangemessenheit
+  - Verwirklichung
+  - Verwirklichung
+- Vermeidung
+  - Verwirklichung
+  - Verwirklichung
+- Kampf
+  - Verwirklichung
+  - Verwirklichung
+- Fühlen
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Vermeidung
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung
+- Erschrecken
+  - Verwirklichung
+  - Verwirklichung

@@ -1,0 +1,3 @@
+# Entry 10
+
+The image is a graph showing a demand curve labeled as \( D(p) \). The x-axis represents quantity \( Q \), and the y-axis represents price \( P \). The demand curve is downward sloping, indicating that as the price increases, the quantity demanded decreases. The point \( P^* \) on the y-axis represents the equilibrium price, and the point \( Q^* \) on the x-axis represents the equilibrium quantity. The area above the demand curve and below the equilibrium price \( P^* \) is labeled as "Consumer surplus," indicating the total benefit consumers receive from the purchase at the equilibrium price.
