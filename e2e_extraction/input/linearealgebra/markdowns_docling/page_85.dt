@@ -1,0 +1,19 @@
+ 
+<code><loc_0><loc_0><loc_500><loc_500><_FORTRAN_> Determineanten
+Determinante und Rang
+
+Kombiniert man die letzten beiden Punkte mit den Kenntnissen über den Endzu-
+stand der Matrix ä Beim Gauß-Algorithmus, so ergibt sich weiterhin:
+	· Ist rang(A) = n , so ist det(A) ̸= 0.
+	· Ist rang(A) < n , so ist det(A) = 0.
+	Dabei ist natürlich immer A ∈ K n × n anzusetzen.
+	Das bedeutet wiederum, dass man die eindeutige Lösbarkeit eines linearen Glei-
+chungssystems leicht mit der Determinante verifizieren kann.
+
+	Bestimmen Sie alle α ∈ R , für die das LGS A x = b mit
+			[	α		0		0	]
+			A =	0		2 α	1	]
+			0		1	1	]
+	und beliebigem ˜ b ∈ R 3 eine eindeutige Lösung besitzt
+
+Oliver Ernst (Numerische Mathematik)	Mathematik I	Winteremserme 2015/16	181 / 303</code>

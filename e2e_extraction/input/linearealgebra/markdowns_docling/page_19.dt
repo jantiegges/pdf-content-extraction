@@ -1,0 +1,15 @@
+ <doctag><section_header_level_1><loc_11><loc_16><loc_112><loc_41>Vektorraume</section_header_level_1>
+<text><loc_11><loc_47><loc_180><loc_64>Linearkombinationen, lineare Hülle</text>
+<text><loc_11><loc_90><loc_486><loc_134>Die lineare Hülle span(X) ist also gerade die Menge aller Linearkombinationen von Vektoren aus X .</text>
+<unordered_list><list_item><loc_29><loc_171><loc_193><loc_194>· span{v} = { λ v : λ ∈ K } ,</list_item>
+<list_item><loc_29><loc_199><loc_262><loc_222>· span{v, w} = { λ v + µ w : λ , µ ∈ K }</list_item>
+<list_item><loc_29><loc_227><loc_134><loc_250>· Für V =$_{R}$ 3 gilt</list_item>
+</unordered_list>
+<formula><loc_129><loc_264><loc_397><loc_328>\begin{array} { l } { { \left ( \left \{ \begin{array} { l } { 1 } \\ { 0 } \end{array} \right ) \left \{ \begin{array} { l } { 0 } \\ { 0 } \end{array} \right ) \right \} } } = \{ x \in \mathbb { R } ^ { 3 } \, \colon x _ { 3 } = 0 \}, } } \\ { { \left ( \begin{array} { l } { 1 } \\ { 0 } \end{array} \right ) \left \{ \begin{array} { l } { 0 } \\ { 0 } \end{array} \right ) \right \} } } \end{array}</formula>
+<text><loc_40><loc_352><loc_98><loc_371>aber auch</text>
+<formula><loc_113><loc_384><loc_413><loc_448>\begin{array} { l } { { \left ( \left \{ \begin{array} { l } { 1 } \\ { 0 } \end{array} \right ) \left \{ \begin{array} { l } { 0 } \\ { 0 } \end{array} \right ) \right \} } } = \{ x \in \mathbb { R } ^ { 3 } \, \colon x _ { 3 } = 0 \}. } } \\ { { \left ( \begin{array} { l } { 1 } \\ { 0 } \end{array} \right ) \left \{ \begin{array} { l } { 0 } \\ { 0 } \end{array} \right ) \right \} } } \end{array}</formula>
+<text><loc_12><loc_489><loc_151><loc_499>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_224><loc_489><loc_270><loc_499>Mathematik I</text>
+<text><loc_348><loc_489><loc_436><loc_499>Winterseermester 2015/16</text>
+<text><loc_461><loc_489><loc_493><loc_499>115 / 303</text>
+</doctag>

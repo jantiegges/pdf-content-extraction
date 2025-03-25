@@ -1,0 +1,7 @@
+ 
+<code><loc_25><loc_95><loc_480><loc_375>· Wegen (3.5) und Satz 3.22, Punkt 2, lässt sich eine Determinante auch nach der i-ten Zeile entwickeln: det(A) = n a$_{i,j}$( - 1) i + j det(A$_{i,j}$) Elementare Zeilen- und Spaltenumformungen wie im Gauß- Algorithmus können die Determinante der Koeffizientenmatrix ändern. Die Eigenschaft, gleich oder ungleich Null zu sein, bleibt dabei aber immer erhalten. · Die Determinante einer Dreiecksmatrix ist genau dann Null, wenn für eines der Diagonalelemente a$_{i,i}$ = 0 gilt.</code>
+<text><loc_15><loc_488><loc_151><loc_498>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_226><loc_488><loc_273><loc_498>Mathematik I</text>
+<text><loc_349><loc_488><loc_436><loc_498>Wintersemester 2015/16</text>
+<text><loc_463><loc_488><loc_493><loc_498>180 / 303</text>
+</doctag>

@@ -1,0 +1,13 @@
+ <doctag><section_header_level_1><loc_14><loc_16><loc_127><loc_40>Determinanten</section_header_level_1>
+<section_header_level_1><loc_14><loc_48><loc_147><loc_64>Geometrische Interpretation</section_header_level_1>
+<text><loc_14><loc_93><loc_485><loc_140>Sei A ∈ R n × n und vol( S ) das n -dimensionale Volumen* einer geeigneten** Punkt- menge S . Dann ist das Volumen des Bildes f ( S ) unter f ( x ) = A x gegeben durch</text>
+<formula><loc_163><loc_158><loc_337><loc_180>v o l ( f ( S ) ) = | \det ( A ) | \cdot v o l ( S ) \,.</formula>
+<text><loc_14><loc_197><loc_487><loc_242>Determinanten können also als Flächen- oder Volumenverzerrungsfaktor interpre- tert werden:</text>
+<picture><loc_94><loc_251><loc_406><loc_402></picture>
+<text><loc_14><loc_427><loc_295><loc_444>* in 2D ist das eine Fläche, in 3D das gewohnte Volumen</text>
+<text><loc_14><loc_445><loc_487><loc_480>** "Geignet" lässt sich im Rahmen der Maßtheorie sauber definieren. Gängige geometrische Ob- jekte machen i. d. R. kein Probleme.</text>
+<text><loc_14><loc_489><loc_151><loc_498>Oliver Ernst ( Numerische Mathematik )</text>
+<text><loc_227><loc_489><loc_272><loc_498>Mathematik I</text>
+<text><loc_349><loc_489><loc_436><loc_498>Winterseermester 2015/16</text>
+<text><loc_461><loc_489><loc_493><loc_498>182 / 303</text>
+</doctag>

@@ -1,0 +1,13 @@
+ <doctag><section_header_level_1><loc_11><loc_16><loc_219><loc_42>Lineare Gleichungssysteme</section_header_level_1>
+<section_header_level_1><loc_11><loc_47><loc_136><loc_64>Gauß-Jordan-Algorithmus</section_header_level_1>
+<text><loc_11><loc_90><loc_486><loc_135>Beim Gauß-Jordan-Algorithmus wird das LGS A x = ¯ b , A ∈$_{K}$ m × n , ebenfalls in ein ¯ aquivalentes System mit Trapezform überführt.</text>
+<text><loc_11><loc_144><loc_486><loc_193>Allerdings führt man die Umformungen noch weiter und erzeugt schließlich eine Matrix [ ¯ A | ¯ b ] , in der ¯ A folgende Blockstruktur besitzt:</text>
+<formula><loc_115><loc_208><loc_486><loc_316>\widetilde { A } = [ I _ { r } \, R ] = \begin{bmatrix} 1 & 0 & \dots & 0 & * & \dots & * \\ 0 & 1 & \dots & 0 & * & \dots & * \\ \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\ 0 & 0 & \dots & 1 & * & \dots & * \end{bmatrix}</formula>
+<text><loc_11><loc_324><loc_486><loc_371>Dabei ist I$_{r}$ die r -dimensionale Einheitsmatrix und R ∈$_{K}$ r × ( n - r ) eine beliebige Restmatrix, die auch entfallen kann</text>
+<text><loc_11><loc_386><loc_486><loc_406>Wir wollen hier nur den Fall betrachten, dass A ¯ x = ¯ b eindeutig lösbar ist ( r = n ) .</text>
+<text><loc_11><loc_414><loc_486><loc_463>Das Gleichungssystem wird dann in ein äquivalentes System I$_{n}$ ¯ x = ¯ b überführt, dessen Lösung ¯ x = ¯ b direkt abgelesen werden kann.</text>
+<text><loc_11><loc_489><loc_150><loc_498>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_227><loc_489><loc_271><loc_498>Mathematik I</text>
+<text><loc_348><loc_489><loc_438><loc_498>Wintererersemester 2015/16</text>
+<text><loc_461><loc_489><loc_493><loc_498>165 / 303</text>
+</doctag>

@@ -34,6 +34,10 @@
 # --local-model-name deepseek_r1 \
 # --save-path ../models
 
-python ../src/download_model.py --model-name unsloth/DeepSeek-R1-BF16 \
---local-model-name unslr1 \
+# python ../src/download_model.py --model-name unsloth/DeepSeek-R1-BF16 \
+# --local-model-name unslr1 \
+# --save-path ../models
+
+python ../src/download_model.py --model-name ds4sd/SmolDocling-256M-preview \
+--local-model-name SmolDocling256Mpreview \
 --save-path ../models

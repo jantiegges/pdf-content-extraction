@@ -1,0 +1,14 @@
+ <doctag><section_header_level_1><loc_12><loc_16><loc_182><loc_42>Invertierbare Matrizen</section_header_level_1>
+<section_header_level_1><loc_12><loc_48><loc_131><loc_65>Berechnung der Inversen</section_header_level_1>
+<text><loc_12><loc_92><loc_486><loc_134>Im allgemeinen Fall muss man die Matrixgleichung AX = I n lösen, oder eben sämtliche LGSe</text>
+<formula><loc_177><loc_135><loc_322><loc_158>A \vec { x } = \vec { e } _ { i } \ \ ( i = 1, \dots, n ).</formula>
+<text><loc_12><loc_168><loc_496><loc_209>Für diese Aufgabe bietet sich der auf Folie 165 ff behandelte Gauß-Jordan-Algorithmus an.</text>
+<formula><loc_220><loc_204><loc_282><loc_277>\frac { A } { \colon } \frac { I _ { n } } { \colon } \quad \quad \quad</formula>
+<formula><loc_220><loc_274><loc_282><loc_289>I _ { n } \ A ^ { - 1 }</formula>
+<text><loc_12><loc_320><loc_192><loc_342>Man berehne die Inversen von</text>
+<formula><loc_116><loc_354><loc_383><loc_414>A = \left [ \begin{array} { c c c c } 1 & 2 3 \\ 0 & 4 2 \end{array} \right ] \ \underset { 3 } { \overset { 1 } { \int } } \ \frac { 2 } { 4 } \ 3 \ 0 \ \cdot</formula>
+<text><loc_12><loc_489><loc_151><loc_499>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_227><loc_489><loc_271><loc_499>Mathematik I</text>
+<text><loc_349><loc_489><loc_436><loc_499>Wintersemerste 2015/16</text>
+<text><loc_464><loc_489><loc_493><loc_499>186 / 303</text>
+</doctag>

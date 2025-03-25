@@ -1,0 +1,7 @@
+ <doctag><section_header_level_1><loc_11><loc_14><loc_200><loc_37>Transformers in Practice</section_header_level_1>
+<text><loc_38><loc_94><loc_462><loc_152>Tokenization As a first step, input sequences are tokenized into a set of basic elements that are part of the vocabulary and for which an embedding is computed.</text>
+<picture><loc_82><loc_160><loc_417><loc_338></picture>
+<text><loc_38><loc_353><loc_462><loc_410>Note: A [CLS] token is added at the beginning of each sentence and a [SEP] token is added at the end respectively. The output representation of the [CLS] token is typically used as the input to the readout/classification layer.</text>
+<picture><loc_7><loc_465><loc_66><loc_495></picture>
+<page_footer><loc_470><loc_483><loc_496><loc_497>18/28</page_footer>
+</doctag>

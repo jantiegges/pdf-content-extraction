@@ -1,0 +1,7 @@
+ <doctag><section_header_level_1><loc_94><loc_41><loc_412><loc_62>MARGINAL RATE OF SUBSTITUTION</section_header_level_1>
+<text><loc_7><loc_102><loc_487><loc_218>Marginal rate of substitution (MRS): The MRS is equal to (minus) the slope of the indifference curve, the rate at which the consumer will trade the good on the vertical axis for the good on the horizontal axis. Marginal rate of substitution between good 1 and good 2 is:</text>
+<formula><loc_201><loc_235><loc_298><loc_288>M R S _ { 1, 2 } = \frac { M U _ { 1 } } { M U _ { 2 } }</formula>
+<text><loc_7><loc_305><loc_467><loc_349>Individual is indifferent between 1 unit of good 1 and MRS 1,2 units of good 2.</text>
+<text><loc_7><loc_374><loc_70><loc_396>Example:</text>
+<formula><loc_127><loc_399><loc_376><loc_440>u ( X _ { 1 }, X _ { 2 } ) = \sqrt { X _ { 1 } \cdot X _ { 2 } } \Rightarrow M R S _ { 1, 2 } = \frac { X _ { 2 } } { X _ { 1 } }</formula>
+</doctag>

@@ -1,0 +1,11 @@
+ <doctag><section_header_level_1><loc_18><loc_37><loc_332><loc_64>Bilanzierung von Pensionsplänen abhängig von Plantyp</section_header_level_1>
+<section_header_level_1><loc_18><loc_95><loc_160><loc_113>· Defined Contribution Plans</section_header_level_1>
+<unordered_list><list_item><loc_37><loc_121><loc_280><loc_140>-Zuführung wird sofort als Aufwand verrechnet.</list_item>
+<list_item><loc_37><loc_146><loc_333><loc_165>-Minder-/Mehrzahlungen werden passiviert bzw. aktiviert.</list_item>
+<list_item><loc_37><loc_172><loc_438><loc_215>-Bei eventueller Mindestgarantie/Subsidiähraftung unterstellt das ASB generell Defined Benefit Plans.</list_item>
+<list_item><loc_18><loc_244><loc_288><loc_264>· Defined Benefit Plans (Projected Unit Credit Method)</list_item>
+<list_item><loc_37><loc_271><loc_458><loc_314>-Berechnung des versicherungsmathematischen Barwerts für die gesamte, künftige Pensionsleistung</list_item>
+<list_item><loc_54><loc_320><loc_294><loc_340>→ Barwert der Defined Benefit Obligation (DBO)</list_item>
+<list_item><loc_37><loc_347><loc_407><loc_409>-Marktbezogene Neufestsetzung der Bewertungsannahmen zu jedem Bewertungsgstichtag, insb. Berücksichtigung der erwarteten Gehalts- und Rentensteigerungen.</list_item>
+</unordered_list>
+</doctag>

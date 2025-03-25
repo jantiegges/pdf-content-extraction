@@ -12,7 +12,8 @@ MODEL_NAME = "/p/scratch/westai0039/dny/pdf-content_extraction/e2e_extraction/mo
 NUM_NODES = 4  # Adjust based on available nodes
 GPUS_PER_NODE = 4  # Adjust based on available GPUs per node
 PORT = 8000  # Port for OpenAI API compatibility
-HEAD_NODE_IP = "10.11.185.140"  # Will be dynamically determined
+RAYPORT = 6379  # 20156
+HEAD_NODE_IP = "10.11.185.145"  # Will be dynamically determined
 HEAD_CHECK_INTERVAL = 5  # Seconds between checks for the Head Node
 MAX_WAIT_TIME = 60  # Max time (seconds) a Worker Node waits for the Head Node to start
 
@@ -31,7 +32,7 @@ def is_head_node() -> bool:
 
     global HEAD_NODE_IP
 
-    if socket.gethostname() == "jrc0910":
+    if socket.gethostname() == "jrc0915":
 
         ip = get_local_ip()
         print(f"head ip: {ip}")
@@ -67,7 +68,7 @@ def start_ray():
     time.sleep(10)
     ray.init()
 
-    pg = placement_group([{"CPU": 8, "GPU": 4}])  # Define the placement group
+    pg = placement_group([{"CPU": 4, "GPU": 4}])  # Define the placement group
     ray.get(pg.ready())  # Wait for it to be scheduled
     print(ray.util.placement_group_table())
 
@@ -84,10 +85,10 @@ def start_ray():
 
     else:
         wait_for_head_node()  # Ensure the Head Node is running before joining
-        print(f"Joining Ray cluster at {HEAD_NODE_IP}:6379...")
-        subprocess.run(f"ray start --address={HEAD_NODE_IP}:6379", shell=True)
+        print(f"Joining Ray cluster at {HEAD_NODE_IP}:{RAYPORT}...")
+        subprocess.run(f"ray start --address={HEAD_NODE_IP}:{RAYPORT}", shell=True)
         print(f"Worker Node joined the cluster: {socket.gethostname()}")
-        pg = placement_group([{"CPU": 1, "GPU": 4}])
+        pg = placement_group([{"CPU": 4, "GPU": 4}])
         ray.get(pg.ready())
 
 
@@ -106,7 +107,7 @@ def start_vllm_api():
         f"--model {MODEL_NAME} "
         f"--dtype bfloat16 "
         f"--trust-remote-code "
-        f"--tensor-parallel-size 4 "
+        f"--tensor-parallel-size {GPUS_PER_NODE} "
         f"--pipeline-parallel-size {NUM_NODES} "
         f"--port {PORT} "
         f"--max-model-len 4086 "
@@ -120,8 +121,6 @@ def start_vllm_api():
 
 
 if __name__ == "__main__":
-    os.putenv("VLLM_HOST_IP", get_local_ip())
-    print(f"PATH: {os.environ.get('VLLM_HOST_IP')}")
 
     start_ray()
 

@@ -1,0 +1,22 @@
+ 
+<code><loc_0><loc_0><loc_500><loc_500><_FORTRAN_> Matrizen und lineare Abbildungen
+Rang einer Matrix
+
+Satz 3.17
+
+Für A ∈ K m × n  gilt
+
+	rang(A) = dim(A) = dim(A) .
+
+Die maximale Anzahl linear unabhängiger Spalten von A ist also gleich der
+maximalen Anzahl linear unabhängiger Zeilen, und beide stimmen mit dem Rang
+von A überein.
+Insbesondere gilt
+		rang(A) < min{m,n}.
+
+Bestimmen Sie den Rang der Matrizen A = [1,1] und B = [1,2].
+
+Anmerkung: Effiziente Verfahren zur Rangbestimmung werden wir im nächsten
+Abschnitt kennenlernen.
+
+Oliver Ernst (Numerische Mathematik) Mathematik I 146 / 303</code>

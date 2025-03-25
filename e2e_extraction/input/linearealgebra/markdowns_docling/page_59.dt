@@ -1,0 +1,16 @@
+ 
+<code><loc_0><loc_0><loc_500><loc_500><_FORTRAN_> Lineare Gleichungssysteme
+Lösbarkeit linearer Gleichungssysteme
+
+Zusammenfassung: Es können somit genau drei Fälle eintreten:
+	· A x = ¯ b besitzt keine Lösung, d. h. ¯ b / ¯ R ( A ) (kann nur bei inhomogenen
+		LGS passieren).
+	· A x = ¯ b besitzt genau eine Lösung, d. h. ¯ b / ¯ R ( A ) und rang( A ) = n.
+		Dieser Fall kann nur für m ≥ n eintreten (mindestens so viele Gleichungen
+		wie Unbekannte).
+	· A x = ¯ b besitzt unendlich viele Lösungen, d. h. ¯ b / ¯ R ( A ) und rang( A ) < n.
+		Mit einer beliebigen Lösung ¯ x$_{0}$ erhält man als Lösungsmenge
+		¯ x$_{0}$ + ¯ N ( A ) = ¯ x$_{0}$ + { alle Lösungen von A x - ¯ 0 }.
+	Lineare Gleichungssysteme mit mehr als einer, aber nur endlich vielen Lösungen
+		existieren nicht.
+</code>

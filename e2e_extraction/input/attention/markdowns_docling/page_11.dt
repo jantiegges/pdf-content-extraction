@@ -1,0 +1,7 @@
+ <doctag><section_header_level_1><loc_11><loc_15><loc_266><loc_37>From RNNs to Attention-models</section_header_level_1>
+<picture><loc_38><loc_113><loc_454><loc_266></picture>
+<text><loc_38><loc_296><loc_460><loc_352>Sequential processing All information for the decoder has to be represented into the encoder state or context vector. The hidden state changes as each new input is processed.</text>
+<text><loc_38><loc_362><loc_357><loc_381>→ This is a problem for generating really long sequences!</text>
+<picture><loc_5><loc_466><loc_70><loc_496></picture>
+<page_footer><loc_470><loc_483><loc_496><loc_498>10/28</page_footer>
+</doctag>

@@ -1,0 +1,19 @@
+ <doctag><section_header_level_1><loc_11><loc_15><loc_180><loc_36>Building Transformers</section_header_level_1>
+<section_header_level_1><loc_39><loc_60><loc_183><loc_76>Multi-head self-attention</section_header_level_1>
+<text><loc_39><loc_80><loc_460><loc_134>We can further introduce multiple attention heads that each use different pro- jection matrices. Similar to different convolutional kernels in CNNs, different attention heads indexed by r = 1...R allow to extract different data features:</text>
+<text><loc_70><loc_148><loc_117><loc_166>query: q$_{i}$</text>
+<text><loc_127><loc_148><loc_170><loc_166>= W$_{q}$ x$_{i}$</text>
+<text><loc_217><loc_148><loc_244><loc_166>key:</text>
+<text><loc_244><loc_148><loc_295><loc_166>= k$_{i}$ = W$_{k}$ x$_{i}$</text>
+<text><loc_305><loc_148><loc_313><loc_166>|</text>
+<text><loc_323><loc_148><loc_330><loc_166>|</text>
+<text><loc_340><loc_148><loc_356><loc_166>value:</text>
+<text><loc_365><loc_148><loc_382><loc_166>v$_{i}$</text>
+<text><loc_391><loc_148><loc_407><loc_166>v$_{i}$</text>
+<text><loc_416><loc_148><loc_424><loc_166>=</text>
+<text><loc_433><loc_148><loc_458><loc_166>W$_{v}$ x$_{i}$</text>
+<text><loc_40><loc_180><loc_460><loc_217>The outputs y i of different heads are then concatenated and projected to lower dimensionality using matrix W$_{y}$ :</text>
+<formula><loc_177><loc_227><loc_322><loc_251>y _ { i } = W _ { y } c o n c a t \left [ y _ { i } ^ { 1 }, \dots, y _ { i } ^ { R } \right ]</formula>
+<picture><loc_0><loc_467><loc_66><loc_496></picture>
+<page_footer><loc_470><loc_484><loc_496><loc_498>14/28</page_footer>
+</doctag>

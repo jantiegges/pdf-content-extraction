@@ -1,0 +1,15 @@
+ <doctag><section_header_level_1><loc_11><loc_16><loc_219><loc_42>Lineare Gleichungssysteme</section_header_level_1>
+<section_header_level_1><loc_11><loc_48><loc_189><loc_65>Exakte Beschreibung des Verfahrens</section_header_level_1>
+<section_header_level_1><loc_14><loc_93><loc_73><loc_112>Schritt 1:</section_header_level_1>
+<unordered_list><list_item><loc_28><loc_126><loc_451><loc_169>· Ist a$_{1,1}$ = 0, so suche in der ersten Spalte nach einem Eintrag a$_{j,1}$ ̸ = 0. Existiert ein solcher, tausche Zeilen 1 und j .</list_item>
+<list_item><loc_28><loc_176><loc_456><loc_267>· Ist a$_{1,1}$ = 0 und der erste Punkt war nicht erfolgreich, so existiert in der ersten Zeile ein Eintrag a$_{1,k}$ ̸ = 0 Tausche in diesem Fall Spalten 1 und k ; merke wie die Unbekannten umnummeriert wurden,</list_item>
+<list_item><loc_28><loc_272><loc_483><loc_324>· Ist jetzt ˆ a$_{1,1}$ ̸ = 0, so erzeuge unterhalb von ˆ a$_{1,1}$ lauter Nullen durch Addition des jeweils ( - ˆ a$_{i,1}$ - ) - fachen der ersten Zeile zur Zeile i .</list_item>
+</unordered_list>
+<text><loc_14><loc_340><loc_487><loc_384>Die erste Zeile und Spalte von [ ˆ A | ˆ ¯ ¯ ¯ ist damit ermittelt und wird nicht mehr ange- fasst.</text>
+<section_header_level_1><loc_14><loc_404><loc_101><loc_422>Schritt 2 etc.:</section_header_level_1>
+<text><loc_14><loc_435><loc_487><loc_477>Nach Ausführung der Vorarbeiten (S. 160) wird nun mit der um die erste Zeile und Spalte reduzierten Matrix analog verfahren usw.</text>
+<text><loc_14><loc_490><loc_151><loc_499>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_227><loc_490><loc_271><loc_499>Mathematik I</text>
+<text><loc_349><loc_490><loc_438><loc_499>Wintersemester 2015/16</text>
+<text><loc_462><loc_490><loc_493><loc_499>161 / 303</text>
+</doctag>

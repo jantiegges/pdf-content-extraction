@@ -1,0 +1,31 @@
+ 
+<text><loc_30><loc_56><loc_461><loc_112>Task Typical scenario for Transformers are sequence-to-sequence tasks, e.g. machine translation, which use an encoder-decode structure to encode the input sentence and also the translated sentence during training time.</text>
+<section_header_level_1><loc_39><loc_128><loc_89><loc_147>Encoder</section_header_level_1>
+<section_header_level_1><loc_327><loc_128><loc_376><loc_147>Decoder</section_header_level_1>
+<text><loc_50><loc_152><loc_143><loc_217>(i) embedding and positional encoding of input token</text>
+<text><loc_327><loc_152><loc_376><loc_163>(i)</text>
+<text><loc_327><loc_163><loc_466><loc_217>embedding and positional encoding of output token (partially masked)</text>
+<text><loc_327><loc_223><loc_376><loc_235>(ii)</text>
+<text><loc_327><loc_223><loc_441><loc_235>subsequently pass</text>
+<text><loc_327><loc_235><loc_441><loc_247>through all N = 6</text>
+<text><loc_327><loc_247><loc_441><loc_259>Transformer blocks</text>
+<text><loc_327><loc_259><loc_340><loc_270>Multi-Head</text>
+<text><loc_327><loc_270><loc_340><loc_281>Forward</text>
+<text><loc_327><loc_281><loc_340><loc_292>Nx</text>
+<text><loc_327><loc_292><loc_340><loc_303>Add & Norm</text>
+<text><loc_327><loc_303><loc_340><loc_314>Masked</text>
+<text><loc_327><loc_314><loc_340><loc_325>Multi-Head</text>
+<text><loc_327><loc_325><loc_340><loc_336>Attention</text>
+<text><loc_327><loc_336><loc_340><loc_347>encoder</text>
+<text><loc_327><loc_347><loc_405><loc_359>translation</text>
+<text><loc_327><loc_359><loc_340><loc_370>Encoding</text>
+<text><loc_327><loc_370><loc_340><loc_381>Input</text>
+<text><loc_327><loc_381><loc_340><loc_392>Embedding</text>
+<text><loc_327><loc_400><loc_340><loc_411>Outputs</text>
+<text><loc_327><loc_411><loc_340><loc_422>(v)</text>
+<text><loc_349><loc_281><loc_455><loc_359>Transformer encoder blocks additionally received inputs from the encoder that inform the translation</text>
+<text><loc_349><loc_365><loc_455><loc_395>final linear layer and softmax over all tokens</text>
+<text><loc_349><loc_403><loc_465><loc_449>select most likely next translated token and feed back to the decoder</text>
+<text><loc_349><loc_486><loc_373><loc_497>17/28</text>
+<picture><loc_10><loc_466><loc_70><loc_495></picture>
+</doctag>

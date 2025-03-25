@@ -1,0 +1,18 @@
+ 
+<text><loc_12><loc_488><loc_151><loc_498>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_227><loc_488><loc_271><loc_498>Mathematik I</text>
+<text><loc_349><loc_488><loc_436><loc_498>Winterseermester 2015/16</text>
+<text><loc_464><loc_488><loc_493><loc_498>187 / 303</text>
+<text><loc_12><loc_488><loc_151><loc_498>Oliver Ernst (Numerische Mathematik)</text>
+<text><loc_227><loc_488><loc_271><loc_498>Mathematik I</text>
+<text><loc_349><loc_488><loc_436><loc_498>Winterseermester 2015/16</text>
+<text><loc_464><loc_488><loc_493><loc_498>187 / 303</text>
+<text><loc_12><loc_144><loc_339><loc_163>Sei A ∈ K n × $^{n}$. Dann sind folgende Aussagen äquivalent:</text>
+<unordered_list><list_item><loc_29><loc_174><loc_143><loc_193>· A ist invertierbar.</list_item>
+<list_item><loc_29><loc_204><loc_110><loc_223>· det( A ) ̸ = 0.</list_item>
+<list_item><loc_29><loc_234><loc_386><loc_276>· Es gilt rang( A ) = n , d. h. die Spalten (Zeilen) von A bilden eine Basis des K $^{n}$.</list_item>
+<list_item><loc_29><loc_287><loc_436><loc_307>· Das homogene System A ˜ x = ˜ σ besitzt nur die triviale Lösung ˜ x = ˜ σ .</list_item>
+<list_item><loc_29><loc_319><loc_403><loc_362>· Für jede rechte Seite ˜ b ∈ K n besitzt das System A ˜ x = ˜ σ genau eine Lösung, nämlich</list_item>
+</unordered_list>
+<text><loc_235><loc_364><loc_293><loc_383>˜ x = A - 1 ˜ b .</text>
+</doctag>
