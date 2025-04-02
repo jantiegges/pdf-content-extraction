@@ -1,3 +1,0 @@
-```
-· Bestandteile der Neubewertungen (IAS 19.127) - Versicherungsmathematische Gewinne und Verluste: Betrag, der aus einer Änderung der versicherungsmathematischen Annahmen resultiert, z.B. gesunkener Diskontierungszinssatz oder gestiegene Lebenserwartung. - Betrag, um den der tatsächlich erwirtschaftete Ertrag des Planvermögens vom im Nettozinsaufwand enthaltenen Zinsertrag abweicht. Eine solche Abweichung entsteht, wenn sich Rende des Planvermögens und Diskontierungszinssatz unterscheiden. - Barwert künftiger wirtschaftlicher Vorteile (Vermögenswertobergrenze), die vorliegen, wenn das Planvermögen den Barwert der leistungsorientierten Verpflichtung überstieg (Vermögensüberdeckung).
-```

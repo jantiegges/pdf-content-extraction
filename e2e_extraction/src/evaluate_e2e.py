@@ -295,18 +295,6 @@ def main(args):
             excel_filename = folder_path + "/output_" + args.model_type + ".xlsx"
             df.to_excel(excel_filename, index=False, header=True)
 
-            # Write Markdown files
-            markdown_path = os.path.join(folder_path, "markdowns_" + args.model_type)
-            os.makedirs(markdown_path, exist_ok=True)
-
-            for index, entry in enumerate(all_responses):
-
-                filename = os.path.join(markdown_path, f"entry_{index + 1}.md")
-
-                with open(filename, "w", encoding="utf-8") as md_file:
-                    md_file.write(f"# Entry {index + 1}\n\n")
-                    md_file.write(entry)
-
 
 if __name__ == "__main__":
     parser = FlexibleArgumentParser(

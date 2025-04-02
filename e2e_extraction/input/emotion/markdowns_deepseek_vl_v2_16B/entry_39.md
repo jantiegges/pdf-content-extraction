@@ -1,5 +1,0 @@
-# Entry 39
-
- 2008, S. 461.
-
-The content of the slide is about the James-Lange theory of emotions, which was proposed by William James in 1890. The theory suggests that emotions are the result of the body's physiological responses to stimuli. According to the theory, when a person experiences an emotion, their body will respond in a certain way, such as increased heart rate or sweating, and this physiological response will then be interpreted as the emotion itself. The slide also mentions that the theory was influenced by the work of Ernst von Feuchtinger, who wrote about the emotional experience in his book "Die körperliche Erlebniswelt" (The Physical World of Experience) in 1890. The slide also includes a reference to a source from 2008, S. 461, which is likely a citation for further reading or research on the topic.

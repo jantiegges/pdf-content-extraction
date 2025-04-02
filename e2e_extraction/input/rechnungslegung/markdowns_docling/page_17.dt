@@ -1,9 +1,0 @@
- 
-<text><loc_18><loc_40><loc_411><loc_63>Beispiel Rendite Versicherungsmathematische Verluste (Fortsetzung)</text>
-<unordered_list><list_item><loc_18><loc_97><loc_456><loc_142>· Unerwartet tritt im Laufe der Periode 1 ein Gehaltssprung ein, sodass der Barwert der Pensionsverpflichtung zum Renteneintrittsalter nun 14.000 EUR beträgt.</list_item>
-<list_item><loc_18><loc_152><loc_409><loc_174>· Der Barwert der leistungsorientierten Verpflichtung entwickelt sich wie folgt:</list_item>
-</unordered_list>
-<otsl><loc_25><loc_188><loc_473><loc_363><ched>Dienstjahr (Alter)<ched>1 (64)<ched>2 (65)<nl><fcel>Verpflichtung zu Beginn der Periode<fcel>0<fcel>6.666,67<nl><fcel>Verzinsung Verpflichtung (5 %)<fcel>0<fcel>333,33<nl><fcel>Barwert des Leistungsanteils, der der Periode zugerechnet wird<fcel>5.714,29<fcel>7.000,00<nl><fcel>Versicherungsmathematischer Verlust<fcel>952,38<fcel>0<nl><fcel>Verpflichtung am Ende der Periode<fcel>6.666,67<fcel>14.000,00<nl></otsl>
-<unordered_list><list_item><loc_18><loc_383><loc_468><loc_430>· Der versicherungsmathematische Verlust lässt sich als „außerplanmäßige“ Erhöhung des Barwerts der leistungsorientierten Verpflichtung interpretieren.</list_item>
-</unordered_list>
-</doctag>

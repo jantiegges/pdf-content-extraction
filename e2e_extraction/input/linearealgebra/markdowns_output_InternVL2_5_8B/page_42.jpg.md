@@ -1,0 +1,29 @@
+```markdown
+# Matrizen und lineare Abbildungen
+
+## Rechenregeln für die Matrizenmultiplikation
+
+### Satz 3.13
+
+- Für die m-dimensionale **Einheitsmatrix**
+  \[
+  I_m := \begin{bmatrix}
+  1 & 0 & \cdots & 0 \\
+  0 & 1 & \cdots & 0 \\
+  \vdots & \vdots & \ddots & \vdots \\
+  0 & 0 & \cdots & 1
+  \end{bmatrix} \in \mathbb{K}^{m \times m},
+  \]
+  gilt \( I_m A = A \) für alle \( A \in \mathbb{K}^{m \times n} \).
+
+- Für die n-dimensionale Einheitsmatrix \( I_n \in \mathbb{K}^{n \times n} \) gilt \( A I_n = A \) für alle \( A \in \mathbb{K}^{n \times m} \).
+
+- Für die wie genzeichtig dimensionierten Nullmatrizen gilt \( O_q \times m A = O_m \times p \) und \( O_q \times m A = O_q \times n \) für alle \( A \in \mathbb{K}^{m \times n} \).
+
+---
+
+Oliver Ernst (Numerische Mathematik)  
+Mathematik I  
+Wintersemester 2015/16  
+138 / 303
+```

@@ -1,0 +1,20 @@
+# Inhalt
+
+1. Grundlagen
+2. Lineare Algebra
+   - Vektorräume
+   - Matrizen und lineare Abbildungen
+   - Lineare Gleichungssysteme
+   - Determinanten
+   - Invertierbare Matrizen
+   - Orthogonalität, Skalarprodukt und Norm
+   - Kreuz- und Spatprodukt
+   - Elemente der analytischen Geometrie
+   - Orthogonale Abbildungen
+   - Eigenwerte und Eigenvektoren
+   - Singulärwertzerlegung
+
+Oliver Ernst (Numerische Mathematik)
+Mathematik I
+Wintersemester 2015/16
+183 / 303

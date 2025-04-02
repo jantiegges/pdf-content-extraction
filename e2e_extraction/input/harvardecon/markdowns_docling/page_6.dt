@@ -1,9 +1,0 @@
- <doctag><section_header_level_1><loc_164><loc_16><loc_340><loc_35>MARGINAL UTILITY</section_header_level_1>
-<text><loc_7><loc_66><loc_453><loc_112>Marginal utility: The additional increment to utility obtained by consuming an additional unit of a good:</text>
-<text><loc_7><loc_136><loc_267><loc_158>Marginal utility of good 1 is defined as:</text>
-<formula><loc_111><loc_168><loc_393><loc_218>M U _ { 1 } = \frac { \partial u } { \partial X _ { 1 } } \simeq \frac { u ( X _ { 1 } + d X _ { 1 }, X _ { 2 } ) - u ( X _ { 1 }, X _ { 2 } ) } { d X _ { 1 } }</formula>
-<text><loc_7><loc_223><loc_453><loc_270>It is the derivative of utility with respect to X$_{1}$ keeping X$_{2}$ constant (called the partial derivative)</text>
-<text><loc_7><loc_293><loc_71><loc_314>Example:</text>
-<formula><loc_127><loc_317><loc_378><loc_362>u ( X _ { 1 }, X _ { 2 } ) = \sqrt { X _ { 1 } \cdot X _ { 2 } } \Rightarrow \frac { \partial u } { \partial X _ { 1 } } = \frac { \sqrt { X _ { 2 } } } { 2 \sqrt { X _ { 1 } } }</formula>
-<text><loc_7><loc_406><loc_499><loc_499>This utility function described exhibits the important principle of diminishing marginal utility: ∂u/∂X$_{1}$ decreases with X$_{1}$: the consumption of each additional unit of a good gives less extra utility than the consumption of the previous unit 6 | 45</text>
-</doctag>

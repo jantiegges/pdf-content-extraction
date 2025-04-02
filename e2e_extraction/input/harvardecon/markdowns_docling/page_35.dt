@@ -1,9 +1,0 @@
- <doctag><section_header_level_1><loc_62><loc_45><loc_443><loc_65>UTILITARIAN SOCIAL WELFARE FUNCTION</section_header_level_1>
-<text><loc_7><loc_106><loc_499><loc_154>With a utilitarian social welfare function, society's goal is to maximize the sum of individual utilities:</text>
-<formula><loc_165><loc_175><loc_340><loc_197>S W F = U _ { 1 } + U _ { 2 } + \dots + U _ { N }</formula>
-<text><loc_7><loc_222><loc_499><loc_269>The utilities of all individuals are given equal weight, and summed to get total social welfare</text>
-<text><loc_7><loc_292><loc_499><loc_340>If marginal utility of money decreases with income (satiation), utilitarian criterion values redistribution from rich to poor</text>
-<text><loc_7><loc_363><loc_499><loc_412>Taking $1 for a rich person decreases his utility by a small amount, giving the $1 to a poor person increases his utility by a large amount</text>
-<text><loc_7><loc_435><loc_345><loc_456>⇒ Transfers from rich to poor increase total utility</text>
-<page_footer><loc_470><loc_490><loc_499><loc_500>35 | 45</page_footer>
-</doctag>
