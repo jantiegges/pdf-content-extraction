@@ -3,6 +3,7 @@
 ## 🛠 Prerequisites
 - **Python** >= 3.10
 - **Poetry** (install instructions: https://python-poetry.org/docs/)
+- **Poppler** (sudo apt install poppler-utils)
 ---
 
 ## 📂 Project Structure
