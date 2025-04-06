@@ -2,6 +2,7 @@ import argparse
 from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
 import time
+from PIL import Image
 
 
 def main():
@@ -42,15 +43,15 @@ def main():
 
     print("🧿 IACE: Image-Aware Content Extraction\n")
 
-    # # Init layout detection
-    # layoutdet_model = YoloCustomInference(
-    #     model_path=args.layoutdet_model,
-    #     confidence=args.conf,
-    #     device=args.device,
-    #     image_size=args.imgsz,
-    #     line_width=args.line_width,
-    #     font_size=args.font_size,
-    # )
+    # Init layout detection
+    layoutdet_model = YoloCustomInference(
+        model_path=args.layoutdet_model,
+        confidence=args.conf,
+        device=args.device,
+        image_size=args.imgsz,
+        line_width=args.line_width,
+        font_size=args.font_size,
+    )
 
     print("📥 Starting data preprocessing...")
     pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
@@ -70,12 +71,10 @@ def main():
     print(f"⏳ Execution time was {toc - tic:.6f} seconds\n")
 
     print("🧠 Starting layout detection...")
+    imgs = [Image.open(path) for path in args.output_path]
+    layoutdet_results = layoutdet_model.predict_images(imgs)
 
     print("\n✳️ All done. Existing.")
-
-    # print("Inference on images...")
-    # pils = PIL_from_jpgs_tmp_folder(tmp_path=args.tmp_path)
-    # results = model_engine.predict_images(pils)
 
     # print("Saving results...")
     # save_annotated_results(results, args.res_path)
