@@ -4,6 +4,7 @@
 - **Python** >= 3.10
 - **Poetry** (install instructions: https://python-poetry.org/docs/)
 - **Poppler** (sudo apt install poppler-utils)
+- **git lfs** (sudo apt install git-lfs)
 ---
 
 ## 📂 Project Structure
