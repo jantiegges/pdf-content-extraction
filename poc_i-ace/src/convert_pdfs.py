@@ -66,7 +66,7 @@ def convert_multiple_pdfs(
         for _ in tqdm(
             pool.imap_unordered(func, pdf_paths),
             total=len(pdf_paths),
-            desc="Converting PDFs to imgs",
+            desc="🛠️  Converting PDFs to imgs",
         ):
             pass
 

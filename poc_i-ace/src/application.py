@@ -1,0 +1,81 @@
+import argparse
+from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
+from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
+import time
+
+
+def main():
+    parser = argparse.ArgumentParser(description="i-ace poc application")
+
+    # I/O paths
+    parser.add_argument(
+        "--input-path",
+        required=True,
+        type=str,
+    )
+    parser.add_argument("--output-path", required=True, type=str)
+
+    # PDF conversion to img
+    parser.add_argument("--pdfconversion-dpi", default=200, required=False, type=int)
+    parser.add_argument(
+        "--pdfconversion-workers", default=None, required=False, type=int
+    )
+
+    # Layout detection
+    parser.add_argument(
+        "--layoutdet-model",
+        default="/home/dny/ws/pdf-content-extraction/poc_i-ace/models/doclayout_yolo_doctstructbench_imgsz1024.pt",
+        required=False,
+        type=str,
+    )
+    parser.add_argument("--layoutdet-imgsz", default=1024, required=False, type=int)
+    parser.add_argument("--layoutdet-line-width", default=5, required=False, type=int)
+    parser.add_argument("--layoutdet-font-size", default=20, required=False, type=int)
+    parser.add_argument(
+        "--layoutdet-confidence", default=0.2, required=False, type=float
+    )
+    parser.add_argument("--layoutdet-device", default=None, required=False, type=str)
+    args = parser.parse_args()
+
+    print("🧿 IACE: Image-Aware Content Extraction\n")
+
+    # # Init layout detection
+    # layoutdet_model = YoloCustomInference(
+    #     model_path=args.layoutdet_model,
+    #     confidence=args.conf,
+    #     device=args.device,
+    #     image_size=args.imgsz,
+    #     line_width=args.line_width,
+    #     font_size=args.font_size,
+    # )
+
+    print("📥 Starting data preprocessing...")
+    pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
+    tic = time.time()
+    convert_multiple_pdfs(
+        pdf_paths=pdf_file_paths,
+        output_folder=args.output_path,
+        dpi=args.pdfconversion_dpi,
+        max_workers=(
+            args.pdfconversion_workers
+            if args.pdfconversion_workers
+            else len(pdf_file_paths)
+        ),
+    )
+    toc = time.time()
+    print(f"⏳ Execution time was {toc - tic:.6f} seconds\n")
+
+    print("🧠 Starting layout detection...")
+
+    print("\n✳️ All done. Existing.")
+
+    # print("Inference on images...")
+    # pils = PIL_from_jpgs_tmp_folder(tmp_path=args.tmp_path)
+    # results = model_engine.predict_images(pils)
+
+    # print("Saving results...")
+    # save_annotated_results(results, args.res_path)
+
+
+if __name__ == "__main__":
+    main()
