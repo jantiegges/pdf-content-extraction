@@ -5,6 +5,8 @@ from pdf2image import convert_from_path
 from PIL import Image
 from tqdm import tqdm
 from functools import partial
+import hashlib
+import uuid
 
 
 def find_pdfs_in_subfolders(parent_folder: str) -> List[str]:
@@ -21,20 +23,41 @@ def find_pdfs_in_subfolders(parent_folder: str) -> List[str]:
     return pdf_paths
 
 
-def worker_wrapper(pdf_path: str, output_folder: str, dpi: int) -> None:
+def generate_uuid_from_pdf(file_path: str):
+    with open(file_path, "rb") as f:
+        file_data = f.read()
+        file_hash = hashlib.sha256(file_data).hexdigest()
+
+        # Create UUID from hash (first 32 chars of hash as hex)
+        return str(uuid.UUID(file_hash[:32]))
+
+
+def worker_wrapper(
+    pdf_path: str, output_folder: str, dpi: int, gen_uuids: bool
+) -> None:
     """
     Wrapper for parallel processing.
     """
-    convert_pdf(pdf_path, output_folder=output_folder, dpi=dpi)
+    convert_pdf(pdf_path, output_folder=output_folder, dpi=dpi, gen_uuids=gen_uuids)
 
 
-def convert_pdf(pdf_path: str, output_folder: str, dpi: int = 200) -> None:
+def convert_pdf(
+    pdf_path: str, output_folder: str, dpi: int = 200, gen_uuids: bool = False
+) -> None:
     """
     Converts all pages of a single PDF file to images.
     """
     try:
         base_name = os.path.splitext(os.path.basename(pdf_path))[0]
-        pdf_output_folder = os.path.join(output_folder, base_name)
+
+        pdf_output_folder = (
+            os.path.join(
+                output_folder, base_name + "_" + generate_uuid_from_pdf(pdf_path)
+            )
+            if gen_uuids
+            else os.path.join(output_folder, base_name)
+        )
+
         os.makedirs(pdf_output_folder, exist_ok=True)
 
         images: List[Image.Image] = convert_from_path(pdf_path, dpi=dpi)
@@ -52,6 +75,7 @@ def convert_multiple_pdfs(
     output_folder: str = "output_images",
     dpi: int = 200,
     max_workers: Optional[int] = None,
+    gen_uuids: Optional[bool] = False,
 ) -> None:
     """
     Parallel conversion of multiple PDF files to images, with a progress bar.
@@ -60,7 +84,9 @@ def convert_multiple_pdfs(
         max_workers = max(cpu_count() - 1, 1)
 
     # Wrap extra args with functools.partial to create a pickleable function
-    func = partial(worker_wrapper, output_folder=output_folder, dpi=dpi)
+    func = partial(
+        worker_wrapper, output_folder=output_folder, dpi=dpi, gen_uuids=gen_uuids
+    )
 
     with Pool(processes=max_workers) as pool:
         for _ in tqdm(

@@ -20,6 +20,9 @@ def main():
     parser.add_argument(
         "--pdfconversion-workers", default=None, required=False, type=int
     )
+    parser.add_argument(
+        "--pdfconversion-uuids", default=False, required=False, type=bool
+    )
 
     # Layout detection
     parser.add_argument(
@@ -61,6 +64,7 @@ def main():
             if args.pdfconversion_workers
             else len(pdf_file_paths)
         ),
+        gen_uuids=args.pdfconversion_uuids,
     )
     toc = time.time()
     print(f"⏳ Execution time was {toc - tic:.6f} seconds\n")
