@@ -25,9 +25,8 @@ install i-ace:
 ```
 poetry install
 ```
-install DocLayout-YOLO:
+install DocLayout-YOLO (modified from https://github.com/opendatalab/DocLayout-YOLO.git):
 ```
-git clone https://github.com/opendatalab/DocLayout-YOLO.git
 cd DocLayout-YOLO
 python -m pip install -e .
 ```
