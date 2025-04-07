@@ -3,6 +3,7 @@ from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
 import time
 from PIL import Image
+from pathlib import Path
 
 
 def main():
@@ -39,6 +40,7 @@ def main():
     parser.add_argument(
         "--layoutdet-confidence", default=0.2, required=False, type=float
     )
+    parser.add_argument("--layoutdet-batchsize", default=None, required=False, type=int)
     parser.add_argument("--layoutdet-device", default=None, required=False, type=str)
     args = parser.parse_args()
 
@@ -73,6 +75,16 @@ def main():
     print(f"⏳ Execution time was {toc - tic:.6f} seconds\n")
 
     # print("🧠 Starting layout detection...")
+    images = [
+        Image.open(f)
+        for d in Path(args.output_path).iterdir()
+        if d.is_dir()
+        for f in d.glob("*")
+        if f.suffix.lower() in [".jpg", ".jpeg", ".png"]
+    ]
+    layoutdet_results = layoutdet_model.predict_images(
+        input_images=images, batch_size=args.layoutdet_batchsize
+    )
     # imgs = [Image.open(path) for path in args.output_path]
     # layoutdet_results = layoutdet_model.predict_images(imgs)
 
