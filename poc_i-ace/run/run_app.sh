@@ -12,12 +12,7 @@ python src/application.py \
     --layoutdet-enumerationtags True \
     --layoutdet-line-width 12 \
     --layoutdet-font-size 12
-    #--pdfconversion-skip True
-    #--layoutdet-savefld_ext doclayout-yolo \
     #--pdfconversion-uuids True \
-    #--layoutdet-skip True \
     #--pdfconversion-dpi 200 \
-    #--pdfconversion-workers 2 \
-    #--pdfconversion-threads 2 \
-    #--layoutdet-device None \
-    #--layoutdet-skip False
+    #--pdfconversion-skip True \
+    #--layoutdet-skip True
