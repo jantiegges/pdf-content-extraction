@@ -101,7 +101,7 @@ def main():
             class_filter=args.layoutdet_classfilter,
             enumeration_tags=args.layoutdet_enumerationtags,
             box_color=args.layoutdet_boxcolor,
-            txt_color=args.txt_color,
+            txt_color=args.layoutdet_txtcolor,
         )
 
     # Preprocessing
@@ -146,15 +146,15 @@ def main():
         )
         toc = time.time()
 
+        print(f"⏳ Detection took {toc - tic:.6f} seconds")
+
         # Save
         layoutdet_model.save_results(
             results=det_res,
         )
         save_toc = time.time()
 
-        print(
-            f"⏳ Detection took {toc - tic:.6f} seconds, saving results took {save_toc - toc:.6f} seconds\n"
-        )
+        print(f"⏳ Saving results took {save_toc - toc:.6f} seconds\n")
 
     print("✳️ All done. Existing.")
 
