@@ -1,4 +1,4 @@
-# 🧿 i-ace: image-aware content extractor
+# 🧿 IACE: Image-Aware Content Extractor
 
 ## 🛠 Prerequisites
 - **Python** >= 3.10
@@ -42,5 +42,5 @@ sh run/download_models.sh
 ## 🚀 Run evaluation
  
 ```
-scripts/process_inputs.sh
+sh run/run_app.sh
 ```
