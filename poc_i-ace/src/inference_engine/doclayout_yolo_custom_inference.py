@@ -27,6 +27,8 @@ class YoloCustomInference:
         save_format: str = ".jpg",
         class_filter: list = None,
         enumeration_tags: bool = False,
+        box_color: tuple = (255, 0, 0),
+        txt_color: tuple = (255, 255, 255),
     ):
         """YoloCustomInference object.
 
@@ -46,6 +48,8 @@ class YoloCustomInference:
             save_format: for saving results, image data format.
             class_filter: only plot classes given as names in this list
             enumeration_tags: enumerate each box invidiually for plotting
+            box_color
+            txt_color
         """
 
         self.device = device
@@ -70,6 +74,8 @@ class YoloCustomInference:
         self.save_format = save_format
         self.plot_filter_classes = class_filter
         self.plot_enumeration_tags = enumeration_tags  # enables subplot saving
+        self.box_color = box_color
+        self.txt_color = txt_color
 
     def predict_images(
         self,
@@ -145,6 +151,8 @@ class YoloCustomInference:
             conf=self.plot_conf,
             class_filter=self.plot_filter_classes,
             enumeration_tags=self.plot_enumeration_tags,
+            box_color=self.box_color,  # (255, 0, 0),
+            txt_color=self.txt_color,  # (255, 255, 255),
         )
 
     def save_results(

@@ -43,11 +43,26 @@ def main():
         required=True,
         type=str,
     )
-    parser.add_argument("--layoutdet-imgsz", default=None, required=False, type=int)
+    parser.add_argument("--layoutdet-imgsz", default=1024, required=False, type=int)
+    parser.add_argument("--layoutdet-line-width", default=6, required=False, type=int)
     parser.add_argument(
-        "--layoutdet-line-width", default=None, required=False, type=int
+        "--layoutdet-boxcolor",
+        default=(255, 0, 0),
+        required=False,
+        type=int,
+        nargs="+",
     )
-    parser.add_argument("--layoutdet-font-size", default=None, required=False, type=int)
+    parser.add_argument(
+        "--layoutdet-txtcolor",
+        default=(255, 255, 255),
+        required=False,
+        type=int,
+        nargs="+",
+    )
+    parser.add_argument(
+        "--layoutdet-font-path", default="Arial.tff", required=False, type=str
+    )
+    parser.add_argument("--layoutdet-font-size", default=30, required=False, type=int)
     parser.add_argument(
         "--layoutdet-confidence", default=0.2, required=False, type=float
     )
@@ -78,12 +93,15 @@ def main():
             device=args.layoutdet_device,
             image_size=args.layoutdet_imgsz,
             line_width=args.layoutdet_line_width,
+            font=args.layoutdet_font_path,
             font_size=args.layoutdet_font_size,
             batch_size=args.layoutdet_batchsize,
             save_folder_extension=args.layoutdet_savefld_ext,
             save_format=args.layoutdet_save_frmt,
             class_filter=args.layoutdet_classfilter,
             enumeration_tags=args.layoutdet_enumerationtags,
+            box_color=args.layoutdet_boxcolor,
+            txt_color=args.txt_color,
         )
 
     # Preprocessing
