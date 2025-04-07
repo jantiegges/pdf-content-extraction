@@ -26,8 +26,17 @@ def main():
     parser.add_argument(
         "--pdfconversion-uuids", default=False, required=False, type=bool
     )
+    parser.add_argument(
+        "--pdfconversion-skip", default=False, required=False, type=bool
+    )
 
     # Layout detection
+    parser.add_argument(
+        "--layoutdet-savefld_ext", default="layout-detection", required=False, type=str
+    )
+    parser.add_argument(
+        "--layoutdet-save_frmt", default=".jpg", required=False, type=str
+    )
     parser.add_argument(
         "--layoutdet-model",
         default="/home/dny/ws/pdf-content-extraction/poc_i-ace/models/doclayout_yolo_doctstructbench_imgsz1024.pt",
@@ -42,56 +51,69 @@ def main():
     )
     parser.add_argument("--layoutdet-batchsize", default=None, required=False, type=int)
     parser.add_argument("--layoutdet-device", default=None, required=False, type=str)
+    parser.add_argument("--layoutdet-skip", default=False, required=False, type=bool)
+
     args = parser.parse_args()
 
     print("🧿 IACE: Image-Aware Content Extraction\n")
 
-    # Init layout detection
-    layoutdet_model = YoloCustomInference(
-        model_path=args.layoutdet_model,
-        confidence=args.layoutdet_confidence,
-        device=args.layoutdet_device,
-        image_size=args.layoutdet_imgsz,
-        line_width=args.layoutdet_line_width,
-        font_size=args.layoutdet_font_size,
-    )
+    # Init layout detection model
+    if not args.layoutdet_skip:
+        layoutdet_model = YoloCustomInference(
+            model_path=args.layoutdet_model,
+            confidence=args.layoutdet_confidence,
+            device=args.layoutdet_device,
+            image_size=args.layoutdet_imgsz,
+            line_width=args.layoutdet_line_width,
+            font_size=args.layoutdet_font_size,
+        )
 
-    print("📥 Starting data preprocessing...")
-    pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
-    tic = time.time()
-    convert_multiple_pdfs(
-        pdf_paths=pdf_file_paths,
-        output_folder=args.output_path,
-        dpi=args.pdfconversion_dpi,
-        max_workers=(
-            args.pdfconversion_workers
-            if args.pdfconversion_workers
-            else len(pdf_file_paths)
-        ),
-        max_threads=args.pdfconversion_threads,
-        gen_uuids=args.pdfconversion_uuids,
-    )
-    toc = time.time()
-    print(f"⏳ Execution time was {toc - tic:.6f} seconds\n")
+    # Preprocessing
+    if not args.pdfconversion_skip:
+        print("📥 Starting data preprocessing...")
+        pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
 
-    # print("🧠 Starting layout detection...")
-    images = [
-        Image.open(f)
-        for d in Path(args.output_path).iterdir()
-        if d.is_dir()
-        for f in d.glob("*")
-        if f.suffix.lower() in [".jpg", ".jpeg", ".png"]
-    ]
-    layoutdet_results = layoutdet_model.predict_images(
-        input_images=images, batch_size=args.layoutdet_batchsize
-    )
-    # imgs = [Image.open(path) for path in args.output_path]
-    # layoutdet_results = layoutdet_model.predict_images(imgs)
+        tic = time.time()
+        convert_multiple_pdfs(
+            pdf_paths=pdf_file_paths,
+            output_folder=args.output_path,
+            dpi=args.pdfconversion_dpi,
+            max_workers=(
+                args.pdfconversion_workers
+                if args.pdfconversion_workers
+                else len(pdf_file_paths)
+            ),
+            max_threads=args.pdfconversion_threads,
+            gen_uuids=args.pdfconversion_uuids,
+        )
+        toc = time.time()
+        print(f"⏳ Processing time was {toc - tic:.6f} seconds\n")
 
-    print("\n✳️ All done. Existing.")
+    # Layout detection
+    if not args.layoutdet_skip:
+        print("🧠 Starting layout detection...")
+        images = [
+            Image.open(f)
+            for d in Path(args.output_path).iterdir()
+            if d.is_dir()
+            for f in d.glob("*")
+            if f.suffix.lower() in [".jpg", ".jpeg", ".png"]
+        ]
 
-    # print("Saving results...")
-    # save_annotated_results(results, args.res_path)
+        save_pars = dict()
+        save_pars["save_to_fld"] = args.layoutdet_savefld_ext
+        save_pars["format"] = args.layoutdet_save_frmt
+
+        tic = time.time()
+        layoutdet_model.predict_images(
+            input_images=images,
+            batch_size=args.layoutdet_batchsize,
+            save_pars=save_pars,
+        )
+        toc = time.time()
+        print(f"⏳ Processing time was {toc - tic:.6f} seconds\n")
+
+    print("✳️ All done. Existing.")
 
 
 if __name__ == "__main__":

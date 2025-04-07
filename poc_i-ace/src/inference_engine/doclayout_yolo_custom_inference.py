@@ -41,13 +41,14 @@ class YoloCustomInference:
         self.font_size = font_size
 
     def predict_images(
-        self, input_images: List[Image.Image], batch_size: int
+        self, input_images: List[Image.Image], batch_size: int, save_pars: dict
     ) -> List[Image.Image]:
         """Model inference for each input image separately.
 
         Args:
             input_images: images o progress
             batch_size: number of images to process in batch
+            save_pars: parameters for saving results directly after inference
 
         Returns:
             List[Image.image]: annotated detection results

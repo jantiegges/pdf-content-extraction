@@ -21,8 +21,15 @@ iace /
 ---
 
 ## 🔧 Installation & Deployment
+install i-ace:
 ```
 poetry install
+```
+install DocLayout-YOLO:
+```
+git clone https://github.com/opendatalab/DocLayout-YOLO.git
+cd DocLayout-YOLO
+python -m pip install -e .
 ```
 ---
 
