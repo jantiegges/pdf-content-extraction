@@ -11,7 +11,7 @@ python src/application.py \
     --layoutdet_classfilter 3 \
     --layoutdet-enumerationtags True \
     --layoutdet-line-width 12 \
-    --layoutdet-font-size 12
+    --layoutdet-font-size 30
     #--pdfconversion-uuids True \
     #--pdfconversion-dpi 200 \
     #--pdfconversion-skip True \

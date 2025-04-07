@@ -44,20 +44,20 @@ PARENT_DIR="$(dirname "$SCRIPT_DIR")"
 # --max-tokens 2048 \
 # --prompt "Please extract the content of this slide in Markdown. Use Latex to display formulas and for images & figures, add a short description in the following format [image:<image_description>]"
 
-python "$PARENT_DIR/src/evaluate_docling.py" \
---input-path "../input/attention" \
+# python "$PARENT_DIR/src/evaluate_docling.py" \
+# --input-path "../input/attention" \
 
-python "$PARENT_DIR/src/evaluate_docling.py" \
---input-path "../input/ecommerce" \
+# python "$PARENT_DIR/src/evaluate_docling.py" \
+# --input-path "../input/ecommerce" \
 
-python "$PARENT_DIR/src/evaluate_docling.py" \
---input-path "../input/emotion" \
+# python "$PARENT_DIR/src/evaluate_docling.py" \
+# --input-path "../input/emotion" \
 
-python "$PARENT_DIR/src/evaluate_docling.py" \
---input-path "../input/harvardecon" \
+# python "$PARENT_DIR/src/evaluate_docling.py" \
+# --input-path "../input/harvardecon" \
 
-python "$PARENT_DIR/src/evaluate_docling.py" \
---input-path "../input/linearealgebra" \
+# python "$PARENT_DIR/src/evaluate_docling.py" \
+# --input-path "../input/linearealgebra" \
 
-python "$PARENT_DIR/src/evaluate_docling.py" \
---input-path "../input/rechnungslegung" \
+# python "$PARENT_DIR/src/evaluate_docling.py" \
+# --input-path "../input/rechnungslegung" \
