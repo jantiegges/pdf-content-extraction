@@ -21,6 +21,7 @@ def main():
     parser.add_argument(
         "--pdfconversion-workers", default=None, required=False, type=int
     )
+    parser.add_argument("--pdfconversion-threads", default=2, required=False, type=int)
     parser.add_argument(
         "--pdfconversion-uuids", default=False, required=False, type=bool
     )
@@ -46,11 +47,11 @@ def main():
     # Init layout detection
     layoutdet_model = YoloCustomInference(
         model_path=args.layoutdet_model,
-        confidence=args.conf,
-        device=args.device,
-        image_size=args.imgsz,
-        line_width=args.line_width,
-        font_size=args.font_size,
+        confidence=args.layoutdet_confidence,
+        device=args.layoutdet_device,
+        image_size=args.layoutdet_imgsz,
+        line_width=args.layoutdet_line_width,
+        font_size=args.layoutdet_font_size,
     )
 
     print("📥 Starting data preprocessing...")
@@ -65,14 +66,15 @@ def main():
             if args.pdfconversion_workers
             else len(pdf_file_paths)
         ),
+        max_threads=args.pdfconversion_threads,
         gen_uuids=args.pdfconversion_uuids,
     )
     toc = time.time()
     print(f"⏳ Execution time was {toc - tic:.6f} seconds\n")
 
-    print("🧠 Starting layout detection...")
-    imgs = [Image.open(path) for path in args.output_path]
-    layoutdet_results = layoutdet_model.predict_images(imgs)
+    # print("🧠 Starting layout detection...")
+    # imgs = [Image.open(path) for path in args.output_path]
+    # layoutdet_results = layoutdet_model.predict_images(imgs)
 
     print("\n✳️ All done. Existing.")
 

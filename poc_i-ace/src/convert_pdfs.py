@@ -33,16 +33,26 @@ def generate_uuid_from_pdf(file_path: str):
 
 
 def worker_wrapper(
-    pdf_path: str, output_folder: str, dpi: int, gen_uuids: bool
+    pdf_path: str, output_folder: str, dpi: int, gen_uuids: bool, max_threads: int
 ) -> None:
     """
     Wrapper for parallel processing.
     """
-    convert_pdf(pdf_path, output_folder=output_folder, dpi=dpi, gen_uuids=gen_uuids)
+    convert_pdf(
+        pdf_path,
+        output_folder=output_folder,
+        dpi=dpi,
+        gen_uuids=gen_uuids,
+        max_threads=max_threads,
+    )
 
 
 def convert_pdf(
-    pdf_path: str, output_folder: str, dpi: int = 200, gen_uuids: bool = False
+    pdf_path: str,
+    output_folder: str,
+    dpi: int = 200,
+    gen_uuids: bool = False,
+    max_threads: int = 1,
 ) -> None:
     """
     Converts all pages of a single PDF file to images.
@@ -60,7 +70,9 @@ def convert_pdf(
 
         os.makedirs(pdf_output_folder, exist_ok=True)
 
-        images: List[Image.Image] = convert_from_path(pdf_path, dpi=dpi)
+        images: List[Image.Image] = convert_from_path(
+            pdf_path, dpi=dpi, thread_count=max_threads
+        )
 
         for i, img in enumerate(images):
             img_path = os.path.join(pdf_output_folder, f"page_{i+1}.png")
@@ -75,6 +87,7 @@ def convert_multiple_pdfs(
     output_folder: str = "output_images",
     dpi: int = 200,
     max_workers: Optional[int] = None,
+    max_threads: Optional[int] = 1,
     gen_uuids: Optional[bool] = False,
 ) -> None:
     """
@@ -85,7 +98,11 @@ def convert_multiple_pdfs(
 
     # Wrap extra args with functools.partial to create a pickleable function
     func = partial(
-        worker_wrapper, output_folder=output_folder, dpi=dpi, gen_uuids=gen_uuids
+        worker_wrapper,
+        output_folder=output_folder,
+        dpi=dpi,
+        gen_uuids=gen_uuids,
+        max_threads=max_threads,
     )
 
     with Pool(processes=max_workers) as pool:
