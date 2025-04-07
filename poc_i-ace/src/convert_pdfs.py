@@ -121,22 +121,3 @@ def convert_multiple_pdfs(
                 desc="🛠️  Converting PDFs to imgs",
             ):
                 pass
-
-
-# # Example usage:
-# import time
-# pdf_root_folder = "/home/dny/ws/pdf-content-extraction/poc_i-ace/input"
-# img_output_folder = "/home/dny/ws/pdf-content-extraction/poc_i-ace/output"
-# pdf_file_paths = find_pdfs_in_subfolders(pdf_root_folder)
-# quality = 200
-
-# start = time.time()
-# convert_multiple_pdfs(
-#     pdf_paths=pdf_file_paths,
-#     output_folder=img_output_folder,
-#     dpi=quality
-#     max_workers=len(pdf_file_paths),
-# )
-# end = time.time()
-
-# print(f"Execution time: {end - start:.6f} seconds")

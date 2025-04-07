@@ -39,19 +39,21 @@ def main():
     )
     parser.add_argument(
         "--layoutdet-model",
-        default="/home/dny/ws/pdf-content-extraction/poc_i-ace/models/doclayout_yolo_doctstructbench_imgsz1024.pt",
-        required=False,
+        default=None,
+        required=True,
         type=str,
     )
-    parser.add_argument("--layoutdet-imgsz", default=1024, required=False, type=int)
-    parser.add_argument("--layoutdet-line-width", default=5, required=False, type=int)
-    parser.add_argument("--layoutdet-font-size", default=20, required=False, type=int)
+    parser.add_argument("--layoutdet-imgsz", default=None, required=False, type=int)
     parser.add_argument(
-        "--layoutdet-confidence", default=0.6, required=False, type=float
+        "--layoutdet-line-width", default=None, required=False, type=int
+    )
+    parser.add_argument("--layoutdet-font-size", default=None, required=False, type=int)
+    parser.add_argument(
+        "--layoutdet-confidence", default=0.2, required=False, type=float
     )
     parser.add_argument(
         "--layoutdet_classfilter",
-        default=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+        default=[3],
         required=False,
         type=int,
         nargs="+",
@@ -62,7 +64,6 @@ def main():
     )
     parser.add_argument("--layoutdet-batchsize", default=None, required=False, type=int)
     parser.add_argument("--layoutdet-device", default=None, required=False, type=str)
-    parser.add_argument("--layoutdet-workers", default=None, required=False, type=int)
     parser.add_argument("--layoutdet-skip", default=False, required=False, type=bool)
 
     args = parser.parse_args()
@@ -79,7 +80,6 @@ def main():
             line_width=args.layoutdet_line_width,
             font_size=args.layoutdet_font_size,
             batch_size=args.layoutdet_batchsize,
-            max_workers=args.layoutdet_workers,
             save_folder_extension=args.layoutdet_savefld_ext,
             save_format=args.layoutdet_save_frmt,
             class_filter=args.layoutdet_classfilter,

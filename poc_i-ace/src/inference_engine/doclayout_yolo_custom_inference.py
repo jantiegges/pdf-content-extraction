@@ -2,10 +2,8 @@ from doclayout_yolo import YOLOv10
 from PIL import Image
 from typing import List
 import torch
-from multiprocessing import Pool, cpu_count
 from tqdm import tqdm
 from functools import partial
-from utils import flatten_recursive
 import os
 from tqdm import tqdm
 
@@ -15,17 +13,16 @@ class YoloCustomInference:
     def __init__(
         self,
         model_path: str,
+        line_width: int,
+        font_size: int,
         confidence: float = 0.2,
         device: str = None,
         image_size: int = 1024,
-        line_width: int = 5,
-        font_size: int = 20,
         font: str = "Arial.ttf",
         plot_labels: bool = True,
         plot_probs: bool = True,
         plot_conf: bool = True,
         batch_size: int = 1,
-        max_workers: int = None,
         save_folder_extension: str = "yolo_output",
         save_format: str = ".jpg",
         class_filter: list = None,
@@ -45,7 +42,6 @@ class YoloCustomInference:
             plot_probs:
             plot_conf
             batch_size: for inference. Defaults to 1 (serial).
-            max_workers: for saving results. Defaults to inf.
             save_folder_extension: for saving results, target folder extension.
             save_format: for saving results, image data format.
             class_filter: only plot classes given as names in this list
@@ -70,42 +66,10 @@ class YoloCustomInference:
         self.plot_probs = plot_probs
         self.plot_conf = plot_conf
         self.batch_size = batch_size
-        self.max_workers = max_workers
         self.save_folder_extension = save_folder_extension
         self.save_format = save_format
         self.plot_filter_classes = class_filter
         self.plot_enumeration_tags = enumeration_tags  # enables subplot saving
-
-    def worker_wrapper(
-        self,
-        detections: List[Image.Image],
-    ) -> None:
-        """
-        Wrapper for parallel processing.
-        """
-        for det in detections:
-
-            path_no_ext = os.path.splitext(det.path)[0]
-            parent_folder = os.path.dirname(path_no_ext)
-            file_name = os.path.splitext(os.path.basename(det.path))[0]
-            result_folder = os.path.join(parent_folder, self.save_folder_extension)
-            result_filename = os.path.join(result_folder, file_name + self.save_format)
-
-            os.makedirs(result_folder, exist_ok=True)
-
-            det.plot_ext(
-                pil=True,
-                save=True,
-                filename=result_filename,
-                line_width=self.line_width,
-                font_size=self.font_size,
-                font=self.font,
-                labels=self.plot_labels,
-                probs=self.plot_probs,
-                conf=self.plot_conf,
-                class_filter=self.plot_filter_classes,
-                enumeration_tags=self.plot_enumeration_tags,
-            )
 
     def predict_images(
         self,
@@ -143,17 +107,45 @@ class YoloCustomInference:
             desc="👁️  Analysing layouts",
         ):
 
-            detection_results.append(
-                self.model.predict(
-                    img_batch,
-                    imgsz=self.img_size,
-                    conf=self.confidence,
-                    device=self.device,
-                    verbose=False,
-                )
+            det_res = self.model.predict(
+                img_batch,
+                imgsz=self.img_size,
+                conf=self.confidence,
+                device=self.device,
+                verbose=False,
             )
 
+            for d in det_res:
+                detection_results.append(d)
+
         return detection_results
+
+    def worker_wrapper(
+        self,
+        detection,
+    ) -> None:
+
+        path_no_ext = os.path.splitext(detection.path)[0]
+        parent_folder = os.path.dirname(path_no_ext)
+        file_name = os.path.splitext(os.path.basename(detection.path))[0]
+        result_folder = os.path.join(parent_folder, self.save_folder_extension)
+        result_filename = os.path.join(result_folder, file_name + self.save_format)
+
+        os.makedirs(result_folder, exist_ok=True)
+
+        detection.plot_ext(
+            pil=True,
+            save=True,
+            filename=result_filename,
+            line_width=self.line_width,
+            font_size=self.font_size,
+            font=self.font,
+            labels=self.plot_labels,
+            probs=self.plot_probs,
+            conf=self.plot_conf,
+            class_filter=self.plot_filter_classes,
+            enumeration_tags=self.plot_enumeration_tags,
+        )
 
     def save_results(
         self,
@@ -167,28 +159,14 @@ class YoloCustomInference:
         if not results or len(results) == 0:
             return
 
-        results = flatten_recursive(results)
-
-        max_workers = self.max_workers
-
-        if max_workers is None:
-            max_workers = max(cpu_count() - 1, 1)
+        # results = flatten_recursive(results)
 
         # Wrap extra args with functools.partial to create a pickleable function
         func = partial(self.worker_wrapper)
 
-        if max_workers == 1:
-            for _ in tqdm(
-                map(func, results),
-                total=len(results),
-                desc="📥  Saving detection results",
-            ):
-                pass
-        else:
-            with Pool(processes=max_workers) as pool:
-                for _ in tqdm(
-                    pool.imap_unordered(func, results),
-                    total=len(results),
-                    desc="📥  Saving detection results",
-                ):
-                    pass
+        for _ in tqdm(
+            map(func, results),
+            total=len(results),
+            desc="📥 Saving detection results",
+        ):
+            pass
