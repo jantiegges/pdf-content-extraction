@@ -105,13 +105,22 @@ def convert_multiple_pdfs(
         max_threads=max_threads,
     )
 
-    with Pool(processes=max_workers) as pool:
+    if max_workers == 1:
         for _ in tqdm(
-            pool.imap_unordered(func, pdf_paths),
+            map(func, pdf_paths),
             total=len(pdf_paths),
             desc="🛠️  Converting PDFs to imgs",
         ):
             pass
+
+    else:
+        with Pool(processes=max_workers) as pool:
+            for _ in tqdm(
+                pool.imap_unordered(func, pdf_paths),
+                total=len(pdf_paths),
+                desc="🛠️  Converting PDFs to imgs",
+            ):
+                pass
 
 
 # # Example usage:

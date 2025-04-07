@@ -47,10 +47,22 @@ def main():
     parser.add_argument("--layoutdet-line-width", default=5, required=False, type=int)
     parser.add_argument("--layoutdet-font-size", default=20, required=False, type=int)
     parser.add_argument(
-        "--layoutdet-confidence", default=0.2, required=False, type=float
+        "--layoutdet-confidence", default=0.6, required=False, type=float
+    )
+    parser.add_argument(
+        "--layoutdet_classfilter",
+        default=[1, 1, 1, 1, 1, 1, 1, 1, 1, 1],
+        required=False,
+        type=int,
+        nargs="+",
+        help="class ids to plot in results",
+    )
+    parser.add_argument(
+        "--layoutdet-enumerationtags", default=False, required=False, type=bool
     )
     parser.add_argument("--layoutdet-batchsize", default=None, required=False, type=int)
     parser.add_argument("--layoutdet-device", default=None, required=False, type=str)
+    parser.add_argument("--layoutdet-workers", default=None, required=False, type=int)
     parser.add_argument("--layoutdet-skip", default=False, required=False, type=bool)
 
     args = parser.parse_args()
@@ -66,11 +78,18 @@ def main():
             image_size=args.layoutdet_imgsz,
             line_width=args.layoutdet_line_width,
             font_size=args.layoutdet_font_size,
+            batch_size=args.layoutdet_batchsize,
+            max_workers=args.layoutdet_workers,
+            save_folder_extension=args.layoutdet_savefld_ext,
+            save_format=args.layoutdet_save_frmt,
+            class_filter=args.layoutdet_classfilter,
+            enumeration_tags=args.layoutdet_enumerationtags,
         )
 
     # Preprocessing
     if not args.pdfconversion_skip:
         print("📥 Starting data preprocessing...")
+
         pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
 
         tic = time.time()
@@ -87,11 +106,14 @@ def main():
             gen_uuids=args.pdfconversion_uuids,
         )
         toc = time.time()
-        print(f"⏳ Processing time was {toc - tic:.6f} seconds\n")
+
+        print(f"⏳ Processing took {toc - tic:.6f} seconds\n")
 
     # Layout detection
     if not args.layoutdet_skip:
         print("🧠 Starting layout detection...")
+
+        # Predict
         images = [
             Image.open(f)
             for d in Path(args.output_path).iterdir()
@@ -100,18 +122,21 @@ def main():
             if f.suffix.lower() in [".jpg", ".jpeg", ".png"]
         ]
 
-        save_pars = dict()
-        save_pars["save_to_fld"] = args.layoutdet_savefld_ext
-        save_pars["format"] = args.layoutdet_save_frmt
-
         tic = time.time()
-        layoutdet_model.predict_images(
+        det_res = layoutdet_model.predict_images(
             input_images=images,
-            batch_size=args.layoutdet_batchsize,
-            save_pars=save_pars,
         )
         toc = time.time()
-        print(f"⏳ Processing time was {toc - tic:.6f} seconds\n")
+
+        # Save
+        layoutdet_model.save_results(
+            results=det_res,
+        )
+        save_toc = time.time()
+
+        print(
+            f"⏳ Detection took {toc - tic:.6f} seconds, saving results took {save_toc - toc:.6f} seconds\n"
+        )
 
     print("✳️ All done. Existing.")
 
