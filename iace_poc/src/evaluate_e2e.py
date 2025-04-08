@@ -318,7 +318,7 @@ if __name__ == "__main__":
         "--model-type",
         "-m",
         type=str,
-        default="qwen2_vl",
+        default="qwen_vl2_5_38B",
         choices=model_map.keys(),
         help='Huggingface "model_type".',
     )
