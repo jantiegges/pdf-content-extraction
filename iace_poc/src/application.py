@@ -1,4 +1,3 @@
-import argparse
 import time
 from PIL import Image
 from pathlib import Path
@@ -7,6 +6,7 @@ from tqdm import tqdm
 from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
 from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from vllm import LLM, SamplingParams
+from vllm.utils import FlexibleArgumentParser
 from inference_engine.vllm_inference import (
     run_InternVL2_5_78B_MPO,
     run_InternVL2_5_38B_MPO,
@@ -42,7 +42,7 @@ def main(args):
             font_size=args.layoutdet_font_size,
             batch_size=args.layoutdet_batchsize,
             save_folder_extension=args.layoutdet_savefld_ext,
-            save_format=args.layoutdet_save_frmt,
+            save_format=args.layoutdet_savefrmt,
             class_filter=args.layoutdet_classfilter,
             enumeration_tags=args.layoutdet_enumerationtags,
             box_color=args.layoutdet_boxcolor,
@@ -132,7 +132,7 @@ def main(args):
             for f in f.glob("*")
             if f.suffix.lower()
             in [
-                args.layoutdet_save_frmt,
+                args.layoutdet_savefrmt,
             ]
         ]
 
@@ -200,7 +200,7 @@ def main(args):
 
 
 if __name__ == "__main__":
-    parser = argparse.FlexibleArgumentParser(description="iace poc")
+    parser = FlexibleArgumentParser(description="iace poc")
 
     # I/O paths
     parser.add_argument(
@@ -228,7 +228,7 @@ if __name__ == "__main__":
         "--layoutdet-savefld_ext", default="layout-detection", required=False, type=str
     )
     parser.add_argument(
-        "--layoutdet-save_frmt", default=".jpg", required=False, type=str
+        "--layoutdet-savefrmt", default=".jpg", required=False, type=str
     )
     parser.add_argument(
         "--layoutdet-model",
@@ -260,7 +260,7 @@ if __name__ == "__main__":
         "--layoutdet-confidence", default=0.2, required=False, type=float
     )
     parser.add_argument(
-        "--layoutdet_classfilter",
+        "--layoutdet-classfilter",
         default=[3],
         required=False,
         type=int,
@@ -281,6 +281,7 @@ if __name__ == "__main__":
         default="qwen2_vl",
         choices=vl_model_map.keys(),
         help='Huggingface "model_type".',
+        required=False,
     )
     parser.add_argument(
         "--vlocr-batchsize",
@@ -309,7 +310,7 @@ if __name__ == "__main__":
         "--prompt",
         type=str,
         default=None,
-        required=True,
+        required=False,
     )
     parser.add_argument("--vlocr-skip", default=False, required=False, type=bool)
 
