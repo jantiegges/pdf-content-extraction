@@ -7,33 +7,106 @@ import pandas as pd
 
 model_folderpath = "../models"
 
+# # LLaVA-OneVision 8B
+# def run_llava_onevision8(questions: list[str], modality: str):
 
-# Deepseek-VL2
-def run_deepseek_vl2(questions: list[str], modality: str):
+#     assert modality == "image"
+
+#     prompts = [
+#         f"<|im_start|>user <image>\n{question}<|im_end|> \
+#     <|im_start|>assistant\n"
+#         for question in questions
+#     ]
+
+#     llm = LLM(
+#         model=model_folderpath + "/llava-onevision_8B",
+#         max_model_len=16384,
+#         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+#     )
+#     stop_token_ids = None
+#     return llm, prompts, stop_token_ids
+
+
+# # LLaVA-OneVision 72B
+# def run_llava_onevision72(questions: list[str], modality: str):
+
+#     assert modality == "image"
+
+#     prompts = [
+#         f"<|im_start|>user <image>\n{question}<|im_end|> \
+#     <|im_start|>assistant\n"
+#         for question in questions
+#     ]
+
+#     llm = LLM(
+#         model=model_folderpath + "/llava-onevision_72B",
+#         max_model_len=16384,
+#         tensor_parallel_size=2,
+#         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+#     )
+#     stop_token_ids = None
+#     return llm, prompts, stop_token_ids
+
+
+# # Qwen25-VL 7B
+# def run_qwen2_vl(questions: list[str], modality: str):
+
+#     assert modality == "image"
+
+#     model_name = model_folderpath + "/qwen_vl2_5_7B"
+
+#     llm = LLM(
+#         model=model_name,
+#         max_model_len=4096,
+#         max_num_seqs=5,
+#         # Note - mm_processor_kwargs can also be passed to generate/chat calls
+#         mm_processor_kwargs={
+#             "min_pixels": 28 * 28,
+#             "max_pixels": 1280 * 28 * 28,
+#         },
+#         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+#     )
+
+#     placeholder = "<|image_pad|>"
+
+#     prompts = [
+#         (
+#             "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n"
+#             f"<|im_start|>user\n<|vision_start|>{placeholder}<|vision_end|>"
+#             f"{question}<|im_end|>\n"
+#             "<|im_start|>assistant\n"
+#         )
+#         for question in questions
+#     ]
+#     stop_token_ids = None
+#     return llm, prompts, stop_token_ids
+#
+# # Deepseek-VL2
+# def run_deepseek_vl2(questions: list[str], modality: str):
+#     assert modality == "image"
+
+#     model_name = model_folderpath + "/deepseek-vl2-small"
+
+#     llm = LLM(
+#         model=model_name,
+#         max_model_len=4096,
+#         max_num_seqs=2,
+#         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+#         hf_overrides={"architectures": ["DeepseekVLV2ForCausalLM"]},
+#     )
+
+#     prompts = [
+#         f"<|User|>: <image>\n{question}\n\n<|Assistant|>:" for question in questions
+#     ]
+#     stop_token_ids = None
+#     return llm, prompts, stop_token_ids
+
+
+# InternVL InternVL2.5-78B-MPO
+def run_InternVL2_5_78B_MPO(questions: list[str], modality: str):
     assert modality == "image"
 
-    model_name = model_folderpath + "/deepseek-vl2-small"
-
-    llm = LLM(
-        model=model_name,
-        max_model_len=4096,
-        max_num_seqs=2,
-        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
-        hf_overrides={"architectures": ["DeepseekVLV2ForCausalLM"]},
-    )
-
-    prompts = [
-        f"<|User|>: <image>\n{question}\n\n<|Assistant|>:" for question in questions
-    ]
-    stop_token_ids = None
-    return llm, prompts, stop_token_ids
-
-
-# InternVL InternVL2.5-38B
-def run_internvl38(questions: list[str], modality: str):
-    assert modality == "image"
-
-    model_name = model_folderpath + "/intern_vl2_5_38B"
+    model_name = model_folderpath + "/InternVL2_5_78B_MPO"
 
     llm = LLM(
         model=model_name,
@@ -59,11 +132,11 @@ def run_internvl38(questions: list[str], modality: str):
     return llm, prompts, stop_token_ids
 
 
-# InternVL InternVL2.5-8B
-def run_internvl8(questions: list[str], modality: str):
+# InternVL InternVL2.5-38B-MPO
+def run_InternVL2_5_38B_MPO(questions: list[str], modality: str):
     assert modality == "image"
 
-    model_name = model_folderpath + "/intern_vl2_5_8B"
+    model_name = model_folderpath + "/InternVL2_5_38B_MPO"
 
     llm = LLM(
         model=model_name,
@@ -89,63 +162,23 @@ def run_internvl8(questions: list[str], modality: str):
     return llm, prompts, stop_token_ids
 
 
-# LLaVA-OneVision 8B
-def run_llava_onevision8(questions: list[str], modality: str):
+# Qwen2.5-VL 72B
+def run_qwen_vl2_5_72B(questions: list[str], modality: str):
 
     assert modality == "image"
 
-    prompts = [
-        f"<|im_start|>user <image>\n{question}<|im_end|> \
-    <|im_start|>assistant\n"
-        for question in questions
-    ]
-
-    llm = LLM(
-        model=model_folderpath + "/llava-onevision_8B",
-        max_model_len=16384,
-        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
-    )
-    stop_token_ids = None
-    return llm, prompts, stop_token_ids
-
-
-# LLaVA-OneVision 72B
-def run_llava_onevision72(questions: list[str], modality: str):
-
-    assert modality == "image"
-
-    prompts = [
-        f"<|im_start|>user <image>\n{question}<|im_end|> \
-    <|im_start|>assistant\n"
-        for question in questions
-    ]
-
-    llm = LLM(
-        model=model_folderpath + "/llava-onevision_72B",
-        max_model_len=16384,
-        tensor_parallel_size=2,
-        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
-    )
-    stop_token_ids = None
-    return llm, prompts, stop_token_ids
-
-
-# Qwen2-VL 7B
-def run_qwen2_vl(questions: list[str], modality: str):
-
-    assert modality == "image"
-
-    model_name = model_folderpath + "/qwen_vl2_5_7B"
+    model_name = model_folderpath + "/qwen_vl2_5_72B"
 
     llm = LLM(
         model=model_name,
         max_model_len=4096,
         max_num_seqs=5,
-        # Note - mm_processor_kwargs can also be passed to generate/chat calls
         mm_processor_kwargs={
             "min_pixels": 28 * 28,
             "max_pixels": 1280 * 28 * 28,
+            "fps": 1,
         },
+        tensor_parallel_size=2,
         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
     )
 
@@ -164,7 +197,42 @@ def run_qwen2_vl(questions: list[str], modality: str):
     return llm, prompts, stop_token_ids
 
 
-# Qwen2.5-VL 72B
+# Qwen2.5-VL 38B
+def run_qwen_vl2_5_38B(questions: list[str], modality: str):
+
+    assert modality == "image"
+
+    model_name = model_folderpath + "/qwen_vl2_5_38B"
+
+    llm = LLM(
+        model=model_name,
+        max_model_len=4096,
+        max_num_seqs=5,
+        mm_processor_kwargs={
+            "min_pixels": 28 * 28,
+            "max_pixels": 1280 * 28 * 28,
+            "fps": 1,
+        },
+        tensor_parallel_size=2,
+        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+    )
+
+    placeholder = "<|image_pad|>"
+
+    prompts = [
+        (
+            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n"
+            f"<|im_start|>user\n<|vision_start|>{placeholder}<|vision_end|>"
+            f"{question}<|im_end|>\n"
+            "<|im_start|>assistant\n"
+        )
+        for question in questions
+    ]
+    stop_token_ids = None
+    return llm, prompts, stop_token_ids
+
+
+# Qwen2.5-VL
 def run_qwen2_5_vl(questions: list[str], modality: str):
 
     assert modality == "image"
@@ -199,14 +267,59 @@ def run_qwen2_5_vl(questions: list[str], modality: str):
     return llm, prompts, stop_token_ids
 
 
+# Molmo 72B
+def run_Molmo_72B(questions: list[str], modality: str):
+    assert modality == "image"
+
+    model_name = model_folderpath + "/Molmo_72B"
+
+    llm = LLM(
+        model=model_name,
+        trust_remote_code=True,
+        max_model_len=4096,
+        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+    )
+
+    tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
+    messages = [[{f"<image>\n{question}"}] for question in questions]
+    prompts = tokenizer.apply_chat_template(
+        messages, tokenize=False, add_generation_prompt=True
+    )
+
+    stop_tokens = ["<|endoftext|>"]
+    stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
+    return llm, prompts, stop_token_ids
+
+
+# Ovis2 34B
+def run_ovis2_34B(questions: list[str], modality: str):
+    assert modality == "image"
+
+    model_name = model_folderpath + "/ovis2_34B"
+
+    llm = LLM(
+        model=model_name,
+        max_model_len=4096,
+        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+    )
+
+    prompts = [f"<image>\n{question}\n:" for question in questions]
+    stop_token_ids = None
+    return llm, prompts, stop_token_ids
+
+
 model_map = {
-    "qwen2_vl_7B": run_qwen2_vl,  # 7B
-    "llava-onevision_8B": run_llava_onevision8,  # 8B
-    "deepseek_vl_v2_16B": run_deepseek_vl2,  # 16B
-    "InternVL2_5_38B": run_internvl38,  # 38B
-    "InternVL2_5_8B": run_internvl8,  # 8B
-    "qwen2_5_vl_72B": run_qwen2_5_vl,  # 72B
-    "llava-onevision72_72B": run_llava_onevision72,  # 72B
+    "InternVL2_5_78B_MPO": run_InternVL2_5_78B_MPO,
+    "InternVL2_5_38B_MPO": run_InternVL2_5_38B_MPO,
+    "qwen_vl2_5_72B": run_qwen_vl2_5_72B,
+    "qwen_vl2_5_38B": run_qwen_vl2_5_38B,
+    "ovis2_34B": run_ovis2_34B,  # 7B
+    "Molmo_72B": run_Molmo_72B,  # 8B
+    # "deepseek_vl_v2_16B": run_deepseek_vl2,  # 16B
+    # "InternVL2_5_38B": run_internvl38,  # 38B
+    # "InternVL2_5_8B": run_internvl8,  # 8B
+    # "qwen2_5_vl_72B": run_qwen2_5_vl,  # 72B
+    # "llava-onevision72_72B": run_llava_onevision72,  # 72B
 }
 
 
@@ -327,7 +440,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--temperature",
         type=float,
-        default=0.2,
+        default=0.0,
         required=False,
     )
     parser.add_argument(
