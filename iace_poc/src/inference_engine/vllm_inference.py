@@ -5,7 +5,7 @@ model_folderpath = "models"
 
 
 # InternVL InternVL2.5-78B
-def run_InternVL2_5_78B(questions: list[str], modality: str, args):
+def run_intern_vl25_78B(questions: list[str], modality: str, args):
     assert modality == "image"
 
     model_name = model_folderpath + "/InternVL2_5_78B"
@@ -36,7 +36,7 @@ def run_InternVL2_5_78B(questions: list[str], modality: str, args):
 
 
 # InternVL InternVL2.5-38B
-def run_InternVL2_5_38B_MPO(questions: list[str], modality: str, args):
+def run_intern_vl25_38B(questions: list[str], modality: str, args):
     assert modality == "image"
 
     model_name = model_folderpath + "/InternVL2_5_38B"

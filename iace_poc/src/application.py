@@ -13,8 +13,8 @@ from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from vllm import LLM, SamplingParams
 from vllm.utils import FlexibleArgumentParser
 from inference_engine.vllm_inference import (
-    run_InternVL2_5_78B_MPO,
-    run_InternVL2_5_38B_MPO,
+    run_intern_vl25_78B,
+    run_intern_vl25_38B,
     run_qwen_vl2_5_72B,
     run_qwen_vl2_5_38B,
     run_ovis2_34B,
@@ -23,8 +23,8 @@ from inference_engine.vllm_inference import (
 from inference_engine.gemini_inference import call_gemini_2_0_flash
 
 vl_model_map = {
-    "InternVL2_5_78B": run_InternVL2_5_78B,
-    "InternVL2_5_38B": run_InternVL2_5_38B,
+    "InternVL2_5_78B": run_intern_vl25_78B,
+    "InternVL2_5_38B": run_intern_vl25_38B,
     "qwen_vl2_5_72B": run_qwen_vl2_5_72B,
     "qwen_vl2_5_38B": run_qwen_vl2_5_38B,
     "ovis2_34B": run_ovis2_34B,
