@@ -131,7 +131,7 @@ def main(args):
             for lora_request in req_data.lora_requests:
                 llm.llm_engine.add_lora(lora_request=lora_request)
 
-        prompts = [prompts[0]]  # hijack `prompts`
+        prompts = [req_data.prompts[0]]  # hijack `prompts`
 
         sampling_params = SamplingParams(
             temperature=args.temperature,
