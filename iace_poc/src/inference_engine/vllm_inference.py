@@ -39,7 +39,9 @@ def run_internvl_78B(questions: list[str], modality: str, args) -> ModelRequestD
     # please refer to the model card for the correct "stop words":
     # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
     stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
-    stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
+    stop_token_ids = [
+        tokenizer.convert_tokens_to_ids(i) for i in stop_tokens if i is not None
+    ]
 
     return ModelRequestData(
         engine_args=engine_args,
@@ -73,7 +75,9 @@ def run_internvl_38B(questions: list[str], modality: str, args) -> ModelRequestD
     # please refer to the model card for the correct "stop words":
     # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
     stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
-    stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
+    stop_token_ids = [
+        tokenizer.convert_tokens_to_ids(i) for i in stop_tokens if i is not None
+    ]
 
     return ModelRequestData(
         engine_args=engine_args,
