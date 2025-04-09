@@ -78,4 +78,4 @@ def loop_through_folders(folderpath: str) -> None:
         print(f"An error occurred: {e}")
 
 
-loop_through_folders("/home/dnygrt/ws/pdf-content-extraction/iace_poc/output")
+loop_through_folders("/home/dny/ws/pdf-content-extraction/iace_poc/output")

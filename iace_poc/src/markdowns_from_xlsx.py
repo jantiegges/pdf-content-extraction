@@ -52,7 +52,7 @@ def xlsx_to_markdown_files(xlsx_path: str) -> None:
     os.makedirs(os.path.join(abs_folder_path, folder_name), exist_ok=True)
 
     # Iterate through rows starting from the second row (index 1)
-    for index, row in df.iloc[1:].iterrows():
+    for index, row in df.iloc[0:].iterrows():
         try:
             file_name = str(row.iloc[0])  # first column
             file_content = str(row.iloc[1])  # second column
@@ -111,4 +111,4 @@ def loop_through_folders(folderpath: str) -> None:
         print(f"An error occurred: {e}")
 
 
-loop_through_folders("/home/dnygrt/ws/pdf-content-extraction/iace_poc/output")
+loop_through_folders("/home/dny/ws/pdf-content-extraction/iace_poc/output")
