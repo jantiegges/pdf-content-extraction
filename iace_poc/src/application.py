@@ -231,7 +231,6 @@ def main(args):
                         generated_text = gen_txt.text.strip()
                         responses.append(generated_text)
                         responses_pths.append(batched_prompts_pths[i][j])
-                        print(generated_text)
 
         else:
             raise ValueError("Invalid VL OCR batchsize")
