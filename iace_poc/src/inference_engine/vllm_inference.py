@@ -1,6 +1,5 @@
 from transformers import AutoTokenizer
 from vllm import LLM
-import logging
 
 model_folderpath = "models"
 
