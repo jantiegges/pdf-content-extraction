@@ -29,7 +29,7 @@ vl_model_map = {
     "qwen_vl2_5_38B": run_qwen_vl2_5_38B,
     "ovis2_34B": run_ovis2_34B,
     "Molmo_72B": run_Molmo_72B,
-    "gemini-2.5-pro-exp-03-25": call_gemini_2_0_flash,
+    "gemini-2.0-flash-exp": call_gemini_2_0_flash,
 }
 
 
@@ -204,6 +204,12 @@ def main(args):
                 if "gemini" not in vl_model:
                     outputs = llm.generate(pmt, sampling_params=sampling_params)
                 else:
+                    if (i + 1) % args.gemini_nlimit == 0:
+
+                        print("Pausing gemini API calls...")
+                        time.sleep(args.gemini_timelimit)
+                        print("Resuming gemini API calls...")
+
                     outputs = llm.models.generate_content(
                         model=pmt["model"], contents=pmt["contents"]
                     )
@@ -455,6 +461,20 @@ if __name__ == "__main__":
         required=False,
         type=str,
         help="Gemini API key, needed if model is gemini",
+    )
+    parser.add_argument(
+        "--gemini-timelimit",
+        default=61,
+        required=False,
+        type=int,
+        help="Number of seconds to pause between API calls",
+    )
+    parser.add_argument(
+        "--gemini-nlimit",
+        default=15,
+        required=False,
+        type=int,
+        help="Number of prompts to progress between pauses to API calls",
     )
     parser.add_argument(
         "--vlocr_maxworkers",
