@@ -124,7 +124,7 @@ def main(args):
         modality = "image"
         questions = [args.prompt]
         req_data = vl_model_map[vl_model](questions, modality, args)
-        engine_args = asdict(req_data.engine_args) | {"seed": args.seed}
+        engine_args = asdict(req_data.engine_args) | {"seed": 0}
         llm = LLM(**engine_args)
 
         if req_data.lora_requests:
