@@ -40,7 +40,9 @@ def run_internvl_78B(questions: list[str], modality: str, args) -> ModelRequestD
     # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
     stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
     stop_token_ids = [
-        tokenizer.convert_tokens_to_ids(i) for i in stop_tokens if i is not None
+        tokenizer.convert_tokens_to_ids(i)
+        for i in stop_tokens
+        if (i is not None and tokenizer.convert_tokens_to_ids(i) is not None)
     ]
 
     return ModelRequestData(
@@ -76,7 +78,9 @@ def run_internvl_38B(questions: list[str], modality: str, args) -> ModelRequestD
     # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
     stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
     stop_token_ids = [
-        tokenizer.convert_tokens_to_ids(i) for i in stop_tokens if i is not None
+        tokenizer.convert_tokens_to_ids(i)
+        for i in stop_tokens
+        if (i is not None and tokenizer.convert_tokens_to_ids(i) is not None)
     ]
 
     return ModelRequestData(
