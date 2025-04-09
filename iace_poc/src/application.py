@@ -54,25 +54,6 @@ def main(args):
             txt_color=args.layoutdet_txtcolor,
         )
 
-    # Init VL OCR model
-    if not args.vlocr_skip:
-
-        vl_model = args.vlocr_model
-        if vl_model not in vl_model_map:
-            raise ValueError(f"Model type {vl_model} is not supported.")
-
-        modality = "image"
-        questions = [args.prompt]
-        print(args.prompt)
-        llm, prompts, stop_token_ids = vl_model_map[vl_model](questions, modality, args)
-        prompts = [prompts[0]]  # hijack `prompts`
-
-        sampling_params = SamplingParams(
-            temperature=args.temperature,
-            max_tokens=args.max_tokens,
-            stop_token_ids=stop_token_ids,
-        )
-
     # Preprocessing
     if not args.pdfconversion_skip:
         print("🛠️ Starting data preprocessing...")
@@ -132,6 +113,22 @@ def main(args):
     if not args.vlocr_skip:
         print("🪄 Starting VL OCR...")
 
+        # Start model
+        vl_model = args.vlocr_model
+        if vl_model not in vl_model_map:
+            raise ValueError(f"Model type {vl_model} is not supported.")
+
+        modality = "image"
+        questions = [args.prompt]
+        llm, prompts, stop_token_ids = vl_model_map[vl_model](questions, modality, args)
+        prompts = [prompts[0]]  # hijack `prompts`
+
+        sampling_params = SamplingParams(
+            temperature=args.temperature,
+            max_tokens=args.max_tokens,
+            stop_token_ids=stop_token_ids,
+        )
+
         # Prepare prompts
         image_files = [
             f
@@ -166,8 +163,8 @@ def main(args):
                     }
 
             inputs = {
-                "prompt": "prompts[0]",
-                "multi_modal_data": {"image": img},
+                "prompt": prompts[0],
+                "multi_modal_data": {modality: img},
             }
 
             with lock_prepared_prompts:

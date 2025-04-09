@@ -5,7 +5,7 @@ from PIL import Image
 import os
 import pandas as pd
 
-model_folderpath = "../models"
+model_folderpath = "models"
 
 
 # InternVL InternVL2.5-78B-MPO
