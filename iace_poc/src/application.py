@@ -20,6 +20,7 @@ from inference_engine.vllm_inference import (
     run_ovis2_34B,
     run_Molmo_72B,
 )
+from inference_engine.gemini_inference import call_gemini_2_0_flash
 
 vl_model_map = {
     "InternVL2_5_78B_MPO": run_InternVL2_5_78B_MPO,
@@ -28,6 +29,7 @@ vl_model_map = {
     "qwen_vl2_5_38B": run_qwen_vl2_5_38B,
     "ovis2_34B": run_ovis2_34B,
     "Molmo_72B": run_Molmo_72B,
+    "gemini-2.0-flash-exp": call_gemini_2_0_flash,
 }
 
 
@@ -162,10 +164,13 @@ def main(args):
                         "description": [],
                     }
 
-            inputs = {
-                "prompt": prompts[0],
-                "multi_modal_data": {modality: img},
-            }
+            if "gemini" not in vl_model:
+                inputs = {
+                    "prompt": prompts[0],
+                    "multi_modal_data": {modality: img},
+                }
+            else:
+                inputs = {"model": vl_model, "contents": [prompts[0], img]}
 
             with lock_prepared_prompts:
                 prepared_prompts.append(inputs)
@@ -196,12 +201,16 @@ def main(args):
                     desc="🧿 Extracting content",
                 )
             ):
-                outputs = llm.generate(pmt, sampling_params=sampling_params)
+                if "gemini" not in vl_model:
+                    outputs = llm.generate(pmt, sampling_params=sampling_params)
+                else:
+                    outputs = llm.models.generate_content(
+                        model=pmt["model"], contents=pmt["contents"]
+                    )
 
-                for o in outputs:
-                    generated_text = o.outputs[0].text.strip()
-                    responses.append(generated_text)
-                    responses_pths.append(prepared_prompts_pths[i])
+                generated_text = outputs.text.strip()
+                responses.append(generated_text)
+                responses_pths.append(prepared_prompts_pths[i])
 
         # Batched processing
         elif args.vlocr_batchsize > 1:
@@ -222,9 +231,12 @@ def main(args):
                     desc="🧿 Extracting content",
                 )
             ):
-                batched_outputs = llm.generate(
-                    pmt_batch, sampling_params=sampling_params
-                )
+                if "gemini" not in vl_model:
+                    batched_outputs = llm.generate(
+                        pmt_batch, sampling_params=sampling_params
+                    )
+                else:
+                    batched_outputs = llm.models.batch_generate_content(pmt_batch)
 
                 for j, rsp_batch in enumerate(batched_outputs):
                     for gen_txt in rsp_batch.outputs:
@@ -435,6 +447,13 @@ if __name__ == "__main__":
         choices=vl_model_map.keys(),
         help='Huggingface "model_type".',
         required=False,
+    )
+    parser.add_argument(
+        "--gemini-apikey",
+        default=None,
+        required=False,
+        type=str,
+        help="Gemini API key, needed if model is gemini",
     )
     parser.add_argument(
         "--vlocr_maxworkers",
