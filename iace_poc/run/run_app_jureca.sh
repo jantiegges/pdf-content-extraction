@@ -15,8 +15,8 @@ python src/application.py \
     --pdfconversion-skip True \
     --layoutdet-skip True \
     --vlocr-model qwen_vl2_5_38B \
-    --vlocr-batchsize 1 \
-    --max-tokens 8196 \
-    --prompt "Please extract the content of this slide in correct Markdown format. Use Latex to display formulas and for images & figures, add a short description in the following format [image-X:<image_description>]. Only describe images & figures that have been marked with a blue bounding-box and assign them the number which is displayed on the left top corner of the corresponding bounding-box as X in the previously mentioned formate, for example [image-1:<image_description>] if the number of that bounding-box is 1." \
+    --vlocr-batchsize 10 \
+    --max-tokens 4096 \
+    --prompt "Please extract the content of this slide in correct Markdown format. Use Latex to display formulas and for images & figures, add a short description in the following format [image-X:<image_description>]. Only describe images & figures that have been marked with a blue bounding-box and assign them the number which is displayed on the left top corner of the corresponding bounding-box as X in the previously mentioned formate, for example [image-1:<image_description>] if the number of that bounding-box is 1. Do not mention any page numbers, sources or information about the lecture series. Now directly start with the markdown output without any further comment:" \
     --pdfconversion-uuids True
     #--pdfconversion-dpi 200 \
