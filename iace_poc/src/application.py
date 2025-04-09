@@ -208,7 +208,7 @@ def main(args):
                         model=pmt["model"], contents=pmt["contents"]
                     )
 
-                generated_text = outputs.text.strip() if outputs else " "
+                generated_text = outputs.text.strip() if outputs.text else " "
                 responses.append(generated_text)
                 responses_pths.append(prepared_prompts_pths[i])
 
