@@ -16,7 +16,7 @@ class ModelRequestData(NamedTuple):
 def run_internvl_78B(questions: list[str], modality: str, args) -> ModelRequestData:
     assert modality == "image"
 
-    model_name = model_folderpath + "/intervl_78B"
+    model_name = model_folderpath + "/InternVL2_5_78B"
 
     engine_args = EngineArgs(
         model=model_name,
@@ -51,7 +51,7 @@ def run_internvl_78B(questions: list[str], modality: str, args) -> ModelRequestD
 def run_internvl_38B(questions: list[str], modality: str, args) -> ModelRequestData:
     assert modality == "image"
 
-    model_name = model_folderpath + "/intervl_38B"
+    model_name = model_folderpath + "/InternVL2_5_38B"
 
     engine_args = EngineArgs(
         model=model_name,
