@@ -29,7 +29,7 @@ vl_model_map = {
     "qwen_vl2_5_38B": run_qwen_vl2_5_38B,
     "ovis2_34B": run_ovis2_34B,
     "Molmo_72B": run_Molmo_72B,
-    "gemini-2.0-flash-exp": call_gemini_2_0_flash,
+    "gemini-2.5-pro-exp-03-25": call_gemini_2_0_flash,
 }
 
 
@@ -208,7 +208,7 @@ def main(args):
                         model=pmt["model"], contents=pmt["contents"]
                     )
 
-                generated_text = outputs.text.strip()
+                generated_text = outputs.text.strip() if outputs else " "
                 responses.append(generated_text)
                 responses_pths.append(prepared_prompts_pths[i])
 
