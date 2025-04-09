@@ -1,9 +1,14 @@
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from collections import defaultdict
+import threading
+
 import time
 from PIL import Image
 from pathlib import Path
-import torch
 from tqdm import tqdm
+import pandas as pd
 from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
+import torch
 from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from vllm import LLM, SamplingParams
 from vllm.utils import FlexibleArgumentParser
@@ -49,9 +54,28 @@ def main(args):
             txt_color=args.layoutdet_txtcolor,
         )
 
+    # Init VL OCR model
+    if not args.vlocr_skip:
+
+        vl_model = args.vlocr_model
+        if vl_model not in vl_model_map:
+            raise ValueError(f"Model type {vl_model} is not supported.")
+
+        modality = "image"
+        questions = [args.prompt]
+        print(args.prompt)
+        llm, prompts, stop_token_ids = vl_model_map[vl_model](questions, modality, args)
+        prompts = [prompts[0]]  # hijack `prompts`
+
+        sampling_params = SamplingParams(
+            temperature=args.temperature,
+            max_tokens=args.max_tokens,
+            stop_token_ids=stop_token_ids,
+        )
+
     # Preprocessing
     if not args.pdfconversion_skip:
-        print("📥 Starting data preprocessing...")
+        print("🛠️ Starting data preprocessing...")
 
         pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
 
@@ -106,25 +130,9 @@ def main(args):
 
     # VL OCR
     if not args.vlocr_skip:
-        print("🧿 Starting VL OCR...")
-
-        # Init vision language model
-        vl_model = args.vlocr_model
-        if vl_model not in vl_model_map:
-            raise ValueError(f"Model type {vl_model} is not supported.")
-
-        modality = "image"
-        questions = [args.prompt]
-        llm, prompts, stop_token_ids = vl_model_map[vl_model](questions, modality)
-        prompts = [prompts[0]]  # hijack `prompts`
+        print("🪄 Starting VL OCR...")
 
         # Prepare prompts
-        sampling_params = SamplingParams(
-            temperature=args.temperature,
-            max_tokens=args.max_tokens,
-            stop_token_ids=stop_token_ids,
-        )
-
         image_files = [
             f
             for f in Path(args.output_path).rglob("*")
@@ -136,34 +144,67 @@ def main(args):
             ]
         ]
 
+        unique_output_paths = defaultdict(
+            lambda: {"image_names": [], "description": []}
+        )
         prepared_prompts = []
+        prepared_prompts_pths = []
 
-        for ipath in image_files:
+        lock_output_paths = threading.Lock()
+        lock_prepared_prompts = threading.Lock()
+
+        def process_image(ipath):
+            parent_path = ipath.parent.parent
 
             img = Image.open(ipath).convert("RGB")
-            inputs = {
-                "prompt": prompts[0],
-                "multi_modal_data": {modality: img},
-            }
-            prepared_prompts.append(inputs)
 
+            with lock_output_paths:
+                if parent_path not in unique_output_paths:
+                    unique_output_paths[parent_path] = {
+                        "image_names": [],
+                        "description": [],
+                    }
+
+            inputs = {
+                "prompt": "prompts[0]",
+                "multi_modal_data": {"image": img},
+            }
+
+            with lock_prepared_prompts:
+                prepared_prompts.append(inputs)
+                prepared_prompts_pths.append(ipath)
+
+        with ThreadPoolExecutor(max_workers=args.vlocr_maxworkers) as executor:
+            futures = [executor.submit(process_image, ipath) for ipath in image_files]
+            for _ in tqdm(
+                as_completed(futures),
+                total=len(futures),
+                desc="🛠️ Preparing image-text prompts",
+            ):
+                pass
+
+        # Generate responses
         tic = time.time()
 
         responses = []
+        responses_pths = []
 
         # Serial processing
         if args.vlocr_batchsize == 1:
 
-            for pmt in tqdm(
-                prepared_prompts,
-                total=len(prepared_prompts),
-                desc="🧿  Extracting content",
+            for i, pmt in enumerate(
+                tqdm(
+                    prepared_prompts,
+                    total=len(prepared_prompts),
+                    desc="🧿 Extracting content",
+                )
             ):
                 outputs = llm.generate(pmt, sampling_params=sampling_params)
 
                 for o in outputs:
                     generated_text = o.outputs[0].text.strip()
                     responses.append(generated_text)
+                    responses_pths.append(prepared_prompts_pths[i])
                     print(generated_text)
 
         # Batched processing
@@ -173,28 +214,61 @@ def main(args):
                 prepared_prompts[i : i + args.vlocr_batchsize]
                 for i in range(0, len(prepared_prompts), args.vlocr_batchsize)
             ]
+            batched_prompts_pths = [
+                prepared_prompts_pths[i : i + args.vlocr_batchsize]
+                for i in range(0, len(prepared_prompts_pths), args.vlocr_batchsize)
+            ]
 
-            for pmt_batch in tqdm(
-                batched_prompts,
-                total=len(batched_prompts),
-                desc="🧿  Extracting content",
+            for i, pmt_batch in enumerate(
+                tqdm(
+                    batched_prompts,
+                    total=len(batched_prompts),
+                    desc="🧿 Extracting content",
+                )
             ):
                 batched_outputs = llm.generate(
                     pmt_batch, sampling_params=sampling_params
                 )
 
-                for rsp_batch in batched_outputs:
+                for j, rsp_batch in enumerate(batched_outputs):
                     for gen_txt in rsp_batch.outputs:
                         generated_text = gen_txt.text.strip()
                         responses.append(generated_text)
+                        responses_pths.append(batched_prompts_pths[i][j])
                         print(generated_text)
 
         else:
-            pass
+            raise ValueError("Invalid VL OCR batchsize")
 
         toc = time.time()
 
         print(f"⏳ VL OCR took {toc - tic:.6f} seconds")
+
+        tic = time.time()
+
+        # Save outputs as xlsx
+        for ipath, answers in zip(responses_pths, responses):
+
+            unique_output_paths[ipath.parent.parent]["image_names"].append(ipath.name)
+            unique_output_paths[ipath.parent.parent]["description"].append(answers)
+
+        for this_path, data in unique_output_paths.items():
+
+            img_names = data["image_names"]
+            descr = data["description"]
+            this_path_extension = Path(this_path) / args.vlocr_savefld_ext
+            this_path_extension.mkdir(exist_ok=True)
+
+            df = pd.DataFrame({"image name": img_names, "description": descr})
+            df["page_num"] = df["image name"].str.extract(r"page_(\d+)").astype(int)
+            df = df.sort_values(by="page_num").drop(columns="page_num")
+
+            excel_filename = str(this_path_extension) + "/" + args.vlocr_model + ".xlsx"
+            df.to_excel(excel_filename, index=False, header=True)
+
+        toc = time.time()
+
+        print(f"⏳ Saving results took {toc - toc:.6f} seconds\n")
 
     print("✳️ All done. Existing.")
 
@@ -204,46 +278,86 @@ if __name__ == "__main__":
 
     # I/O paths
     parser.add_argument(
-        "--input-path",
-        required=True,
-        type=str,
+        "--input-path", required=True, type=str, help="Path to input PDF files"
     )
-    parser.add_argument("--output-path", required=True, type=str)
+    parser.add_argument(
+        "--output-path", required=True, type=str, help="Path for extraction results"
+    )
 
     # PDF conversion to img
-    parser.add_argument("--pdfconversion-dpi", default=200, required=False, type=int)
     parser.add_argument(
-        "--pdfconversion-workers", default=None, required=False, type=int
+        "--pdfconversion-dpi",
+        default=200,
+        required=False,
+        type=int,
+        help="PDF conversion quality (x-y)",
     )
-    parser.add_argument("--pdfconversion-threads", default=2, required=False, type=int)
     parser.add_argument(
-        "--pdfconversion-uuids", default=False, required=False, type=bool
+        "--pdfconversion-workers",
+        default=None,
+        required=False,
+        type=int,
+        help="Num workers for pdf conversion. Defaults to as needed",
     )
     parser.add_argument(
-        "--pdfconversion-skip", default=False, required=False, type=bool
+        "--pdfconversion-threads",
+        default=2,
+        required=False,
+        type=int,
+        help="Num threads for single PDF conversion. Defaults to 2",
+    )
+    parser.add_argument(
+        "--pdfconversion-uuids",
+        default=False,
+        required=False,
+        type=bool,
+        help="Generate output folders with uuids",
+    )
+    parser.add_argument(
+        "--pdfconversion-skip",
+        default=False,
+        required=False,
+        type=bool,
+        help="Skip PDF conversion step",
     )
 
     # Layout detection
     parser.add_argument(
-        "--layoutdet-savefld_ext", default="layout-detection", required=False, type=str
+        "--layoutdet-savefld-ext",
+        default="layout-detection",
+        required=False,
+        type=str,
+        help="Folder name to save layout detection results",
     )
     parser.add_argument(
-        "--layoutdet-savefrmt", default=".jpg", required=False, type=str
+        "--layoutdet-savefrmt",
+        default=".jpg",
+        required=False,
+        type=str,
+        help="Image format for saving layout detection results",
     )
     parser.add_argument(
         "--layoutdet-model",
         default=None,
         required=True,
         type=str,
+        help="Path to layout detection model",
     )
     parser.add_argument("--layoutdet-imgsz", default=1024, required=False, type=int)
-    parser.add_argument("--layoutdet-line-width", default=6, required=False, type=int)
+    parser.add_argument(
+        "--layoutdet-line-width",
+        default=6,
+        required=False,
+        type=int,
+        help="Bounding box line width",
+    )
     parser.add_argument(
         "--layoutdet-boxcolor",
         default=(255, 0, 0),
         required=False,
         type=int,
         nargs="+",
+        help="Bounding box frame color",
     )
     parser.add_argument(
         "--layoutdet-txtcolor",
@@ -251,13 +365,28 @@ if __name__ == "__main__":
         required=False,
         type=int,
         nargs="+",
+        help="Bounding box label color",
     )
     parser.add_argument(
-        "--layoutdet-font-path", default="Arial.tff", required=False, type=str
+        "--layoutdet-font-path",
+        default="Arial.tff",
+        required=False,
+        type=str,
+        help="Path to font for layout detection result",
     )
-    parser.add_argument("--layoutdet-font-size", default=30, required=False, type=int)
     parser.add_argument(
-        "--layoutdet-confidence", default=0.2, required=False, type=float
+        "--layoutdet-font-size",
+        default=30,
+        required=False,
+        type=int,
+        help="Font size for bounding box labels",
+    )
+    parser.add_argument(
+        "--layoutdet-confidence",
+        default=0.2,
+        required=False,
+        type=float,
+        help="Omit detection below confidence. Defaults to 0.2",
     )
     parser.add_argument(
         "--layoutdet-classfilter",
@@ -265,29 +394,66 @@ if __name__ == "__main__":
         required=False,
         type=int,
         nargs="+",
-        help="class ids to plot in results",
+        help="Class ids to plot in results as bounding boxes. See layout detection model for id label correspondence",
     )
     parser.add_argument(
-        "--layoutdet-enumerationtags", default=False, required=False, type=bool
+        "--layoutdet-enumerationtags",
+        default=False,
+        required=False,
+        type=bool,
+        help="Label bounding boxes with integer numbers",
     )
-    parser.add_argument("--layoutdet-batchsize", default=None, required=False, type=int)
-    parser.add_argument("--layoutdet-device", default=None, required=False, type=str)
-    parser.add_argument("--layoutdet-skip", default=False, required=False, type=bool)
+    parser.add_argument(
+        "--layoutdet-batchsize",
+        default=None,
+        required=False,
+        type=int,
+        help="Batch size for layout detection",
+    )
+    parser.add_argument(
+        "--layoutdet-device",
+        default=None,
+        required=False,
+        type=str,
+        help="Device for layout detection model",
+    )
+    parser.add_argument(
+        "--layoutdet-skip",
+        default=False,
+        required=False,
+        type=bool,
+        help="Skip layout detection step",
+    )
 
     # VL OCR
     parser.add_argument(
+        "--vlocr-savefld-ext",
+        default="vl-ocr",
+        required=False,
+        type=str,
+        help="Folder name for vl ocr results",
+    )
+    parser.add_argument(
         "--vlocr-model",
         type=str,
-        default="qwen2_vl",
+        default="qwen_vl2_5_38B",
         choices=vl_model_map.keys(),
         help='Huggingface "model_type".',
         required=False,
+    )
+    parser.add_argument(
+        "--vlocr_maxworkers",
+        type=int,
+        default=10,
+        required=False,
+        help="Number of threads for preprocessing tasks",
     )
     parser.add_argument(
         "--vlocr-batchsize",
         type=int,
         default=1,
         required=False,
+        help="Batch size for VL prompt",
     )
     parser.add_argument(
         "--disable-mm-preprocessor-cache",
@@ -299,18 +465,17 @@ if __name__ == "__main__":
         type=float,
         default=0.0,
         required=False,
+        help="Creativity of VL model. Defaults to 0.0",
     )
     parser.add_argument(
         "--max-tokens",
         type=int,
         default=4092,
         required=False,
+        help="Maximum number of response tokens. Defualts to 4092",
     )
     parser.add_argument(
-        "--prompt",
-        type=str,
-        default=None,
-        required=False,
+        "--prompt", type=str, default=None, required=False, help="Prompt for VL OCR"
     )
     parser.add_argument("--vlocr-skip", default=False, required=False, type=bool)
 

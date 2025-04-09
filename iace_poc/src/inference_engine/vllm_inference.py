@@ -9,7 +9,7 @@ model_folderpath = "../models"
 
 
 # InternVL InternVL2.5-78B-MPO
-def run_InternVL2_5_78B_MPO(questions: list[str], modality: str):
+def run_InternVL2_5_78B_MPO(questions: list[str], modality: str, args):
     assert modality == "image"
 
     model_name = model_folderpath + "/InternVL2_5_78B_MPO"
@@ -39,7 +39,7 @@ def run_InternVL2_5_78B_MPO(questions: list[str], modality: str):
 
 
 # InternVL InternVL2.5-38B-MPO
-def run_InternVL2_5_38B_MPO(questions: list[str], modality: str):
+def run_InternVL2_5_38B_MPO(questions: list[str], modality: str, args):
     assert modality == "image"
 
     model_name = model_folderpath + "/InternVL2_5_38B_MPO"
@@ -69,7 +69,7 @@ def run_InternVL2_5_38B_MPO(questions: list[str], modality: str):
 
 
 # Qwen2.5-VL 72B
-def run_qwen_vl2_5_72B(questions: list[str], modality: str):
+def run_qwen_vl2_5_72B(questions: list[str], modality: str, args):
 
     assert modality == "image"
 
@@ -104,7 +104,7 @@ def run_qwen_vl2_5_72B(questions: list[str], modality: str):
 
 
 # Qwen2.5-VL 38B
-def run_qwen_vl2_5_38B(questions: list[str], modality: str):
+def run_qwen_vl2_5_38B(questions: list[str], modality: str, args):
 
     assert modality == "image"
 
@@ -139,7 +139,7 @@ def run_qwen_vl2_5_38B(questions: list[str], modality: str):
 
 
 # Qwen2.5-VL
-def run_qwen2_5_vl(questions: list[str], modality: str):
+def run_qwen2_5_vl(questions: list[str], modality: str, args):
 
     assert modality == "image"
 
@@ -174,7 +174,7 @@ def run_qwen2_5_vl(questions: list[str], modality: str):
 
 
 # Molmo 72B
-def run_Molmo_72B(questions: list[str], modality: str):
+def run_Molmo_72B(questions: list[str], modality: str, args):
     assert modality == "image"
 
     model_name = model_folderpath + "/Molmo_72B"
@@ -198,7 +198,7 @@ def run_Molmo_72B(questions: list[str], modality: str):
 
 
 # Ovis2 34B
-def run_ovis2_34B(questions: list[str], modality: str):
+def run_ovis2_34B(questions: list[str], modality: str, args):
     assert modality == "image"
 
     model_name = model_folderpath + "/ovis2_34B"
