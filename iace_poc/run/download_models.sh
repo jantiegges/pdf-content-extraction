@@ -1,7 +1,7 @@
 #!/bin/bash
-python src/download_model.py --model-name opendatalab/DocLayout-YOLO \
---local-model-name doclayout_yolo \
---save-path ../models
+# python src/download_model.py --model-name opendatalab/DocLayout-YOLO \
+# --local-model-name doclayout_yolo \
+# --save-path ../models
 
 python src/download_model.py --model-name OpenGVLab/InternVL2_5-78B-MPO \
 --local-model-name InternVL2_5_78B_MPO \

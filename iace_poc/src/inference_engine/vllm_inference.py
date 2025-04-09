@@ -1,9 +1,6 @@
 from transformers import AutoTokenizer
-from vllm import LLM, SamplingParams
-from vllm.utils import FlexibleArgumentParser
-from PIL import Image
-import os
-import pandas as pd
+from vllm import LLM
+import logging
 
 model_folderpath = "models"
 
@@ -11,6 +8,7 @@ model_folderpath = "models"
 # InternVL InternVL2.5-78B-MPO
 def run_InternVL2_5_78B_MPO(questions: list[str], modality: str, args):
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/InternVL2_5_78B_MPO"
 
@@ -41,6 +39,7 @@ def run_InternVL2_5_78B_MPO(questions: list[str], modality: str, args):
 # InternVL InternVL2.5-38B-MPO
 def run_InternVL2_5_38B_MPO(questions: list[str], modality: str, args):
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/InternVL2_5_38B_MPO"
 
@@ -72,6 +71,7 @@ def run_InternVL2_5_38B_MPO(questions: list[str], modality: str, args):
 def run_qwen_vl2_5_72B(questions: list[str], modality: str, args):
 
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/qwen_vl2_5_72B"
 
@@ -107,6 +107,7 @@ def run_qwen_vl2_5_72B(questions: list[str], modality: str, args):
 def run_qwen_vl2_5_38B(questions: list[str], modality: str, args):
 
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/qwen_vl2_5_38B"
 
@@ -142,6 +143,7 @@ def run_qwen_vl2_5_38B(questions: list[str], modality: str, args):
 def run_qwen2_5_vl(questions: list[str], modality: str, args):
 
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/qwen_vl2_5_72B"
 
@@ -176,6 +178,7 @@ def run_qwen2_5_vl(questions: list[str], modality: str, args):
 # Molmo 72B
 def run_Molmo_72B(questions: list[str], modality: str, args):
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/Molmo_72B"
 
@@ -200,6 +203,7 @@ def run_Molmo_72B(questions: list[str], modality: str, args):
 # Ovis2 34B
 def run_ovis2_34B(questions: list[str], modality: str, args):
     assert modality == "image"
+    logging.getLogger("vllm").setLevel(logging.WARNING)
 
     model_name = model_folderpath + "/ovis2_34B"
 

@@ -176,7 +176,7 @@ def main(args):
             for _ in tqdm(
                 as_completed(futures),
                 total=len(futures),
-                desc="🛠️ Preparing image-text prompts",
+                desc="🛠️  Preparing image-text prompts",
             ):
                 pass
 
@@ -202,7 +202,6 @@ def main(args):
                     generated_text = o.outputs[0].text.strip()
                     responses.append(generated_text)
                     responses_pths.append(prepared_prompts_pths[i])
-                    print(generated_text)
 
         # Batched processing
         elif args.vlocr_batchsize > 1:
