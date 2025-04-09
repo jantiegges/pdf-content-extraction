@@ -236,6 +236,7 @@ def main(args):
                         pmt_batch, sampling_params=sampling_params
                     )
                 else:
+                    raise NotImplementedError
                     batched_outputs = llm.models.batch_generate_content(pmt_batch)
 
                 for j, rsp_batch in enumerate(batched_outputs):
