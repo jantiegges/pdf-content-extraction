@@ -1,0 +1,3 @@
+[image-0:Graph showing the supply curve and producer surplus]
+
+The graph illustrates the concept of producer surplus in a market. The vertical axis represents the price (P), and the horizontal axis represents the quantity (Q). The supply curve is labeled as S(p) and is upward sloping. The equilibrium price and quantity are marked as P* and Q*, respectively. The area labeled "Producer surplus" is the triangular region below the equilibrium price and above the supply curve, indicating the additional benefit producers receive from selling at the market price compared to their minimum acceptable price. The producer surplus is shaded in green.

@@ -1,0 +1,3 @@
+[image-1:Graph showing market equilibrium with supply and demand curves intersecting at point O*]
+
+The graph illustrates a market equilibrium where the supply curve \( S(p) \) and the demand curve \( D(p) \) intersect at the equilibrium point \( O^* \). The equilibrium price is denoted as \( P^* \) and the equilibrium quantity is denoted as \( Q^* \). The supply curve slopes upward, indicating that as the price increases, the quantity supplied increases. Conversely, the demand curve slopes downward, indicating that as the price increases, the quantity demanded decreases. The market equilibrium is where the quantity supplied equals the quantity demanded.
