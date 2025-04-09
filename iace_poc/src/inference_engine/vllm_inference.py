@@ -1,16 +1,24 @@
+from typing import NamedTuple, Optional
 from transformers import AutoTokenizer
-from vllm import LLM
+from vllm import EngineArgs
+from vllm.lora.request import LoRARequest
 
 model_folderpath = "models"
 
 
-# InternVL InternVL2.5-78B
-def run_intern_vl25_78B(questions: list[str], modality: str, args):
+class ModelRequestData(NamedTuple):
+    engine_args: EngineArgs
+    prompts: list[str]
+    stop_token_ids: Optional[list[int]] = None
+    lora_requests: Optional[list[LoRARequest]] = None
+
+
+def run_internvl_78B(questions: list[str], modality: str, args) -> ModelRequestData:
     assert modality == "image"
 
-    model_name = model_folderpath + "/InternVL2_5_78B"
+    model_name = model_folderpath + "/intervl_78B"
 
-    llm = LLM(
+    engine_args = EngineArgs(
         model=model_name,
         trust_remote_code=True,
         max_model_len=4096,
@@ -32,16 +40,20 @@ def run_intern_vl25_78B(questions: list[str], modality: str, args):
     # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
     stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
     stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
-    return llm, prompts, stop_token_ids
+
+    return ModelRequestData(
+        engine_args=engine_args,
+        prompts=prompts,
+        stop_token_ids=stop_token_ids,
+    )
 
 
-# InternVL InternVL2.5-38B
-def run_intern_vl25_38B(questions: list[str], modality: str, args):
+def run_internvl_38B(questions: list[str], modality: str, args) -> ModelRequestData:
     assert modality == "image"
 
-    model_name = model_folderpath + "/InternVL2_5_38B"
+    model_name = model_folderpath + "/intervl_38B"
 
-    llm = LLM(
+    engine_args = EngineArgs(
         model=model_name,
         trust_remote_code=True,
         max_model_len=4096,
@@ -62,17 +74,21 @@ def run_intern_vl25_38B(questions: list[str], modality: str, args):
     # https://huggingface.co/OpenGVLab/InternVL2-2B/blob/main/conversation.py
     stop_tokens = ["<|endoftext|>", "<|im_start|>", "<|im_end|>", "<|end|>"]
     stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
-    return llm, prompts, stop_token_ids
+
+    return ModelRequestData(
+        engine_args=engine_args,
+        prompts=prompts,
+        stop_token_ids=stop_token_ids,
+    )
 
 
-# Qwen2.5-VL 72B
 def run_qwen_vl2_5_72B(questions: list[str], modality: str, args):
 
     assert modality == "image"
 
     model_name = model_folderpath + "/qwen_vl2_5_72B"
 
-    llm = LLM(
+    engine_args = EngineArgs(
         model=model_name,
         max_model_len=4096,
         max_num_seqs=5,
@@ -97,17 +113,21 @@ def run_qwen_vl2_5_72B(questions: list[str], modality: str, args):
         for question in questions
     ]
     stop_token_ids = None
-    return llm, prompts, stop_token_ids
+
+    return ModelRequestData(
+        engine_args=engine_args,
+        prompts=prompts,
+        stop_token_ids=stop_token_ids,
+    )
 
 
-# Qwen2.5-VL 38B
 def run_qwen_vl2_5_38B(questions: list[str], modality: str, args):
 
     assert modality == "image"
 
     model_name = model_folderpath + "/qwen_vl2_5_38B"
 
-    llm = LLM(
+    engine_args = EngineArgs(
         model=model_name,
         max_model_len=4096,
         max_num_seqs=5,
@@ -131,67 +151,37 @@ def run_qwen_vl2_5_38B(questions: list[str], modality: str, args):
         for question in questions
     ]
     stop_token_ids = None
-    return llm, prompts, stop_token_ids
 
-
-# Qwen2.5-VL
-def run_qwen2_5_vl(questions: list[str], modality: str, args):
-
-    assert modality == "image"
-
-    model_name = model_folderpath + "/qwen_vl2_5_72B"
-
-    llm = LLM(
-        model=model_name,
-        max_model_len=4096,
-        max_num_seqs=5,
-        mm_processor_kwargs={
-            "min_pixels": 28 * 28,
-            "max_pixels": 1280 * 28 * 28,
-            "fps": 1,
-        },
-        tensor_parallel_size=2,
-        disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+    return ModelRequestData(
+        engine_args=engine_args,
+        prompts=prompts,
+        stop_token_ids=stop_token_ids,
     )
 
-    placeholder = "<|image_pad|>"
 
-    prompts = [
-        (
-            "<|im_start|>system\nYou are a helpful assistant.<|im_end|>\n"
-            f"<|im_start|>user\n<|vision_start|>{placeholder}<|vision_end|>"
-            f"{question}<|im_end|>\n"
-            "<|im_start|>assistant\n"
-        )
-        for question in questions
-    ]
-    stop_token_ids = None
-    return llm, prompts, stop_token_ids
-
-
-# Molmo 72B
-def run_Molmo_72B(questions: list[str], modality: str, args):
+def run_molmo_72B(questions: list[str], modality: str, args) -> ModelRequestData:
     assert modality == "image"
 
     model_name = model_folderpath + "/Molmo_72B"
 
-    llm = LLM(
+    engine_args = EngineArgs(
         model=model_name,
         trust_remote_code=True,
-        max_model_len=4096,
-        tensor_parallel_size=2,
+        dtype="bfloat16",
         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
+        tensor_parallel_size=2,
     )
 
-    tokenizer = AutoTokenizer.from_pretrained(model_name, trust_remote_code=True)
-    messages = [[{f"<image>\n{question}"}] for question in questions]
-    prompts = tokenizer.apply_chat_template(
-        messages, tokenize=False, add_generation_prompt=True
-    )
+    prompts = [
+        f"<|im_start|>user <image>\n{question}<|im_end|> \
+        <|im_start|>assistant\n"
+        for question in questions
+    ]
 
-    stop_tokens = ["<|endoftext|>"]
-    stop_token_ids = [tokenizer.convert_tokens_to_ids(i) for i in stop_tokens]
-    return llm, prompts, stop_token_ids
+    return ModelRequestData(
+        engine_args=engine_args,
+        prompts=prompts,
+    )
 
 
 # Ovis2 34B
@@ -200,7 +190,7 @@ def run_ovis2_34B(questions: list[str], modality: str, args):
 
     model_name = model_folderpath + "/ovis2_34B"
 
-    llm = LLM(
+    engine_args = EngineArgs(
         model=model_name,
         max_model_len=4096,
         disable_mm_preprocessor_cache=args.disable_mm_preprocessor_cache,
@@ -208,4 +198,9 @@ def run_ovis2_34B(questions: list[str], modality: str, args):
 
     prompts = [f"<image>\n{question}\n:" for question in questions]
     stop_token_ids = None
-    return llm, prompts, stop_token_ids
+
+    return ModelRequestData(
+        engine_args=engine_args,
+        prompts=prompts,
+        stop_token_ids=stop_token_ids,
+    )

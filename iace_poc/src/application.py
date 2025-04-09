@@ -3,6 +3,7 @@ from collections import defaultdict
 import threading
 
 import time
+from dataclasses import asdict
 from PIL import Image
 from pathlib import Path
 from tqdm import tqdm
@@ -13,23 +14,23 @@ from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from vllm import LLM, SamplingParams
 from vllm.utils import FlexibleArgumentParser
 from inference_engine.vllm_inference import (
-    run_intern_vl25_78B,
-    run_intern_vl25_38B,
+    run_internvl_78B,
+    run_internvl_38B,
     run_qwen_vl2_5_72B,
     run_qwen_vl2_5_38B,
     run_ovis2_34B,
-    run_Molmo_72B,
+    run_molmo_72B,
 )
-from inference_engine.gemini_inference import call_gemini_2_0_flash
+from inference_engine.gemini_inference import call_gemini
 
 vl_model_map = {
-    "InternVL2_5_78B": run_intern_vl25_78B,
-    "InternVL2_5_38B": run_intern_vl25_38B,
+    "InternVL2_5_78B": run_internvl_78B,
+    "InternVL2_5_38B": run_internvl_38B,
     "qwen_vl2_5_72B": run_qwen_vl2_5_72B,
     "qwen_vl2_5_38B": run_qwen_vl2_5_38B,
     "ovis2_34B": run_ovis2_34B,
-    "Molmo_72B": run_Molmo_72B,
-    "gemini-2.0-flash-exp": call_gemini_2_0_flash,
+    "Molmo_72B": run_molmo_72B,
+    "gemini-2.0-flash-exp": call_gemini,
 }
 
 
@@ -122,13 +123,20 @@ def main(args):
 
         modality = "image"
         questions = [args.prompt]
-        llm, prompts, stop_token_ids = vl_model_map[vl_model](questions, modality, args)
+        req_data = vl_model_map[vl_model](questions, modality, args)
+        engine_args = asdict(req_data.engine_args) | {"seed": args.seed}
+        llm = LLM(**engine_args)
+
+        if req_data.lora_requests:
+            for lora_request in req_data.lora_requests:
+                llm.llm_engine.add_lora(lora_request=lora_request)
+
         prompts = [prompts[0]]  # hijack `prompts`
 
         sampling_params = SamplingParams(
             temperature=args.temperature,
             max_tokens=args.max_tokens,
-            stop_token_ids=stop_token_ids,
+            stop_token_ids=req_data.stop_token_ids,
         )
 
         # Prepare prompts
