@@ -3,12 +3,12 @@
 # --local-model-name doclayout_yolo \
 # --save-path ../models
 
-python src/download_model.py --model-name OpenGVLab/InternVL2_5-78B-MPO \
---local-model-name InternVL2_5_78B_MPO \
+python src/download_model.py --model-name OpenGVLab/InternVL2_5-78B \
+--local-model-name InternVL2_5_78B \
 --save-path models
 
-python src/download_model.py --model-name OpenGVLab/InternVL2_5-38B-MPO \
---local-model-name InternVL2_5_38B_MPO \
+python src/download_model.py --model-name OpenGVLab/InternVL2_5-38B \
+--local-model-name InternVL2_5_38B \
 --save-path models
 
 python src/download_model.py --model-name Qwen/Qwen2.5-VL-72B-Instruct \

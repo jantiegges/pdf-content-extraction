@@ -4,11 +4,11 @@ from vllm import LLM
 model_folderpath = "models"
 
 
-# InternVL InternVL2.5-78B-MPO
-def run_InternVL2_5_78B_MPO(questions: list[str], modality: str, args):
+# InternVL InternVL2.5-78B
+def run_InternVL2_5_78B(questions: list[str], modality: str, args):
     assert modality == "image"
 
-    model_name = model_folderpath + "/InternVL2_5_78B_MPO"
+    model_name = model_folderpath + "/InternVL2_5_78B"
 
     llm = LLM(
         model=model_name,
@@ -35,11 +35,11 @@ def run_InternVL2_5_78B_MPO(questions: list[str], modality: str, args):
     return llm, prompts, stop_token_ids
 
 
-# InternVL InternVL2.5-38B-MPO
+# InternVL InternVL2.5-38B
 def run_InternVL2_5_38B_MPO(questions: list[str], modality: str, args):
     assert modality == "image"
 
-    model_name = model_folderpath + "/InternVL2_5_38B_MPO"
+    model_name = model_folderpath + "/InternVL2_5_38B"
 
     llm = LLM(
         model=model_name,
