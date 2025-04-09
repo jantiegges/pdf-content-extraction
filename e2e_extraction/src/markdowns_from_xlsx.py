@@ -25,6 +25,7 @@ def get_xlsx_files(folder_path: str) -> List:
         print(f"Error: Folder not found at {folder_path}")
         return []
 
+
 def xlsx_to_markdown_files(xlsx_path: str) -> None:
     """
     Loads an XLSX file, creates a folder, and saves the content of the second column
@@ -53,21 +54,27 @@ def xlsx_to_markdown_files(xlsx_path: str) -> None:
     # Iterate through rows starting from the second row (index 1)
     for index, row in df.iloc[1:].iterrows():
         try:
-          file_name = str(row.iloc[0]) # first column
-          file_content = str(row.iloc[1]) # second column
+            file_name = str(row.iloc[0])  # first column
+            file_content = str(row.iloc[1])  # second column
 
-          file_path = os.path.join(abs_folder_path, os.path.join(folder_name, f"{file_name}.md"))
+            file_path = os.path.join(
+                abs_folder_path, os.path.join(folder_name, f"{file_name}.md")
+            )
 
-          with open(file_path, "w", encoding="utf-8") as f:
-              f.write(file_content)
+            with open(file_path, "w", encoding="utf-8") as f:
+                f.write(file_content)
 
-        except (IndexError, ValueError) as e :
-            print(f"Warning: Issue processing row {index+2} : {e}") #index +2 to show the correct excel row number.
+        except (IndexError, ValueError) as e:
+            print(
+                f"Warning: Issue processing row {index+2} : {e}"
+            )  # index +2 to show the correct excel row number.
         except Exception as e:
             print(f"Warning: Issue processing row {index+2} : {e}")
 
+
 # Example usage (replace with your actual XLSX file path)
-#xlsx_to_markdown_files("my_data.xlsx")
+# xlsx_to_markdown_files("my_data.xlsx")
+
 
 def loop_through_folders(folderpath: str) -> None:
     """

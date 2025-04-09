@@ -1,0 +1,114 @@
+import pandas as pd
+import os
+from typing import List, Tuple, Union
+
+
+def get_xlsx_files(folder_path: str) -> List:
+    """
+    Returns a list of all .xlsx files in the given folder, excluding "outputs_merged.xlsx".
+
+    Args:
+        folder_path (str): The path to the folder to search.
+
+    Returns:
+        list: A list of .xlsx file paths.
+    """
+    xlsx_files = []
+    try:
+        for filename in os.listdir(folder_path):
+            if filename.endswith(".xlsx") and filename != "outputs_merged.xlsx":
+                file_path = os.path.join(folder_path, filename)
+                if os.path.isfile(file_path):
+                    xlsx_files.append(file_path)
+        return xlsx_files
+    except FileNotFoundError:
+        print(f"Error: Folder not found at {folder_path}")
+        return []
+
+
+def xlsx_to_markdown_files(xlsx_path: str) -> None:
+    """
+    Loads an XLSX file, creates a folder, and saves the content of the second column
+    of each row (starting from the second row) into separate markdown files.
+
+    Args:
+        xlsx_path: The path to the XLSX file.
+    """
+    try:
+        df = pd.read_excel(xlsx_path)
+    except FileNotFoundError:
+        print(f"Error: File not found at {xlsx_path}")
+        return
+    except Exception as e:
+        print(f"Error reading XLSX file: {e}")
+        return
+
+    # Extract the filename without the extension
+    filename_without_extension = os.path.splitext(os.path.basename(xlsx_path))[0]
+    abs_folder_path = os.path.split(os.path.splitext(xlsx_path)[0])[0]
+    folder_name = f"markdowns_{filename_without_extension}"
+
+    # Create the folder if it doesn't exist
+    os.makedirs(os.path.join(abs_folder_path, folder_name), exist_ok=True)
+
+    # Iterate through rows starting from the second row (index 1)
+    for index, row in df.iloc[1:].iterrows():
+        try:
+            file_name = str(row.iloc[0])  # first column
+            file_content = str(row.iloc[1])  # second column
+
+            file_path = os.path.join(
+                abs_folder_path, os.path.join(folder_name, f"{file_name}.md")
+            )
+
+            with open(file_path, "w", encoding="utf-8") as f:
+                f.write(file_content)
+
+        except (IndexError, ValueError) as e:
+            print(
+                f"Warning: Issue processing row {index+2} : {e}"
+            )  # index +2 to show the correct excel row number.
+        except Exception as e:
+            print(f"Warning: Issue processing row {index+2} : {e}")
+
+
+# Example usage (replace with your actual XLSX file path)
+# xlsx_to_markdown_files("my_data.xlsx")
+
+
+def loop_through_folders(folderpath: str) -> None:
+    """
+    Loops through each folder (directory) within a given folderpath.
+
+    Args:
+        folderpath (str): The path to the parent folder.
+    """
+
+    try:
+        # Check if the folderpath exists and is a directory
+        if not os.path.exists(folderpath):
+            print(f"Error: Folderpath '{folderpath}' does not exist.")
+            return
+        if not os.path.isdir(folderpath):
+            print(f"Error: '{folderpath}' is not a directory.")
+            return
+
+        # List all items in the folderpath
+        items = os.listdir(folderpath)
+
+        for item in items:
+            item_path = os.path.join(folderpath, item)
+            item_path = os.path.join(item_path, "vl-ocr")
+
+            # Check if the item is a directory
+            if os.path.isdir(item_path):
+                xlsx_files = get_xlsx_files(item_path)
+
+                for xfile in xlsx_files:
+                    xlsx_to_markdown_files(xfile)
+
+    except Exception as e:
+        print(f"An error occurred: {e}")
+
+
+loop_through_folders("/home/dnygrt/ws/pdf-content-extraction/iace_poc/output")
