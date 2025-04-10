@@ -9,22 +9,20 @@ def init_ovis2():
 
     model_name = model_folderpath + "/ovis2_34B"
 
-    # model = AutoModelForCausalLM.from_pretrained(
-    #     model_name,
-    #     torch_dtype=torch.bfloat16,
-    #     multimodal_max_length=32768,
-    #     trust_remote_code=True,
-    # ).cuda()
-
-    model = model_name
+    model = AutoModelForCausalLM.from_pretrained(
+        model_name,
+        torch_dtype=torch.bfloat16,
+        multimodal_max_length=32768,
+        trust_remote_code=True,
+    ).cuda()
 
     return model
 
 
 def call_ovis2(model, batch_inputs, args) -> list:
 
-    # text_tokenizer = model.get_text_tokenizer()
-    # visual_tokenizer = model.get_visual_tokenizer()
+    text_tokenizer = model.get_text_tokenizer()
+    visual_tokenizer = model.get_visual_tokenizer()
 
     text_tokenizer = model
     visual_tokenizer = model
