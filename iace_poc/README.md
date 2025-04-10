@@ -44,7 +44,7 @@ sh run/download_models.sh
 sh run/run_app.sh
 ```
 
-### 🧾 Argument Overview
+## 🧾 Argument Overview
 
 | Argument Name                        | Required | Type     | Default      | Help Text |
 |-------------------------------------|----------|----------|--------------|-----------|
