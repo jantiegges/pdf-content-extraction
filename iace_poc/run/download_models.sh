@@ -19,10 +19,10 @@ python src/download_model.py --model-name Qwen/Qwen2.5-VL-32B-Instruct \
 --local-model-name qwen_vl2_5_38B \
 --save-path models
 
-# python src/download_model.py --model-name allenai/Molmo-72B-0924 \
-# --local-model-name Molmo_72B \
-# --save-path models
-
 python src/download_model.py --model-name AIDC-AI/Ovis2-34B \
 --local-model-name ovis2_34B \
 --save-path models
+
+# python src/download_model.py --model-name allenai/Molmo-72B-0924 \
+# --local-model-name Molmo_72B \
+# --save-path models

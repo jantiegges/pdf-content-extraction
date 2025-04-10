@@ -22,6 +22,7 @@ from inference_engine.vllm_inference import (
     run_molmo_72B,
 )
 from inference_engine.gemini_inference import call_gemini
+from inference_engine.ovis_inference import init_ovis2, call_ovis2
 
 vl_model_map = {
     "InternVL2_5_78B": run_internvl_78B,
@@ -117,28 +118,36 @@ def main(args):
     if not args.vlocr_skip:
         print(f"🪄 Starting VL OCR...")
 
-        # Start model
-        vl_model = args.vlocr_model
-        if vl_model not in vl_model_map:
-            raise ValueError(f"Model type {vl_model} is not supported.")
+        if "ovis" not in vl_model:
 
-        modality = "image"
-        questions = [args.prompt]
-        req_data = vl_model_map[vl_model](questions, modality, args)
-        engine_args = asdict(req_data.engine_args) | {"seed": 0}
-        llm = LLM(**engine_args)
+            # Start model
+            vl_model = args.vlocr_model
+            if vl_model not in vl_model_map:
+                raise ValueError(f"Model type {vl_model} is not supported.")
 
-        if req_data.lora_requests:
-            for lora_request in req_data.lora_requests:
-                llm.llm_engine.add_lora(lora_request=lora_request)
+            modality = "image"
+            questions = [args.prompt]
+            req_data = vl_model_map[vl_model](questions, modality, args)
+            engine_args = asdict(req_data.engine_args) | {"seed": 0}
+            llm = LLM(**engine_args)
 
-        prompts = [req_data.prompts[0]]  # hijack `prompts`
+            if req_data.lora_requests:
+                for lora_request in req_data.lora_requests:
+                    llm.llm_engine.add_lora(lora_request=lora_request)
 
-        sampling_params = SamplingParams(
-            temperature=args.temperature,
-            max_tokens=args.max_tokens,
-            stop_token_ids=req_data.stop_token_ids,
-        )
+            prompts = [req_data.prompts[0]]  # hijack `prompts`
+
+            sampling_params = SamplingParams(
+                temperature=args.temperature,
+                max_tokens=args.max_tokens,
+                stop_token_ids=req_data.stop_token_ids,
+            )
+
+        else:
+            vl_model = args.vlocr_model
+            llm = init_ovis2()
+            modality = "image"
+            questions = [args.prompt]
 
         # Prepare prompts
         image_files = [
@@ -172,14 +181,16 @@ def main(args):
                         "image_names": [],
                         "description": [],
                     }
-
-            if "gemini" not in vl_model:
-                inputs = {
-                    "prompt": prompts[0],
-                    "multi_modal_data": {modality: img},
-                }
+            if "ovis" not in vl_model:
+                if "gemini" not in vl_model:
+                    inputs = {
+                        "prompt": prompts[0],
+                        "multi_modal_data": {modality: img},
+                    }
+                else:
+                    inputs = {"model": vl_model, "contents": [prompts[0], img]}
             else:
-                inputs = {"model": vl_model, "contents": [prompts[0], img]}
+                inputs = (ipath, prompts[0])
 
             with lock_prepared_prompts:
                 prepared_prompts.append(inputs)
@@ -210,18 +221,21 @@ def main(args):
                     desc="🧿 Extracting content",
                 )
             ):
-                if "gemini" not in vl_model:
-                    outputs = llm.generate(pmt, sampling_params=sampling_params)
+                if "ovis" not in vl_model:
+                    if "gemini" not in vl_model:
+                        outputs = llm.generate(pmt, sampling_params=sampling_params)
+                    else:
+                        if (i + 1) % args.gemini_nlimit == 0:
+
+                            print("Pausing gemini API calls...")
+                            time.sleep(args.gemini_timelimit)
+                            print("Resuming gemini API calls...")
+
+                        outputs = llm.models.generate_content(
+                            model=pmt["model"], contents=pmt["contents"]
+                        )
                 else:
-                    if (i + 1) % args.gemini_nlimit == 0:
-
-                        print("Pausing gemini API calls...")
-                        time.sleep(args.gemini_timelimit)
-                        print("Resuming gemini API calls...")
-
-                    outputs = llm.models.generate_content(
-                        model=pmt["model"], contents=pmt["contents"]
-                    )
+                    raise NotImplementedError("Not implemented for batchsize 1")
 
                 generated_text = outputs.text.strip() if outputs.text else " "
                 responses.append(generated_text)
@@ -246,19 +260,33 @@ def main(args):
                     desc="🧿 Extracting content",
                 )
             ):
-                if "gemini" not in vl_model:
-                    batched_outputs = llm.generate(
-                        pmt_batch, sampling_params=sampling_params
-                    )
-                else:
-                    raise NotImplementedError
-                    batched_outputs = llm.models.batch_generate_content(pmt_batch)
+                if "ovis" not in vl_model:
+                    if "gemini" not in vl_model:
+                        batched_outputs = llm.generate(
+                            pmt_batch, sampling_params=sampling_params
+                        )
+                    else:
+                        raise NotImplementedError(
+                            "Gemini call not implemented for batchsize > 1"
+                        )
+                        # batched_outputs = llm.models.batch_generate_content(pmt_batch)
 
-                for j, rsp_batch in enumerate(batched_outputs):
-                    for gen_txt in rsp_batch.outputs:
-                        generated_text = gen_txt.text.strip()
-                        responses.append(generated_text)
-                        responses_pths.append(batched_prompts_pths[i][j])
+                    for j, rsp_batch in enumerate(batched_outputs):
+                        for gen_txt in rsp_batch.outputs:
+                            generated_text = gen_txt.text.strip()
+                            responses.append(generated_text)
+                            responses_pths.append(batched_prompts_pths[i][j])
+                else:
+                    # Ovis inference
+                    batched_outputs = call_ovis2(
+                        model=llm, batch_inputs=pmt_batch, args=args
+                    )
+
+                    for j, rsp_batch in enumerate(batched_outputs):
+                        for gen_txt in rsp_batch:
+                            generated_text = gen_txt.strip()
+                            responses.append(generated_text)
+                            responses_pths.append(batched_prompts_pths[i][j])
 
         else:
             raise ValueError("Invalid VL OCR batchsize")
