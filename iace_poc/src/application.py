@@ -118,7 +118,7 @@ def main(args):
     if not args.vlocr_skip:
         print(f"🪄 Starting VL OCR...")
 
-        if "ovis" not in vl_model:
+        if "ovis" not in args.vlocr_model:
 
             # Start model
             vl_model = args.vlocr_model
