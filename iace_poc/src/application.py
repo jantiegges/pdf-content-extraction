@@ -3,6 +3,7 @@ from collections import defaultdict
 import threading
 
 import time
+from copy import deepcopy
 from dataclasses import asdict
 from PIL import Image
 from pathlib import Path
@@ -120,35 +121,48 @@ def main(args):
         print(f"🪄 Starting VL OCR...")
 
         if "ovis" not in args.vlocr_model:
+            if "gemini" not in vl_model:
 
-            # Start model
-            vl_model = args.vlocr_model
-            if vl_model not in vl_model_map:
-                raise ValueError(f"Model type {vl_model} is not supported.")
+                # Start model
+                vl_model = args.vlocr_model
+                if vl_model not in vl_model_map:
+                    raise ValueError(f"Model type {vl_model} is not supported.")
 
-            modality = "image"
-            questions = [args.prompt]
-            req_data = vl_model_map[vl_model](questions, modality, args)
-            engine_args = asdict(req_data.engine_args) | {"seed": 0}
-            llm = LLM(**engine_args)
+                modality = "image"
+                questions = [args.prompt]
+                req_data = vl_model_map[vl_model](questions, modality, args)
+                engine_args = asdict(req_data.engine_args) | {"seed": 0}
+                llm = LLM(**engine_args)
 
-            if req_data.lora_requests:
-                for lora_request in req_data.lora_requests:
-                    llm.llm_engine.add_lora(lora_request=lora_request)
+                if req_data.lora_requests:
+                    for lora_request in req_data.lora_requests:
+                        llm.llm_engine.add_lora(lora_request=lora_request)
 
-            prompts = [req_data.prompts[0]]  # hijack `prompts`
+                prompts = [req_data.prompts[0]]  # hijack `prompts`
 
-            sampling_params = SamplingParams(
-                temperature=args.temperature,
-                max_tokens=args.max_tokens,
-                stop_token_ids=req_data.stop_token_ids,
-            )
+                sampling_params = SamplingParams(
+                    temperature=args.temperature,
+                    max_tokens=args.max_tokens,
+                    stop_token_ids=None,
+                )
+
+            else:
+
+                # Start model
+                vl_model = args.vlocr_model
+                if vl_model not in vl_model_map:
+                    raise ValueError(f"Model type {vl_model} is not supported.")
+
+                modality = "image"
+                questions = [args.prompt]
+                prompts = questions
 
         else:
             vl_model = args.vlocr_model
             llm = init_ovis2()
             modality = "image"
             questions = [args.prompt]
+            prompts = questions
 
         # Prepare prompts
         image_files = [
@@ -182,6 +196,7 @@ def main(args):
                         "image_names": [],
                         "description": [],
                     }
+
             if "ovis" not in vl_model:
                 if "gemini" not in vl_model:
                     inputs = {
@@ -191,7 +206,8 @@ def main(args):
                 else:
                     inputs = {"model": vl_model, "contents": [prompts[0], img]}
             else:
-                inputs = (ipath, prompts[0])
+                this_imgpath = deepcopy(ipath)
+                inputs = (this_imgpath, prompts[0])
 
             with lock_prepared_prompts:
                 prepared_prompts.append(inputs)
@@ -226,7 +242,7 @@ def main(args):
                     if "gemini" not in vl_model:
                         outputs = llm.generate(pmt, sampling_params=sampling_params)
                     else:
-                        if (i + 1) % args.gemini_nlimit == 0:
+                        if args.gemini_nlimit and ((i + 1) % args.gemini_nlimit == 0):
 
                             print("Pausing gemini API calls...")
                             time.sleep(args.gemini_timelimit)
@@ -543,7 +559,7 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--gemini-nlimit",
-        default=15,
+        default=None,
         required=False,
         type=int,
         help="Number of prompts to progress between pauses to API calls",

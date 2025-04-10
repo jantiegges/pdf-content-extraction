@@ -52,6 +52,8 @@ class YoloCustomInference:
             box_color
             txt_color
         """
+        if not model_path:
+            raise ValueError("No layout detection model given")
 
         self.device = device
         if not self.device:

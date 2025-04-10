@@ -84,6 +84,9 @@ sh run/run_app.sh
 | `--max-tokens`                     | ❌        | `int`    | `4092`       | Maximum number of response tokens. Defualts to 4092 |
 | `--prompt`                         | ❌        | `str`    | `None`       | Prompt for VL OCR |
 | `--vlocr-skip`                     | ❌        | `bool`   | `False`      | Skip VL OCR extraction step |
+| `--merge-xlsx`                     | ❌        | `bool`   | `False`      | Create a single xlsx files from single result xlsx |
+| `--create-markdowns`               | ❌        | `bool`   | `False`      | Create markdown files from VL OCR xlsx output format |
+| `--create-markdowns-linked`        | ❌        | `bool`   | `False`      | Process markdown files and create link to cropped images |
 
 
 ## 📊 Results

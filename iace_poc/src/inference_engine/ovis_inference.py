@@ -24,6 +24,9 @@ def call_ovis2(model, batch_inputs, args) -> list:
     text_tokenizer = model.get_text_tokenizer()
     visual_tokenizer = model.get_visual_tokenizer()
 
+    text_tokenizer = model
+    visual_tokenizer = model
+
     batch_input_ids = []
     batch_attention_mask = []
     batch_pixel_values = []
