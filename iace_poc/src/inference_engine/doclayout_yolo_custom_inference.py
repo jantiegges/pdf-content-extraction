@@ -29,6 +29,7 @@ class YoloCustomInference:
         enumeration_tags: bool = False,
         box_color: tuple = (255, 0, 0),
         txt_color: tuple = (255, 255, 255),
+        label_pos: str = "dynamic",
     ):
         """YoloCustomInference object.
 
@@ -76,6 +77,7 @@ class YoloCustomInference:
         self.plot_enumeration_tags = enumeration_tags  # enables subplot saving
         self.box_color = box_color
         self.txt_color = txt_color
+        self.label_pos = label_pos
 
     def predict_images(
         self,
@@ -153,6 +155,7 @@ class YoloCustomInference:
             enumeration_tags=self.plot_enumeration_tags,
             box_color=self.box_color,  # (255, 0, 0),
             txt_color=self.txt_color,  # (255, 255, 255),
+            label_pos=self.label_pos,
         )
 
     def save_results(

@@ -55,6 +55,7 @@ def main(args):
             enumeration_tags=args.layoutdet_enumerationtags,
             box_color=args.layoutdet_boxcolor,
             txt_color=args.layoutdet_txtcolor,
+            label_pos=args.layoutdet_labelpos,
         )
 
     # Preprocessing
@@ -396,6 +397,13 @@ if __name__ == "__main__":
         required=False,
         type=int,
         help="Font size for bounding box labels",
+    )
+    parser.add_argument(
+        "--layoutdet-labelpos",
+        default="inside",
+        required=False,
+        type=str,
+        help="Position the label annotation 'inside', 'outside' or 'dynamic'. Defaults to inside",
     )
     parser.add_argument(
         "--layoutdet-confidence",
