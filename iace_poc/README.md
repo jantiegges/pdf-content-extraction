@@ -37,6 +37,7 @@ python -m pip install -e .
 ```
 sh run/download_models.sh 
 ```
+Note: Ovis2 models require `pip install flash-attn`, which requires an available CUDA installation
 
 ## 🚀 Run evaluation
  
@@ -50,7 +51,7 @@ sh run/run_app.sh
 |-------------------------------------|----------|----------|--------------|-----------|
 | `--input-path`                      | ✅        | `str`    | –            | Path to input PDF files |
 | `--output-path`                     | ✅        | `str`    | –            | Path for extraction results |
-| `--pdfconversion-dpi`              | ❌        | `int`    | `200`        | PDF conversion quality (x-y) |
+| `--pdfconversion-dpi`              | ❌        | `int`    | `200`        | PDF conversion quality in dpi |
 | `--pdfconversion-workers`          | ❌        | `int`    | `None`       | Num workers for pdf conversion. Defaults to as needed |
 | `--pdfconversion-threads`          | ❌        | `int`    | `2`          | Num threads for single PDF conversion. Defaults to 2 |
 | `--pdfconversion-uuids`            | ❌        | `bool`   | `False`      | Generate output folders with uuids |
@@ -58,7 +59,7 @@ sh run/run_app.sh
 | `--layoutdet-savefld-ext`          | ❌        | `str`    | `"layout-detection"` | Folder name to save layout detection results |
 | `--layoutdet-savefrmt`             | ❌        | `str`    | `.jpg`       | Image format for saving layout detection results |
 | `--layoutdet-model`                | ✅        | `str`    | `None`       | Path to layout detection model |
-| `--layoutdet-imgsz`                | ❌        | `int`    | `1024`       | DocLayout-YOLO image size |
+| `--layoutdet-imgsz`                | ❌        | `int`    | `1024`       | DocLayout-YOLO image size parameter |
 | `--layoutdet-line-width`           | ❌        | `int`    | `6`          | Bounding box line width |
 | `--layoutdet-boxcolor`             | ❌        | `int+`   | `(255, 0, 0)` | Bounding box frame color |
 | `--layoutdet-txtcolor`             | ❌        | `int+`   | `(255, 255, 255)` | Bounding box label color |
@@ -72,7 +73,7 @@ sh run/run_app.sh
 | `--layoutdet-device`               | ❌        | `str`    | `None`       | Device for layout detection model |
 | `--layoutdet-skip`                 | ❌        | `bool`   | `False`      | Skip layout detection step |
 | `--vlocr-savefld-ext`              | ❌        | `str`    | `"vl-ocr"`   | Folder name for vl ocr results |
-| `--vlocr-model`                    | ❌        | `str`    | `"qwen_vl2_5_38B"` | Huggingface "model_type". |
+| `--vlocr-model`                    | ❌        | `str`    | `"qwen_vl2_5_38B"` | Huggingface model name. |
 | `--gemini-apikey`                  | ❌        | `str`    | `None`       | Gemini API key, needed if model is gemini |
 | `--gemini-timelimit`               | ❌        | `int`    | `61`         | Number of seconds to pause between API calls |
 | `--gemini-nlimit`                  | ❌        | `int`    | `15`         | Number of prompts to progress between pauses to API calls |
