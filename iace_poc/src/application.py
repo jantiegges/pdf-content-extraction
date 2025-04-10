@@ -9,6 +9,7 @@ from pathlib import Path
 from tqdm import tqdm
 import pandas as pd
 from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
+from utils import merge_xlsx_outputs, create_markdowns_from_xlsx
 import torch
 from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from vllm import LLM, SamplingParams
@@ -315,6 +316,14 @@ def main(args):
             excel_filename = str(this_path_extension) + "/" + args.vlocr_model + ".xlsx"
             df.to_excel(excel_filename, index=False, header=True)
 
+    if args.create_markdowns or args.create_markdowns_linked:
+        create_markdowns_from_xlsx(
+            folderpath=args.output_path, linked=args.create_markdowns_linked
+        )
+
+    if args.merge_xlsx:
+        merge_xlsx_outputs(folderpath=args.output_path)
+
     print("All done. Existing.")
 
 
@@ -327,6 +336,27 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--output-path", required=True, type=str, help="Path for extraction results"
+    )
+    parser.add_argument(
+        "--create-markdowns",
+        default=False,
+        required=False,
+        type=bool,
+        help="If True, generates .md files from xlsx VL OCR output",
+    )
+    parser.add_argument(
+        "--create-markdowns-linked",
+        default=False,
+        required=False,
+        type=bool,
+        help="If True, generates .md files with linked images from xlsx VL OCR output",
+    )
+    parser.add_argument(
+        "--merge-xlsx",
+        default=False,
+        required=False,
+        type=bool,
+        help="Merge xlsx outputs from different models into one xlsx",
     )
 
     # PDF conversion to img
