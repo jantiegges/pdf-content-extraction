@@ -36,7 +36,7 @@ vl_model_map = {
 
 def main(args):
 
-    print("🧿 IACE: Image-Aware Content Extraction\n")
+    print(f"🧿 IACE: Image-Aware Content Extraction\n")
 
     # Init layout detection model
     if not args.layoutdet_skip:
@@ -59,7 +59,7 @@ def main(args):
 
     # Preprocessing
     if not args.pdfconversion_skip:
-        print("🛠️ Starting data preprocessing...")
+        print("Starting data preprocessing...")
 
         pdf_file_paths = find_pdfs_in_subfolders(args.input_path)
 
@@ -82,7 +82,7 @@ def main(args):
 
     # Layout detection
     if not args.layoutdet_skip:
-        print("🧠 Starting layout detection...")
+        print(f"🧠 Starting layout detection...")
 
         # Predict
         images = [
@@ -114,7 +114,7 @@ def main(args):
 
     # VL OCR
     if not args.vlocr_skip:
-        print("🪄 Starting VL OCR...")
+        print(f"🪄 Starting VL OCR...")
 
         # Start model
         vl_model = args.vlocr_model
@@ -266,8 +266,6 @@ def main(args):
 
         print(f"⏳ VL OCR took {toc - tic:.6f} seconds")
 
-        tic = time.time()
-
         # Save outputs as xlsx
         for ipath, answers in zip(responses_pths, responses):
 
@@ -288,11 +286,7 @@ def main(args):
             excel_filename = str(this_path_extension) + "/" + args.vlocr_model + ".xlsx"
             df.to_excel(excel_filename, index=False, header=True)
 
-        toc = time.time()
-
-        print(f"⏳ Saving results took {toc - toc:.6f} seconds\n")
-
-    print("✳️ All done. Existing.")
+    print("All done. Existing.")
 
 
 if __name__ == "__main__":

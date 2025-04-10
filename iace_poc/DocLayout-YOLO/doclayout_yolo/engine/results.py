@@ -17,6 +17,35 @@ from doclayout_yolo.utils import LOGGER, SimpleClass, ops
 from doclayout_yolo.utils.plotting import Annotator, colors, save_one_box
 from doclayout_yolo.utils.torch_utils import smart_inference_mode
 
+import os
+import torch
+from PIL import Image
+
+
+def save_cropped_box(box_tensor, image, save_folder, filename="cropped.jpg"):
+    """
+    Crops the region defined by box_tensor from the image and saves it to the save_folder.
+
+    Args:
+        box_tensor (torch.Tensor): Tensor containing [x1, y1, x2, y2].
+        image (PIL.Image): The input image.
+        save_folder (str): Directory where the cropped image will be saved.
+        filename (str): Optional filename for the saved image.
+    """
+    # Ensure the tensor is on CPU and convert to list of ints
+    box = box_tensor.to("cpu").tolist()
+    box = list(map(int, box))
+
+    # Crop the image
+    cropped_image = image.crop(box)  # box is [left, upper, right, lower]
+
+    # Ensure the save folder exists
+    os.makedirs(save_folder, exist_ok=True)
+
+    # Save the image
+    save_path = os.path.join(save_folder, filename)
+    cropped_image.save(save_path)
+
 
 class BaseTensor(SimpleClass):
     """Base tensor class with additional methods for easy manipulation and device handling."""
@@ -487,6 +516,25 @@ class Results(SimpleClass):
                     # annotator.box_label(
                     #     box, label, color=colors(c, True), rotated=is_obb
                     # )
+
+                    # Save box content
+                    if enumeration_tags:
+
+                        cropped_box_path = Path(filename)
+                        cropped_box_path = (
+                            cropped_box_path.parent
+                            / "image_crops"
+                            / cropped_box_path.stem
+                        )
+                        cropped_box_path.mkdir(parents=True, exist_ok=True)
+
+                        save_cropped_box(
+                            image=annotator.im,
+                            box_tensor=box,
+                            save_folder=str(cropped_box_path),
+                            filename="image_" + label + ".png",
+                        )
+
                     annotator.box_label(
                         box,
                         label,
