@@ -43,7 +43,7 @@ sh run/download_models.sh
 ```
 sh run/run_app.sh
 ```
-The folder input_processed contains final markdown outputs, layout detection results and save image crops for the test documents, with DocLayout-YOLO as layout detector and several VL models for extraction prompting:
+The folder `input_processed` contains final markdown outputs, layout detection results and save image crops for the test documents, with DocLayout-YOLO as layout detector and several VL models for extraction prompting:
 
 - InternVL 2.5 78B
 - InternVL 2.5 38B
