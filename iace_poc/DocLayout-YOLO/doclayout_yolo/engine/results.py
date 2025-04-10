@@ -407,6 +407,7 @@ class Results(SimpleClass):
         enumeration_tags=False,
         box_color=(255, 0, 0),
         txt_color=(255, 255, 255),
+        label_pos="dynamic",
     ):
         """
         Plots the detection results on an input RGB image. Accepts a numpy array (cv2) or a PIL Image.
@@ -541,6 +542,7 @@ class Results(SimpleClass):
                         color=box_color,
                         txt_color=txt_color,
                         rotated=is_obb,
+                        label_pos=label_pos,
                     )
 
         # Plot Classify results

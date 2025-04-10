@@ -187,6 +187,7 @@ class Annotator:
         color=(128, 128, 128),
         txt_color=(255, 255, 255),
         rotated=False,
+        label_pos="dynamic",
     ):
         """Add one xyxy box to image with label."""
         if isinstance(box, torch.Tensor):
@@ -201,7 +202,13 @@ class Annotator:
                 self.draw.rectangle(box, width=self.lw, outline=color)  # box
             if label:
                 w, h = self.font.getsize(label)  # text width, height
-                outside = p1[1] - h >= 0  # label fits outside box
+                if label_pos == "dynamic":
+                    outside = p1[1] - h >= 0  # label fits outside box
+                elif label_pos == "inside":
+                    outside = False
+                elif label_pos == "outside":
+                    outside = True
+
                 self.draw.rectangle(
                     (
                         p1[0],

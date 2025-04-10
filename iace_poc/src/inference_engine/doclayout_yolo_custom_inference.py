@@ -153,6 +153,7 @@ class YoloCustomInference:
             enumeration_tags=self.plot_enumeration_tags,
             box_color=self.box_color,  # (255, 0, 0),
             txt_color=self.txt_color,  # (255, 255, 255),
+            label_pos="inside",
         )
 
     def save_results(
