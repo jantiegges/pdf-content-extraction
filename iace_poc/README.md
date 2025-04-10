@@ -44,10 +44,6 @@ sh run/download_models.sh
 sh run/run_app.sh
 ```
 
-Here's a **Markdown-formatted table** that summarizes all arguments defined in the given Python code using `parser.add_argument`:
-
----
-
 ### 🧾 Argument Overview
 
 | Argument Name                        | Required | Type     | Default      | Help Text |
@@ -62,7 +58,7 @@ Here's a **Markdown-formatted table** that summarizes all arguments defined in t
 | `--layoutdet-savefld-ext`          | ❌        | `str`    | `"layout-detection"` | Folder name to save layout detection results |
 | `--layoutdet-savefrmt`             | ❌        | `str`    | `.jpg`       | Image format for saving layout detection results |
 | `--layoutdet-model`                | ✅        | `str`    | `None`       | Path to layout detection model |
-| `--layoutdet-imgsz`                | ❌        | `int`    | `1024`       | – |
+| `--layoutdet-imgsz`                | ❌        | `int`    | `1024`       | DocLayout-YOLO image size |
 | `--layoutdet-line-width`           | ❌        | `int`    | `6`          | Bounding box line width |
 | `--layoutdet-boxcolor`             | ❌        | `int+`   | `(255, 0, 0)` | Bounding box frame color |
 | `--layoutdet-txtcolor`             | ❌        | `int+`   | `(255, 255, 255)` | Bounding box label color |
@@ -86,9 +82,8 @@ Here's a **Markdown-formatted table** that summarizes all arguments defined in t
 | `--temperature`                    | ❌        | `float`  | `0.0`        | Creativity of VL model. Defaults to 0.0 |
 | `--max-tokens`                     | ❌        | `int`    | `4092`       | Maximum number of response tokens. Defualts to 4092 |
 | `--prompt`                         | ❌        | `str`    | `None`       | Prompt for VL OCR |
-| `--vlocr-skip`                     | ❌        | `bool`   | `False`      | – |
+| `--vlocr-skip`                     | ❌        | `bool`   | `False`      | Skip VL OCR extraction step |
 
----
 
 ## 📊 Results
 
