@@ -9,3 +9,5 @@
 - Limited abilities to reason beyond the input.
 - Limited to domain-specific knowledge of training material. (But, promising results for zero-shot and few-shot language transfer have been reported. [4])
 ```
+
+[image-1:Berlin logo]

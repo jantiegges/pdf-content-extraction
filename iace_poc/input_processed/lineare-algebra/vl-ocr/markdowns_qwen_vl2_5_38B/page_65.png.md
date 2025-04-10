@@ -1,4 +1,3 @@
-```markdown
 # Lineare Gleichungssysteme
 ## Exakte Beschreibung des Verfahrens
 
@@ -13,4 +12,3 @@ Die erste Zeile und Spalte von $\left[\tilde{A} \mid \tilde{b}\right]$ ist damit
 ### Schritt 2 etc.:
 
 Nach Ausführung der Vorarbeiten (S. 160) wird nun mit der um die erste Zeile und Spalte reduzierten Matrix analog verfahren usw.
-```

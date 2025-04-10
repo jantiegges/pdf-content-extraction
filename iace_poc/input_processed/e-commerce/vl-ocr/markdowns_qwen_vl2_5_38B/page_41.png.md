@@ -4,17 +4,16 @@
 
 #### Business Model Canvas
 
-| Key partners                                      | Key activities                          | Value proposition                          | Customer relationships | Customer segments |
-|---------------------------------------------------|-----------------------------------------|--------------------------------------------|------------------------|-------------------|
-| Distribution agreements with public transport networks | Write & produce a daily paper           | Ad space in high circulation free paper    | Acquisition           | Advertisers       |
-|                                                   |                                         | Free city-wide commuter Paper              | Retention             |                   |
-|                                                   |                                         |                                            | Channels              | Commuters         |
-|                                                   |                                         |                                            | Public transport, train stations, bus stops |                   |
+| Key partners                                                                 | Key activities                                                                 | Value proposition                                                                 | Customer relationships | Customer segments |
+|------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------------------------|-----------------------|-------------------|
+| Distribution agreements with public transport networks                        | Write & produce a daily paper                                                  | Ad space in high circulation free paper                                          | Acquisition          | Advertisers       |
+|                                                                              |                                                                              | Free city-wide commuter Paper                                                    | Retention            | Commuters         |
+|                                                                              |                                                                              |                                                                              |                     |                   |
 
-| Cost structure                                   | Revenue streams                        |
-|--------------------------------------------------|----------------------------------------|
-| Content, design & print of daily paper           | Free newspaper                        |
-| Distribution                                    | Fees for ad space in paper             |
+| Key resources                                                                 | Channels                                                                 | Cost structure                                                                 | Revenue streams                                                                 |
+|------------------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
+| Brand                                                                         | Public transport, train stations, bus stops                               | Content, design & print of daily paper                                         | Free newspaper                                                                 |
+| Distribution network & logistics                                              |                                                                          | Distribution                                                                  | Fees for ad space in paper                                                    |
 
 #### Key Points
 

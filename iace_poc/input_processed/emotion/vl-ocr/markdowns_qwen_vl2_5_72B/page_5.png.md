@@ -1,10 +1,10 @@
-$\text { Merkmale von Emotionen }$
+## Merkmale von Emotionen
 
 - Diese Phänomene haben folgende Merkmale gemeinsam:
-- aktuelle psychische Zustände von Personen
-- haben eine bestimmte Qualität, Intensität und Dauer
-- in der Regel objektgerichtet und treten zumeist unwillkürlich als Reaktion auf bestimmte externe oder interne Reize auf
+  - aktuelle psychische Zustände von Personen
+  - haben eine bestimmte Qualität, Intensität und Dauer
+  - in der Regel objektgerichtet und treten zumeist unwillkürlich als Reaktion auf bestimmte externe oder interne Reize auf
 
-[image-1:Red milk snake (Lampropeltis triangulum syspila)]
+![image-1:A red milk snake coiled on a rock]()
 
-[image-0:Goliath birdeater (Theraphosa blondi)]
+![image-2:A Goliath birdeater spider]()

@@ -1,7 +1,7 @@
 ```markdown
 ## 3.1 BUSINESS MODEL CANVAS VALUE PROPOSITION (III)
 
-[image-1: Business Model Canvas with sections labeled: Key partners, Key activities, Key resources, Value proposition, Customer relationships, Channels, Customer segments, Cost structure, Revenue streams]
+[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Key resources, Value proposition, Customer relationships, Customer segments, Channels, Cost structure, and Revenue streams]
 
 ### NEWNESS
 - Some value propositions satisfy an entirely new set of needs that customers previously did not perceive because there was no similar offering

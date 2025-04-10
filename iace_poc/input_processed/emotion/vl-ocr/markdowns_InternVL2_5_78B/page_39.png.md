@@ -5,15 +5,16 @@
 
 [image-0: Diagram illustrating levels of emotion measurement]
 
-- **Ebenen von Emotionen (Reaktionstriaas)**
-  - **Erlebensaspekt**
-    - Erleben
+- **Erlebensaspekt**
+  - Erleben
     - subjektiv / kognitiv
-    - Bewertung
-  - **physiologischer Aspekt**
+  - Bewertung
+
+- **Reaktionstria (Ebenen von Emotionen)**
+  - physiologischer Aspekt
     - ZNS
     - ANS
-  - **Verhaltensaspekt**
+  - Verhaltensaspekt
     - Ausdruck (expressiv)
     - Handlungen (instrumentell)
 ```

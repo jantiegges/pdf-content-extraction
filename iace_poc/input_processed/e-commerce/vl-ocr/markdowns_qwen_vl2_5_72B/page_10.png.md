@@ -1,11 +1,10 @@
-## 3.1 BUSINESS MODEL CANVAS
+# 3.1 BUSINESS MODEL CANVAS
 
-### CHANNELS (I)
+## CHANNELS (I)
 
-[image-1: Business Model Canvas highlighting the Channels section]
+[image-1:Business Model Canvas with highlighted Channels section]
 
 ### KEY QUESTIONS
-
 - Through which channels do our customer segments want to be reached?
 - How are we reaching them now?
 - How are our channels integrated?

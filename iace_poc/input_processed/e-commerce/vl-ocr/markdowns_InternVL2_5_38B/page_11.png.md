@@ -1,7 +1,7 @@
 ```markdown
 # 3.1 BUSINESS MODEL CANVAS CHANNELS (II)
 
-![image-1:Business Model Canvas with highlighted Channels block]
+![image-11:Business Model Canvas with highlighted Channels block]
 
 - **Channel** building block describes how a company communicates with and reaches its customer segments to deliver a value proposition
 - Communication, distribution, and sales channels comprise a company's interface with customers
@@ -11,4 +11,12 @@
   - ... allowing customers to purchase specific products and services,
   - ... delivering a value proposition to customers, or
   - ... providing post-purchase customer support.
+
+---
+
+ELECTRONIC COMMERCE | 2023 | CHAPTER 3
+```
+
+image-11:Business Model Canvas with highlighted Channels block
+```markdown
 ```

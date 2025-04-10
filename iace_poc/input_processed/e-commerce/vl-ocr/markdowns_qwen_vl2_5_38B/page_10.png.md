@@ -2,14 +2,16 @@
 ## 3.1 BUSINESS MODEL CANVAS
 ### CHANNELS (I)
 
-#### Business Model Canvas
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon] | [image-2:A waveform icon] | [image-3:A flower icon] | [image-4:A book icon] | [image-5:A group of people icon] |
-| Key resources | [image-6:Two hands holding water droplets] |  | [image-7:A megaphone icon] |  |
-| Cost structure | [image-8:A dollar bill icon] | Revenue streams | [image-9:A money bag icon] |  |
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Plus and minus icons] | [image-4: Puzzle piece icon] | [image-5: People icon] |
+| Key resources | [image-6: Water droplets icon] |  | [image-7: Megaphone icon] |  |
 
-#### KEY QUESTIONS
+| Cost structure | Revenue streams |
+|----------------|-----------------|
+| [image-8: Dollar bill icon] | [image-9: Money bag icon] |
+
+### KEY QUESTIONS
 - Through which channels do our customer segments want to be reached?
 - How are we reaching them now?
 - How are our channels integrated?

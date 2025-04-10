@@ -13,3 +13,5 @@ Dieses befasst sich unter anderem mit
 
 Insbesondere werden wir hier auch die Grundlagen für die mehrdimensionale Differential- und Integralrechnung legen.
 ```
+
+[image-1:Slide footer with course details]

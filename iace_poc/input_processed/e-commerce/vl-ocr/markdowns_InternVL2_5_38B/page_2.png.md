@@ -1,5 +1,5 @@
 ```markdown
-![image-2:Business Model Canvas with nine sections: Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
+![image-2:Business Model Canvas](https://via.placeholder.com/150)
 
 # 3.1 BUSINESS MODEL CANVAS
 ## NINE QUESTIONS THAT NEED TO BE ANSWERED
@@ -14,3 +14,5 @@
 - **Cost structure**
 - **Revenue streams**
 ```
+
+image-2:Business Model Canvas

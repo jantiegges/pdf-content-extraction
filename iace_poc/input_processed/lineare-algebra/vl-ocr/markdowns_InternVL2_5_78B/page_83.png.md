@@ -12,7 +12,7 @@ Seien \( A, B \in \mathbb{K}^{n \times n}, A = [a_{i,j}] \) und \( \lambda \in \
 
 Ist \( A \) eine Dreiecksmatrix (d. h. \( a_{i,j} = 0 \) für alle \( i < j \) oder alle \( i > j \)), dann gilt
 
-\[ 
+\[
 \det(A) = \prod_{i=1}^{n} a_{i,i},
 \]
 

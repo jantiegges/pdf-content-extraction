@@ -28,3 +28,5 @@ Für \( A = [a_{i,j}] \in \mathbb{K}^{n \times n} \) und \( \lambda \in \mathbb{
 
 - Vertauscht man in einer quadratischen Matrix zwei verschiedene Spalten, so multipliziert sich die Determinante mit \( -1 \).
 ```
+
+[image-1:Slide showing rules for determinants in linear algebra]

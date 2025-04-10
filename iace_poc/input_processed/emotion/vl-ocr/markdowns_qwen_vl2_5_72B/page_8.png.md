@@ -2,39 +2,31 @@ Was ist eine Emotion?
 
 Ebenen der Emotion und die Reaktionstrias
 
-[image-0:Slide with a diagram illustrating the levels of emotions and the reaction triad]
+[image-0:Diagram showing the levels of emotions and the reaction triad]
 
-$\text { Bewertung }$
-
-$\text { Erleben }$
-
-Erlebensaspekt
+$\text { Erlebensaspekt }$
 
 subjektiv / kognitiv
 
-EBENEN
+$\text { EBENEN }$
 
-DER
+$\text { DER }$
 
-EMOTIONEN
+$\text { EMOTIONEN }$
 
 (Reaktionstrias)
-
-ZNS
 
 physiologischer
 
 Aspekt
 
-ANS
+Vehaltens-
+
+aspekt
 
 Ausdruck
 
 (expressiv)
-
-Vehaltens-
-
-aspekt
 
 Handlungen
 

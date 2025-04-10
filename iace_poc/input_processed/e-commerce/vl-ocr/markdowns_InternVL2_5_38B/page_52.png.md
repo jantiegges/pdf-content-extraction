@@ -2,7 +2,7 @@
 # 3.5 VALUE PROPOSITION DESIGN
 ## PAIN RELIEVERS
 
-- Pain relievers describe how products and services alleviate specific customer pains
+Pain relievers describe how products and services alleviate specific customer pains
 
 ### EXAMPLES
 - Produce savings
@@ -17,3 +17,5 @@
 
 [image-1:Diagram showing the relationship between products & services, gain creators, and pain relievers]
 ```
+
+image-1:Diagram showing the relationship between products & services, gain creators, and pain relievers

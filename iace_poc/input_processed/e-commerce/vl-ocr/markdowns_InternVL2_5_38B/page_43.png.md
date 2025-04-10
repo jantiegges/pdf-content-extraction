@@ -10,19 +10,21 @@
 - **Important cost structure elements include subsidization of the initial product and the costs of producing follow-up products or services**
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
-|--------------|----------------|-------------------|-------------------------|-------------------|
-|              | Product and/or service delivery | "HOOK" product or service | Lock-in | Identified customer segment |
+|--------------|----------------|-------------------|-------------------------|--------------------|
+|              | Product and/or service delivery | "HOOK*" product or service | Lock-in | Identified customer segment |
+|              |                |                   |                         | Customers are attracted by the instant gratification of a cheap or free initial product or service |
 
 | Key resources | Channels | Revenue streams |
-|--------------|----------|------------------|
-| Patents, Brand |          | Repeat purchases of "HOOK" product or service |
+|---------------|----------|------------------|
+| Patents       |          | Repeat purchases of "HOOK" product or service |
+| Brand         |          | X purchase on "BAIT" |
+| Production and service |          | Subsidizing of "BAIT" product |
 
-| Cost structure |
-|----------------|
-| Production and service, Subsidizing of "BAIT" product |
-
-- Customers are attracted by the instant gratification of a cheap or free initial product or service
 - The initial one-time purchase generates little or no revenue, but is made up for repeat follow-up purchases of high-margin products or services
 
-[image-1:Diagram illustrating the Bait & Hook business model with various components such as key partners, activities, resources, cost structure, value proposition, customer relationships, segments, channels, and revenue streams.]
+[image-43:Business Model Canvas for Bait & Hook Model]
+```
+
+image-43:Business Model Canvas for Bait & Hook Model
+```markdown
 ```

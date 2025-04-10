@@ -2,7 +2,7 @@
 
 ## EXAMPLE: GOOGLE
 
-[image-1:Business model canvas for Google]
+[image-38:Business model canvas for Google]
 
 - Through a service called AdWords advertisers can publish advertisements and sponsored links on Google's search pages
 - Service is attractive to advertisers because it allows them to tailor online campaigns to specific searches and particular demographic targets

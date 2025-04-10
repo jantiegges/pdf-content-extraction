@@ -15,3 +15,5 @@
 
 Zusammenfassend: \((\mathbb{K}^{m \times n}; +, \cdot)\) ist ein \(\mathbb{K}\)-Vektorraum.
 ```
+
+[image-1:Slide on matrix rules and properties in linear algebra]

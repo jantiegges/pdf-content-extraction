@@ -12,3 +12,5 @@ Bezeichnen \( \vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n \in \mathbb{K}^m \) die Sp
 
 (Warum?) Insbesondere ist die maximale Anzahl linear unabhängiger Spalten von \( A \) gleich dem Rang von \( A \).
 ```
+
+[image-1:Slide on Matrices and Linear Transformations illustrating the kernel and image of a matrix]

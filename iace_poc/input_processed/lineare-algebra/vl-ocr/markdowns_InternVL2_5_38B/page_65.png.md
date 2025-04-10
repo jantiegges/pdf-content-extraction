@@ -10,3 +10,8 @@
 ### Schritt 2 etc.:
 Nach Ausführung der Vorbereitungen (S. 160) wird nun mit der um die erste Zeile und Spalte reduzierten Matrix analog verfahren usw.
 ```
+
+[image-1:Slide on Linear Equation Systems]
+```markdown
+image-1
+```

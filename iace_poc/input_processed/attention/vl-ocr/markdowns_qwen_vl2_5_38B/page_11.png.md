@@ -1,17 +1,12 @@
 ```markdown
 # From RNNs to Attention-models
 
-## [image-0:RNNs seq2seq architecture]
+## RNNs seq2seq
 
-- **Encoder**: Processes historical data sequentially using GRUs.
-  - Inputs: $X_1, X_2, \ldots, X_n$
-  - Outputs: Encoder state
-- **Decoder**: Generates predictions sequentially using GRUs.
-  - Inputs: Encoder state and previous predictions
-  - Outputs: $Y_1, Y_2, \ldots, Y_n$
+![image-0: Diagram illustrating the seq2seq model with an encoder and decoder using GRUs. The encoder processes historical data (x1, x2, ..., xn) and passes the encoder state to the decoder, which generates predictions (Y1, Y2, ..., Yn).](image-0)
 
 ### Sequential processing
-- All information for the decoder has to be represented into the **encoder state** or **context vector**.
-- The hidden state changes as each new input is processed.
-- → This is a problem for generating really long sequences!
+All information for the decoder has to be represented into the **encoder state** or **context vector**. The hidden state changes as each new input is processed.
+
+→ This is a problem for generating really long sequences!
 ```

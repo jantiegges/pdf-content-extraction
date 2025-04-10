@@ -11,3 +11,5 @@ In den meisten Fällen werden wir als Körper die reellen Zahlen wählen (\( \ma
 
 Grundsätzlich könnte man aber jeden Körper wählen (z. B. \( \mathbb{Q} \)).
 ```
+
+[image-1:Slide on Vector Spaces and Choice of a Number Field]

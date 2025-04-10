@@ -2,7 +2,7 @@
 
 ## KEY PARTNERS (I)
 
-[image-1:Business Model Canvas with highlighted Key Partners section]
+![image-1:Business Model Canvas with key partners highlighted]
 
 ### KEY QUESTIONS
 - What are our key partners?

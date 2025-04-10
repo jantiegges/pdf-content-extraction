@@ -1,37 +1,37 @@
 ```markdown
 # 3.4 FREE BUSINESS MODELS (II)
 
-![image-1:Business Model Canvas for Free Newspaper](image-1.png)
+![image-1:Business Model Canvas for Free Newspaper](image-1)
 
-- **Key Partners**
+- **Key partners**
   - Distribution agreements with public transport networks
 
-- **Key Activities**
+- **Key activities**
   - Write & produce a daily paper
 
-- **Key Resources**
+- **Key resources**
   - Brand
   - Distribution network & logistics
 
-- **Value Proposition**
+- **Value proposition**
   - Ad space in high circulation free paper
 
-- **Customer Relationships**
+- **Customer relationships**
   - Acquisition
   - Retention
 
-- **Customer Segments**
+- **Customer segments**
   - Advertisers
   - Commuters
 
 - **Channels**
   - Public transport, train stations, bus stops
 
-- **Cost Structure**
+- **Cost structure**
   - Content, design & print of daily paper
   - Distribution
 
-- **Revenue Streams**
+- **Revenue streams**
   - Free newspaper
   - Fees for ad space in paper
 
@@ -45,3 +45,5 @@
   - Offered for free
   - Distributed in high-traffic commuter zones and public transport networks by hand and with self-service racks
 ```
+
+image-1:Business Model Canvas for Free Newspaper

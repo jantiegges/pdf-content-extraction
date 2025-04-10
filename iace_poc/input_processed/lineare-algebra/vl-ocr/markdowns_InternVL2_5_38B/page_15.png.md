@@ -16,3 +16,8 @@ Dem Anwender dürften diese Regeln intuitiv klar sein; aber genauenommen müssen
 
 Machen Sie sich für mindestens einen Punkt klar, wie das geschehen könnte.
 ```
+
+[image-1:Slide on vector spaces and calculation rules]
+```markdown
+image-1
+```

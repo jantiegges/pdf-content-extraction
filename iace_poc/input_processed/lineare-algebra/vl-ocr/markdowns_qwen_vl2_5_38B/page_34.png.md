@@ -1,12 +1,13 @@
-```markdown
-# Matrizen und lineare Abbildungen
-## Rechenregeln für Matrizen
+### Matrizen und lineare Abbildungen
+#### Rechenregeln für Matrizen
 
-Naheliegenderweise enthält die Nullmatrix $O \in \mathbb{K}^{m \times n}$ als Einträge nur Nullen, d. h. $O = [0]_{1 \leq i \leq m, 1 \leq j \leq n}$.
+Naheliegenderweise enthält die Nullmatrix $ O \in \mathbb{K}^{m \times n} $ als Einträge nur Nullen, d. h. $ O = [0]_{1 \leq i \leq m, 1 \leq j \leq n} $.
 
-Mit $A = [a_{i,j}] \in \mathbb{K}^{m \times n}$ gilt weiterhin $-A = [-a_{i,j}]$.
+Mit $ A = [a_{i,j}] \in \mathbb{K}^{m \times n} $ gilt weiterhin $ -A = [-a_{i,j}] $.
 
-Für $A, B \in \mathbb{R}^{3 \times 2}$ mit
+---
+
+Für $ A, B \in \mathbb{R}^{3 \times 2} $ mit
 
 $$
 A = \begin{bmatrix}
@@ -22,5 +23,4 @@ B = \begin{bmatrix}
 \end{bmatrix}
 $$
 
-berechne man $A + B$ und $A - 3B$.
-```
+berechne man $ A + B $ und $ A - 3B $.

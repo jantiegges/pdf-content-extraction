@@ -15,3 +15,7 @@ Elasticities are widely used because they are **unit free**
 
 When \( D(p) = D_0 \cdot p^\varepsilon \) with \( D_0, \varepsilon \) fixed parameters, then \( \varepsilon^D = \varepsilon \) is constant (called iso-elastic demand function)
 ```
+
+[image-1:Slide explaining the concept of elasticity of demand, including formulas and explanations.]
+```markdown
+```

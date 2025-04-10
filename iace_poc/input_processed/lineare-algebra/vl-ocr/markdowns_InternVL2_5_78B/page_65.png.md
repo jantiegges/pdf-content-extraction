@@ -9,7 +9,7 @@
 - Ist \( a_{1,1} = 0 \) und der erste Punkt war nicht erfolgreich, so existiert in der ersten Zeile ein Eintrag \( a_{1,k} \neq 0 \)  
   Tausche in diesem Fall Spalten 1 und \( k \); merke wie die Unbekannten umnummeriert werden,
 
-- Ist jetzt \( \tilde{a}_{1,1} \neq 0 \), so erzeuge unterhalb von \( \tilde{a}_{1,1} \) lauter Nullen durch Addition des jeweils \( \left(-\frac{\tilde{a}_{i,1}}{\tilde{a}_{1,1}}\right) \)-fachen der ersten Zeile zur Zeile \( i \).  
+- Ist jetzt \( \tilde{a}_{1,1} \neq 0 \), so erzeuge unterhalb von \( \tilde{a}_{1,1} \) lauter Nullen durch Addition des jeweils \( \left( -\frac{\tilde{a}_{i,1}}{\tilde{a}_{1,1}} \right) \)-fachen der ersten Zeile zur Zeile \( i \).  
   Die erste Zeile und Spalte von \( [\tilde{A} \, | \, \tilde{b}] \) ist damit ermittelt und wird nicht mehr angefasst.
 
 ### Schritt 2 etc.:

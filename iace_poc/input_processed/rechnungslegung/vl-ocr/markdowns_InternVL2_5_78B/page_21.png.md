@@ -12,5 +12,3 @@
 | Pensionsrückstellungen | 2.380,95  | 0,00       |
 | **Summe Δ Passiva** | -4.285,71  | -13.957,14 |
 ```
-
-Note: There are no images or figures marked with a blue bounding-box in this slide.

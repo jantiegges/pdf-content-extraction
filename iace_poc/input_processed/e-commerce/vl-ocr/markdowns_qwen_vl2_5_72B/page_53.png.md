@@ -1,6 +1,6 @@
-## 3.5 Value Proposition Design
+# 3.5 Value Proposition Design
 
-### Gain Creators
+## Gain Creators
 
 - Gain creators describe how products and services create customer gains
 

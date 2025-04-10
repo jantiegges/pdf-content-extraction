@@ -13,3 +13,7 @@ Example:
 
 \[ u(X_1, X_2) = \sqrt{X_1 \cdot X_2} \implies MRS_{1,2} = \frac{X_2}{X_1} \]
 ```
+
+[image-7:Slide explaining Marginal Rate of Substitution with formulas and example]
+```markdown
+```

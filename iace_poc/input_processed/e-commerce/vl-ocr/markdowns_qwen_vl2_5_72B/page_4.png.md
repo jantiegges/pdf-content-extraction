@@ -1,5 +1,4 @@
 # 3.1 BUSINESS MODEL CANVAS
-
 ## CUSTOMER SEGMENTS (II)
 
 [image-1:Business Model Canvas with highlighted Customer Segments block]

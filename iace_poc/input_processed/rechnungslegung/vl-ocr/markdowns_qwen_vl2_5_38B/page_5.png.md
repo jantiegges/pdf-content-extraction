@@ -9,5 +9,5 @@
 |                      | (wie LV – keine Anlagebeschränkung – i.d.R. PSV) | - |
 |                      | Unterstützungskassen | - |
 |                      | (keine LV – keine Anlagebeschränkung – i.d.R. PSV) | - |
-| Interne              | „normale“ Pensionsrückstellung (Direktzusage) PSV | - |
+| Interne Finanzierung | „normale“ Pensionsrückstellung (Direktzusage) PSV | - |
 ```

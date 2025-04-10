@@ -2,18 +2,17 @@
 ## 3.1 BUSINESS MODEL CANVAS
 ### CUSTOMER SEGMENTS (I)
 
-#### Business Model Canvas Components:
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon] | [image-2:A waveform icon] | [image-3:A flower icon] | [image-4:A book icon] | [image-5:A person icon with rays] |
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Flower icon] | [image-4: Book icon] | [image-5: Person with rays icon] |
 | Key resources |  |  | Channels |  |
-| [image-6:Two hands holding water droplets] |  |  | [image-7:A megaphone icon] |  |
+| [image-6: Water droplets icon] |  |  | [image-7: Megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-8:A dollar bill icon] | [image-9:A money bag icon] |
+| [image-8: Dollar bill icon] | [image-9: Money bag icon] |
 
-#### Key Questions:
+### KEY QUESTIONS
 - For whom are we creating value?
 - Who are our most important customers?
 ```

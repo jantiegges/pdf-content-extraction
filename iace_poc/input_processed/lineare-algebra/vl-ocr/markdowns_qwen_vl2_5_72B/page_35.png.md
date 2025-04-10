@@ -1,17 +1,21 @@
-Matrizen und lineare Abbildungen
+# Matrizen und lineare Abbildungen
 
-Transposition
+## Transposition
 
-Ist $A=\left[a_{i, j}\right] \in \mathbb{K}^{m \times n}$, dann heißt
+Ist $A = [a_{i,j}] \in \mathbb{K}^{m \times n}$, dann heißt
 
-$A^{T}:=\left[a_{j, i}\right] \in \mathbb{K}^{n \times m}$
+\[
+A^T := [a_{j,i}] \in \mathbb{K}^{n \times m}
+\]
 
-die Transponierte von $A$. In $A^{T}$ sind also die Rollen der Zeilen und Spalten von $A$ vertauscht.
+die **Transponierte** von $A$. In $A^T$ sind also die Rollen der Zeilen und Spalten von $A$ vertauscht.
 
-Transponiert man einen Vektor $\boldsymbol{a}=\left[a_{j}\right] \in \mathbb{K}^{n}$, so ergibt sich ein Zeilenvektor $\boldsymbol{a}^{T}=\left[a_{1}, a_{2}, \ldots, a_{n}\right]$.
+Transponiert man einen Vektor $\boldsymbol{a} = [a_j] \in \mathbb{K}^n$, so ergibt sich ein Zeilenvektor $\boldsymbol{a}^T = [a_1, a_2, \ldots, a_n]$.
 
-Für eine komplexe Matrix $A=\left[a_{i, j}\right] \in \mathbb{C}^{m \times n}$ definiert man weiterhin die KonjugiertTransponierte von $A$ :
+Für eine komplexe Matrix $A = [a_{i,j}] \in \mathbb{C}^{m \times n}$ definiert man weiterhin die **Konjugiert-Transponierte** von $A$:
 
-$A^{H}:=\overline{A^{T}}=\left[\bar{a}_{j, i}\right] \in \mathbb{C}^{n \times m}$
+\[
+A^H := \overline{A}^T = [\overline{a}_{j,i}] \in \mathbb{C}^{n \times m}.
+\]
 
-Hat $A$ nur reelle Einträge, so sind $A^{T}$ und $A^{H}$ identisch.
+Hat $A$ nur reelle Einträge, so sind $A^T$ und $A^H$ identisch.

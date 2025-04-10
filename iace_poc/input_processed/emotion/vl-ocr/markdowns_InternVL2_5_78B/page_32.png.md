@@ -6,7 +6,7 @@ diskreter vs. dimensionaler Ansatz
 
 ### Probleme des diskreten Ansatzes
 - **striktig, wie viele** Basisemotionen es gibt
-- Kein einheitliches **Kriterium**, welche Bedingungen für eine Basisemotion gelten
+- Kein einheitliches **Kriterium**, welches Bedingungen für eine Basisemotion gelten
 - Keine Erklärung **komplexer** Emotionen (Scham, Schuld, etc.)
 - häufig **keine eindeutigen** Unterscheidungsmöglichkeiten
 
@@ -14,5 +14,5 @@ diskreter vs. dimensionaler Ansatz
 - häufig zu **starke** Vereinfachung durch wenige Dimensionen
 - starke Beschränkung auf **psychophysiologische** Auswertung
 - schlechte **Verbalisierbarkeit** von Emotionen
-- keine **überzeugende** Erklärung von **Ausdrucksvielfaltten**
+- keine **überzeugende** Erklärung von **Ausdruckskonhalten**
 ```

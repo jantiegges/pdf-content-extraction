@@ -4,7 +4,6 @@
 **Satz 3.10**
 
 Für $ A, B \in \mathbb{K}^{m \times n} $ und $ \lambda \in \mathbb{K} $ gelten:
-
 - $ (A^T)^T = A $ und $ (A^H)^H = A $,
 - $ (\lambda A)^T = \lambda A^T $ und $ (\lambda A)^H = \overline{\lambda} A^H $,
 - $ (A + B)^T = A^T + B^T $ und $ (A + B)^H = A^H + B^H $.

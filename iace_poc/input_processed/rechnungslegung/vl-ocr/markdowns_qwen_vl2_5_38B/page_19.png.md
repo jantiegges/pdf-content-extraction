@@ -1,5 +1,5 @@
 ```markdown
-# Bilanzausweis
+## Bilanzausweis
 
 - IAS 19 folgt dem Nettoausweis, d.h. lediglich der Saldo des Barwerts der leistungsorientierten Verpflichtung und des beizulegenden Zeitwert des Planvermögens werden als Schuld oder Vermögenswert ausgewiesen.
 - Nur im Falle einer vollständigen unternehmensinternen Finanzierung entfällt das Planvermögen und der Barwert der leistungsorientierten Verpflichtung erscheint in voller Höhe auf der Passivseite.

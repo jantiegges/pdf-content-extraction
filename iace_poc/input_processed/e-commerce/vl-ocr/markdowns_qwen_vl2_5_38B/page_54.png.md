@@ -1,8 +1,8 @@
 ```markdown
-# 3.5 VALUE PROPOSITION DESIGN
-## EXAMPLE: MOVIE THEATER ALTERNATIVES
+## 3.5 VALUE PROPOSITION DESIGN
+### EXAMPLE: MOVIE THEATER ALTERNATIVES
 
-### WHAT DRIVES THE MOVIEGOER?
+#### WHAT DRIVES THE MOVIEGOER?
 - **Positive Drivers (Green)**
   - Comfortable
   - Haven't spent much money
@@ -17,7 +17,7 @@
   - Friends' reviews
 
 - **Negative Drivers (Red)**
-  - Not able to get a babysitter
+  - Not able to get babysitter
   - No convenient show times
   - Story too complex
   - Hurts my eyes
@@ -28,40 +28,21 @@
   - Limited options
   - Expensive
 
-### A MOVIE THEATER'S BUSINESS MODEL
+#### A MOVIE THEATER'S BUSINESS MODEL
 
-#### Key Partners
-- Movie distributors
-- Food distributors
+| **Key Partners**          | **Key Activities**         | **Value Proposition**         | **Customer Relationships** | **Customer Segments** |
+|---------------------------|----------------------------|-------------------------------|-----------------------------|-----------------------|
+| Movie distributors        | Source movies              | Immersive storytelling experience | Mass market                | Moviegoers            |
+| Food distributors         | Run facilities             |                               |                             |                       |
+|                           | Key resources              |                               |                             |                       |
+|                           | Theaters (good location)   |                               | Channels                   |                       |
+|                           | Display equipment          |                               | Theaters                   |                       |
+|                           |                           |                               | Online ticketing           |                       |
 
-#### Key Activities
-- Source movies
-- Run facilities
-
-#### Key Resources
-- Theaters (good location)
-- Display equipment
-
-#### Value Proposition
-- Immersive storytelling experience
-
-#### Customer Relationships
-- Mass market
-
-#### Customer Segments
-- Moviegoers
-
-#### Channels
-- Theaters
-- Online ticketing
-
-#### Cost Structure
-- Staff
-- Food & drinks
-- Movie rights
-- Rent
-
-#### Revenue Streams
-- Ticket sales
-- Foods & drinks
+| **Cost Structure**        | **Revenue Streams**        |
+|---------------------------|----------------------------|
+| Staff                     | Ticket sales               |
+| Food & drinks             | Foods & drinks             |
+| Movie rights              |                            |
+| Rent                      |                            |
 ```

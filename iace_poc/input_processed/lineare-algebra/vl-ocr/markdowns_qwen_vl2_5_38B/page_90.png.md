@@ -1,5 +1,4 @@
 # Invertierbare Matrizen
-
 ## Berechnung der Inversen
 
 Im allgemeinen Fall muss man die Matrixgleichung $AX = I_n$ lösen, oder eben sämtliche LGSe

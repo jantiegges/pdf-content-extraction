@@ -1,8 +1,8 @@
 # Matrizen und lineare Abbildungen
 
-Rechenregeln für die Transposition
+## Rechenregeln für die Transposition
 
-## Satz 3.10
+### Satz 3.10
 
 Für $A, B \in \mathbb{K}^{m \times n}$ und $\lambda \in \mathbb{K}$ gelten:
 - $\left(A^{T}\right)^{T}=A$ und $\left(A^{H}\right)^{H}=A$,

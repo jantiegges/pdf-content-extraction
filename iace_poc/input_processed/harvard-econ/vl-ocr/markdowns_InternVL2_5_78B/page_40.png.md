@@ -9,5 +9,5 @@ Individual B also earns the same amount, $30,000 per year, by working part-time 
 - Individual B is most deserving of the $1,000 tax break
 - Both individuals are exactly equally deserving of the $1,000 tax break
 
-[image-1: A survey in Saez and Stantcheva (2013)]
+[image-1: Survey in Saez and Stantcheva (2013)]
 ```

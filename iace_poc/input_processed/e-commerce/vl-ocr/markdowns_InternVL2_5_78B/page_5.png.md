@@ -3,7 +3,7 @@
 
 ### CUSTOMER SEGMENTS (III)
 
-[image-1: Business Model Canvas with sections labeled: Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, Revenue streams]
+[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, and Revenue streams]
 
 #### MASS MARKET
 - Does not distinguish between different customer segments

@@ -1,10 +1,9 @@
-```markdown
-# Matrizen und lineare Abbildungen
-## Kern und Bild einer Matrix
+### Matrizen und lineare Abbildungen
+#### Kern und Bild einer Matrix
 
-### Illustrieren Sie die Aussagen von Satz 3.16 am Beispiel $ A = [1, 1] \in \mathbb{R}^{1 \times 2} $.
+**Illustrieren Sie die Aussagen von Satz 3.16 am Beispiel $ A = [1, 1] \in \mathbb{R}^{1 \times 2} $.**
 
-### Verifizieren Sie, dass $\mathcal{N}(A)$ ein Unterraum von $\mathbb{K}^n$ ist.
+**Verifizieren Sie, dass $\mathcal{N}(A)$ ein Unterraum von $\mathbb{K}^n$ ist.**
 
 Bezeichnen $\vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n \in \mathbb{K}^m$ die Spalten von $A \in \mathbb{K}^{m \times n}$, dann ist
 
@@ -13,4 +12,3 @@ $$
 $$
 
 (Warum?) Insbesondere ist die maximale Anzahl linear unabhängiger Spalten von $A$ gleich dem Rang von $A$.
-```

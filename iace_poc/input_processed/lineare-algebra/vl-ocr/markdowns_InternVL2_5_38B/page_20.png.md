@@ -18,3 +18,5 @@ stets
 
 folgt. Vektoren, die nicht linear unabhängig sind, nennt man **linear abhängig**.
 ```
+
+[image-1:Slide showing the definition of linear independence in vector spaces]

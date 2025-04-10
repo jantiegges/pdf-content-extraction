@@ -1,8 +1,11 @@
-$\text { Merkmale von Emotionen }$
-$\begin{aligned}& \text { Diese Phänomene haben folgende Merkmale gemeinsam: } \\& \text { - aktuelle psychische Zustände von Personen } \\& \text { - haben eine bestimmte Qualität, Intensität und Dauer }\end{aligned}$
-[image-3:Six images of a baby displaying different emotions]
-Qualität
-[image-1:Three figures representing different levels of intensity]
-Intensität
-[image-2:A pie chart showing the relationship between emotion and mood]
-Dauer
+## Merkmale von Emotionen
+
+- Diese Phänomene haben folgende Merkmale gemeinsam:
+  - aktuelle psychische Zustände von Personen
+  - haben eine bestimmte Qualität, Intensität und Dauer
+
+[image-3:Six different facial expressions of a baby, illustrating the concept of quality in emotions]
+
+[image-1:Three figures with increasing complexity, illustrating the concept of intensity in emotions]
+
+[image-2:A pie chart showing a small portion labeled 'Emotion' and a large portion labeled 'Stimmung', illustrating the concept of duration in emotions]

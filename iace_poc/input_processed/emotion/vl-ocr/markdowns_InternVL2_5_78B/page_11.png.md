@@ -15,5 +15,5 @@
   - Veränderung der **Atmung**
   - Veränderung der **elektrodermalen Aktivität** / Schwitzen der Hände ...
 
-[image-0: Diagram illustrating brain regions involved in emotion processing, including the Amygdala, Thalamus, Cingulum, Ventromedialer Frontalkortex, oberer Parietalkortex, and visueller Kortex. Shows physiological responses such as muscle contraction, heart rate, and skin conductance.]
+[image-0: Diagram showing brain regions involved in emotion processing, including the Amygdala, Thalamus, Cingulum, Visueller Kortex, Ventromedialer Frontalkortex, and oberer Parietalkortex, with associated physiological responses such as heart rate, skin conductance, and muscle contraction.]
 ```

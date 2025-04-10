@@ -1,5 +1,5 @@
 ```markdown
-# Externe Finanzierung über Planvermögen
+## Externe Finanzierung über Planvermögen
 
 - Um die spätere Pensionsleistung erbringen zu können, sind finanzielle Mittel erforderlich, die innerhalb oder außerhalb des Unternehmens angesammelt werden.
 - Außerhalb des Unternehmens angesammelte Mittel bilden das Planvermögen (plan assets).

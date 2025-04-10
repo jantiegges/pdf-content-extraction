@@ -1,7 +1,7 @@
 ```markdown
 # Matrizen und lineare Abbildungen
 
-## Falk-Schema für Matrixmultiplikation
+## Falk-Schema für Matrizenmultiplikation
 
 \[
 \begin{array}{c|ccc}
@@ -17,6 +17,4 @@ a_{i,1} & a_{i,2} & \cdots & a_{i,n} & c_{i,1} & \cdots & c_{i,j} & \cdots & c_{
 a_{m,1} & a_{m,2} & \cdots & a_{m,n} & c_{m,1} & \cdots & c_{m,j} & \cdots & c_{m,p} \\
 \end{array}
 \]
-
-[image-1: Matrix multiplication highlighting elements \(a_{i,1}, a_{i,2}, \ldots, a_{i,n}\) and \(b_{1,j}, b_{2,j}, \ldots, b_{n,j}\) used to calculate \(c_{i,j}\).]
 ```

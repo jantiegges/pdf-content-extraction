@@ -1,6 +1,6 @@
 # Lineare Gleichungssysteme
 
-Ermittlung der Lösung
+## Ermittlung der Lösung
 
 Im Falle der Existenz einer Lösung steht am Ende des Gauß-Algorithmus ein äquivalentes System der Form
 

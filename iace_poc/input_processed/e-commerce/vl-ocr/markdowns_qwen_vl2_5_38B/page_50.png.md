@@ -19,4 +19,7 @@
 - Gains customers would not mention if they were asked
 - Examples: a touch screen was not expected as a feature of a phone that customers expect before the launch of the iPhone
 
-### [image-1: A pie chart illustrating the different types of gains in value proposition design. The chart is divided into three sections: "Gains," "Customer jobs," and "Pains." The "Gains" section is highlighted in red and contains a smiling face icon, while the "Pains" section contains a frowning face icon. The "Customer jobs" section is represented by a silhouette of a person's head.]
+### [image-1: Value Proposition Design Diagram]
+- **Gains**: Represented by a smiling face, indicating positive outcomes.
+- **Customer Jobs**: Represented by a silhouette of a person, indicating the tasks or needs the customer is trying to accomplish.
+- **Pains**: Represented by a frowning face, indicating challenges or negative experiences the customer faces.

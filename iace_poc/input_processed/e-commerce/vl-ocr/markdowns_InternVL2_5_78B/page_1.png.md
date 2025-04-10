@@ -3,7 +3,7 @@
 
 ## CHAPTER 3: BUSINESS MODEL CANVAS
 
-[image-1: A smartphone displaying an online store interface with a "SHOP NOW" button. Surrounding icons include a 24-hour service symbol, a credit card, a chat bubble, and icons for Wi-Fi, delivery, and global reach.]
+[Image-1: A smartphone displaying an online store interface with a "SHOP NOW" button. Surrounding elements include a credit card, chat bubble, and icons representing Wi-Fi, delivery, and global connectivity.]
 
 **PROF. DR. AXEL KUPPER**  
 SERVICE-CENTRIC NETWORKING  

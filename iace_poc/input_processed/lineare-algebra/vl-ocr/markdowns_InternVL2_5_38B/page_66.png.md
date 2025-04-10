@@ -35,3 +35,5 @@ Die anderen Variablen \( x_r, x_{r-1}, \ldots, x_1 \) lassen sich dann bestimmen
 
 **Achtung:** Umnummierungen muss man natürlich berücksichtigen!
 ```
+
+[image-1:Slide on linear equation systems showing a matrix equation and solution process]

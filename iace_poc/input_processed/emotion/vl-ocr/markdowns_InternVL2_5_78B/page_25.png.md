@@ -8,7 +8,7 @@
   - Emotionen als Verhaltensvorbereitung => *Aktivierung der entsprechenden physiologischen Systeme*
 
 - **Motivationsprozesse**
-  - Emotionen leiten Bedürfnisbefriedigung ein und begleiten sie => *"Motiviertes Verhalten ist letztlich darauf ausgerichtet, positive Emotionen zu erlangen und negative zu vermeiden."* (Brandstätter et al., 2013, S. 134)
+  - Emotionen leiten Bedürfnisbefriedigung ein und begleiten sie => *"Motiviertes Verhalten ist letztlich darauf ausgerichtet, positive Emotionen zu erlangen und negative zu vermeiden."*
 
 - **Emotion als Information**
   - Emotionen resultieren aus Bewertungsprozessen

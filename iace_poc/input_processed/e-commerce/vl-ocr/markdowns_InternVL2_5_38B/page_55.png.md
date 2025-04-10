@@ -26,3 +26,7 @@
 
 ![image-3:Value Proposition Design for Personal Research](image-3.png)
 ```
+
+image-1, image-2, image-3
+```markdown
+```

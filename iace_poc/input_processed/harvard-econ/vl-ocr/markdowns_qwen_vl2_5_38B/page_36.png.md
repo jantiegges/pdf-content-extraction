@@ -1,7 +1,7 @@
 ```markdown
 # RAWLSIAN SOCIAL WELFARE FUNCTION
 
-Rawls (1971) proposed that society’s goal should be to maximize the well-being of its worst-off member. The Rawlsian SWF has the form:
+Rawls (1971) proposed that society's goal should be to maximize the well-being of its worst-off member. The Rawlsian SWF has the form:
 
 $$
 SWF = \min(U_1, U_2, \ldots, U_N)

@@ -21,3 +21,5 @@ Rechenregeln für invertierbare Matrizen
   (AB)^{-1} = B^{-1}A^{-1}
   \]
 ```
+
+[image-1:Slide on Invertible Matrices and their Properties]

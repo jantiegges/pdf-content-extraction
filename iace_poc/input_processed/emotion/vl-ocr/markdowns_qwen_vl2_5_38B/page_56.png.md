@@ -6,22 +6,26 @@
 ### Low road:
 - Vom Thalamus direkt zur Amygdala, wo eine „quick and dirty“ Bewertung des Reizes vorgenommen wird und dann (über andere Strukturen) autonome und endokrine Reaktionen und beobachtbares Verhalten aktiviert werden. Dies ist der phylogenetisch ältere Weg. Er ermöglicht, basale Gefahren sehr schnell zu erkennen und unbewusst entsprechend zu reagieren.
 
+---
+
 ### Abbildungen:
 - **[image-0: Der mit Denken verbundene obere Weg]**:  
-  - **Prafrontaler Kortex**  
-  - **Sensorischer Kortex**  
-  - **Thalamus**  
-  - **Amygdala**  
-  - **Angstreiz**  
+  - **Prafrontaler Kortex**
+  - **Sensorischer Kortex**
+  - **Thalamus**
+  - **Amygdala**
+  - **Angstreiz**
   - **Angstreaktion**
 
-- **[image-0: Der schnelle untere Weg]**:  
-  - **Thalamus**  
-  - **Amygdala**  
-  - **Angstreiz**  
+- **[image-1: Der schnelle untere Weg]**:  
+  - **Thalamus**
+  - **Amygdala**
+  - **Angstreiz**
   - **Angstreaktion**
+
+---
 
 ### Erläuterung:
 Im zweigleisigen Gehirn kann sensorischer Input entweder:
-- **a** über den Thalamus zur weiteren Auswertung und anschließender Übertragung an die Amygdala; oder
+- **a** über den Thalamus zur weiteren Auswertung und anschließender Übertragung an die Amygdala oder
 - **b** direkt zur Amygdala über den Thalamus geleitet werden, um eine schnelle emotionale Reaktion zu ermöglichen.

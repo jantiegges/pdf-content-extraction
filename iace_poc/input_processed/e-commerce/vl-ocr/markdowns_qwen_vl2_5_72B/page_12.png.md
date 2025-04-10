@@ -2,7 +2,7 @@
 
 ## CHANNELS (III)
 
-[image-1: Business Model Canvas Channels Diagram]
+[image-1:Business Model Canvas Channels Diagram]
 
 | Channel types | Channel phases |
 | --- | --- |

@@ -2,7 +2,7 @@
 ## 3.5 VALUE PROPOSITION DESIGN
 ### CUSTOMER JOBS (I)
 
-[image-1: Diagram illustrating customer jobs with sections labeled "Gains," "Pains," and "Customer jobs"]
+[image-1: Diagram showing "Customer jobs" with sections labeled "Gains" and "Pains"]
 
 #### FUNCTIONAL JOBS
 - When customers try to perform or complete a specific task or solve a specific problem

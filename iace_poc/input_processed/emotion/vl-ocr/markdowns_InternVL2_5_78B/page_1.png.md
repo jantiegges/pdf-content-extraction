@@ -1,9 +1,7 @@
 ```markdown
 # Emotion
 
-**PSYCHOLOGIE FÜR INGENIEURINNEN UND INGENIEURE (TEIL I)**
-
----
+PSYCHOLOGIE FÜR INGENIEURINNEN UND INGENIEURE (TEIL I)
 
 Vorlesung Nr. 11  
 Felix Kretschmer  

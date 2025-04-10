@@ -1,6 +1,6 @@
-## Matrizen und lineare Abbildungen
+### Matrizen und lineare Abbildungen
 
-### Warnungen
+#### Warnungen
 
 - Auch wenn beide Produkte $AB$ und $BA$ definiert sind (was beispielsweise für $A, B \in \mathbb{K}^{n \times n}$ der Fall ist), gilt i. A. $AB \neq BA$.
 - Aus $AB = O$ (Nullmatrix) folgt keineswegs $A = O$ oder $B = O$.
@@ -8,14 +8,13 @@
 
 ---
 
-### Aufgaben
+### Berechnen Sie $A^2$ für
 
-1. Berechnen Sie $A^2$ für
-   $$
-   A = \begin{bmatrix}
-   0 & 1 \\
-   0 & 0
-   \end{bmatrix}
-   $$
+$$
+A = \begin{bmatrix}
+0 & 1 \\
+0 & 0
+\end{bmatrix}
+$$
 
-2. Finden Sie eine Matrix $B \in \mathbb{R}^{2 \times 3}$, so dass $AB = O$.
+### Finden Sie eine Matrix $B \in \mathbb{R}^{2 \times 3}$, so dass $AB = O$.

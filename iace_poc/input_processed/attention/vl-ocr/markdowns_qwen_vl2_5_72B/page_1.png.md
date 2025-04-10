@@ -1,3 +1,5 @@
-# Lecture 2: Attention
+# Lecture 2
 
-[image-0:Heatmap showing attention distribution with red and blue regions]
+## Attention
+
+[image-0:Heatmap showing attention distribution with varying intensities]

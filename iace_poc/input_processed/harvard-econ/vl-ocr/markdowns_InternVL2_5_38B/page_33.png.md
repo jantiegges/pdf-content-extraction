@@ -13,3 +13,7 @@ Suppose economy is populated 50% with disabled people unable to work (hence they
 
 - $50 tax on workers + $50 transfer on non workers destroys all incentives to work → govt can no longer do full redistribution → Trade-off between equity and size of the pie
 ```
+
+[image-1:Illustration of 2nd Welfare Theorem Fallacy]
+```markdown
+```

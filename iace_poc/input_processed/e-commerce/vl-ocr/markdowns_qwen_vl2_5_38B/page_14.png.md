@@ -2,9 +2,9 @@
 ## 3.1 BUSINESS MODEL CANVAS
 ### CUSTOMER RELATIONSHIPS (II)
 
-#### Business Model Canvas Overview [image-1:Business Model Canvas with various components such as Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Channels, Key Resources, Cost Structure, and Revenue Streams]
+![image-14: Business Model Canvas with Customer Relationships highlighted]()
 
-- **Customer Relationship building block** describes the types of relationships a company establishes with specific customer segments.
+- **Customer Relationship** building block describes the types of relationships a company establishes with specific customer segments.
 - Can range from personal to automated.
 - May be driven by the following motivations:
   - Customer acquisition

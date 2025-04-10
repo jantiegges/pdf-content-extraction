@@ -16,4 +16,8 @@ Sei \( j \) nun ein beliebiger Spaltenindex. Dann definieren wir
 (3.5)
 
 Diese Darstellung wird **Laplace-Entwicklung nach der \( j \)-ten Spalte** genannt.
+
+[image-1:Slide on Determinants in Mathematics]
 ```
+
+image-1:Slide on Determinants in Mathematics

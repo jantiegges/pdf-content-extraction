@@ -1,9 +1,18 @@
-$\text { Emotionsinduktion }$
+# Emotionsinduktion
 
-[image-0:A dog with a distressed expression and a close-up of a brush with a spider on it]
+## [image-0:A dog showing its teeth and a close-up of a brush with a spider on it]
 
-[image-1:Two boys, one with a neutral expression and the other smiling]
+## [image-1:Two boys, one with a neutral expression and the other smiling]
 
-$\begin{array}{|c|c|c|}\hline \text { Film } & \text { Emotion } & \text { Ausschnittbeschreibung } \\\hline \text { "Le trois frères" } & \text { Heiterkeit } & \begin{array}{l} \text { Einer der Charaktere nimmt an einer TV Show teil. } \\ \text { (4.55 min) } \end{array} \\\hline \text { "Forrest Gump" } & \begin{array}{l} \text { Zärtlichkeit } \\ \text { ("tenderness") } \end{array} & \begin{array}{l} \text { Vater und Sohn sind wiedervereint. } \\ \text { (4.20 min) } \end{array} \\\hline \text { "Schindlers Liste" } & \text { Ärger } & \begin{array}{l} \text { Kommandant des Konzentrationslagers erschießt wahllos } \\ \text { Lagerinsassen von seinem Balkon aus. } \\ \text { (2.19 min) } \end{array} \\\hline \text { "Stadt der Engel" } & \text { Trauer } & \begin{array}{l} \text { Maggie (Meg Ryan) stirbt in Seths (Nicholas Cage) Armen. } \\ \text { (2.32 min) } \end{array} \\\hline \text { "The Blair Witch Project" } & \text { Angst } & \begin{array}{l} \text { Schlussszene, in der die Charaktere allem Anschein nach } \\ \text { getötet werden. } \\ \text { (2.93 min) } \end{array} \\\hline \text { "Trainspotting" } & \text { Ekel } & \begin{array}{l} \text { Protagonist taucht in eine verdreckte Toilettenbrille } \\ \text { hinein. } \\ \text { (4.07 min) } \end{array} \\\hline\end{array}$
+## Tab.11.1 Übersicht von Filmausschnitten, die zur Induktion von spezifischen Emotionen verwendet werden
+
+| Film | Emotion | Ausschnittbeschreibung |
+|---|---|---|
+| »Le trois frères« | Heiterkeit | Einer der Charaktere nimmt an einer TV Show teil. (4.55 min) |
+| »Forrest Gump« | Zärtlichkeit (»tenderness«) | Vater und Sohn sind wiedervereint. (4.20 min) |
+| »Schindlers Liste« | Ärger | Kommandant des Konzentrationslagers erschießt wahllos Lagerinsassen von seinem Balkon aus. (2.19 min) |
+| »Stadt der Engel« | Trauer | Maggie (Meg Ryan) stirbt in Seths (Nicholas Cage) Armen. (2.32 min) |
+| »The Blair Witch Project« | Angst | Schlussszene, in der die Charaktere allem Anschein nach getötet werden. (2.93 min) |
+| »Trainspotting« | Ekel | Protagonist taucht in eine verdreckte Toilettenschüssel hinein. (4.07 min) |
 
 „Velten- Aussagen und Musik sind v. a. zur Induktion von Stimmungen geeignet. Mit Filmsequenzen und Imaginationsverfahren lassen sich besonders gut distinkte Emotionen herstellen“

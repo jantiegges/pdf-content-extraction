@@ -1,3 +1,9 @@
-[image-0: Demand curve graph showing consumer surplus]
+[image-1: Demand curve with consumer surplus]
 
-The graph illustrates a demand curve \( D(p) \) with the vertical axis representing price \( P \) and the horizontal axis representing quantity \( Q \). The demand curve slopes downward from left to right. The point where the demand curve intersects the vertical axis is labeled \( P \). The equilibrium point is marked with a red dot and labeled with the corresponding price \( P^* \) and quantity \( Q^* \). The area above the equilibrium price and below the demand curve is labeled "Consumer surplus."
+- The vertical axis represents the price \( P \).
+- The horizontal axis represents the quantity \( Q \).
+- The downward-sloping line represents the demand curve \( D(p) \).
+- The point where the demand curve intersects the vertical axis is labeled \( P \).
+- The point where the demand curve intersects the horizontal axis is labeled \( Q^* \).
+- The equilibrium price is labeled \( P^* \).
+- The area above \( P^* \) and below the demand curve is labeled "Consumer surplus".

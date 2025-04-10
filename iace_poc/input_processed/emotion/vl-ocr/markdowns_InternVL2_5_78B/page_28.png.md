@@ -8,9 +8,7 @@
   - Auslöser
   - Verhaltensreaktion
   - physiologische Reaktionen
-
-- **Phylogenetische Entwicklung** von Emotionen aufgrund der Verbesserung der menschlichen Anpassung an Umweltbedingungen und der Entwicklung von Strategien zur Bewältigung fundamental er Umweltanforderungen
-
+- Phylogenetische Entwicklung von Emotionen aufgrund der Verbesserung der menschlichen Anpassung an Umweltbedingungen und der Entwicklung von Strategien zur Bewältigung fundamental er Umweltanforderungen
 - Basisemotion kein einzelner emotionaler Zustand, sondern Menge oder „Familie“ gleichartiger Zustände mit einem zentralen „Thema“
 
 ### Basisemotionen nach Ekman sind:

@@ -5,10 +5,10 @@
   - haben eine bestimmte Qualität, Intensität und Dauer
 
 ### Qualität
-[Image-1: Verschiedene Gesichtsausdrücke von Babys, die verschiedene Emotionen darstellen]
+[Image 1: Fotos von Babys mit verschiedenen Gesichtsausdrücken, die verschiedene Emotionen darstellen]
 
 ### Intensität
-[Image-2: Diagramm, das die Intensität einer Emotion visuell darstellt]
+[Image 2: Diagramm mit verschiedenen Ebenen und Symbolen, die die Intensität von Emotionen visualisieren]
 
 ### Dauer
-[Image-3: Kreisdiagramm, das die Dauer einer Emotion im Vergleich zur Stimmung zeigt]
+[Image 3: Kreisdiagramm, das die Dauer von Emotionen (Emotion) und Stimmungen (Stimmung) vergleicht]

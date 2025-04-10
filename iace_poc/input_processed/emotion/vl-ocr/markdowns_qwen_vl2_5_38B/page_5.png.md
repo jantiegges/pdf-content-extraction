@@ -7,5 +7,5 @@
 
 ### Bilder
 
-1. **Red milk snake (Lampropeltis triangulum syspila)** [image-1: Eine Schlange mit rot-weiß-schwarzem Muster auf dem Boden]
-2. **Goliath birdeater (Theraphosa blondi)** [image-0: Eine große, braune Spinne mit acht Beinen]
+1. **Red milk snake (Lampropeltis triangulum syspila)** [image-1: Eine Schlange mit roten und weißen Mustern auf einem Stein]
+2. **Goliath birdeater (Theraphosa blondi)** [image-2: Eine große, braune Spinne]

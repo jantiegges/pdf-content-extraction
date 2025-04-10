@@ -18,3 +18,5 @@
 - Things that can go wrong and have important negative consequences
 - **Example**: "A security breach would be disastrous for us"
 ```
+
+image-1:Diagram showing Customer Jobs, Gains, and Pains

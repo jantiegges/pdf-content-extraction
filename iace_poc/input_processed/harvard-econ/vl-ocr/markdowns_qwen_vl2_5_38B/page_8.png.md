@@ -1,38 +1,10 @@
-## 2.1 Marginal Rate of Substitution
+## Marginal Rate of Substitution
 
-The slide illustrates the concept of the Marginal Rate of Substitution (MRS) using an indifference curve (IC). The graph shows the trade-off between two goods: CDs ($Q_c$) and movies ($Q_m$).
+![image-2: A graph illustrating the Marginal Rate of Substitution (MRS) between CDs and movies. The x-axis represents the quantity of movies ($Q_m$), and the y-axis represents the quantity of CDs ($Q_c$). The indifference curve (IC) is shown, with labeled MRS values at different points: MRS = -2 and MRS = -1/2.](image-2.png)
 
-### Graph Description
+The graph depicts the concept of the Marginal Rate of Substitution (MRS) in the context of consumer choice theory. The MRS is the rate at which a consumer is willing to give up one good (in this case, CDs) to obtain an additional unit of another good (movies), while maintaining the same level of utility. The indifference curve (IC) shows combinations of CDs and movies that provide the same level of satisfaction to the consumer. The MRS is represented by the slope of the indifference curve at any given point. In this graph:
 
-- **X-axis**: Quantity of movies, $Q_m$
-- **Y-axis**: Quantity of CDs, $Q_c$
+- At the point where MRS = -2, the consumer is willing to give up 2 CDs to obtain 1 additional movie.
+- At the point where MRS = -1/2, the consumer is willing to give up 0.5 CDs to obtain 1 additional movie.
 
-The indifference curve (IC) is a downward-sloping curve, indicating that as the quantity of one good increases, the quantity of the other good must decrease to maintain the same level of utility.
-
-### Key Points on the Indifference Curve
-
-1. **Point 1**: At the point where $Q_m = 1$ and $Q_c = 4$, the MRS is labeled as $MRS = -2$. This means that the consumer is willing to give up 2 units of CDs to gain 1 additional unit of movies.
-2. **Point 2**: At the point where $Q_m = 2$ and $Q_c = 2$, the MRS is labeled as $MRS = -1/2$. This means that the consumer is willing to give up 0.5 units of CDs to gain 1 additional unit of movies.
-3. **Point 3**: At the point where $Q_m = 4$ and $Q_c = 1$, the MRS continues to decrease, indicating a diminishing marginal rate of substitution.
-
-### Indifference Curve (IC)
-
-The indifference curve is convex to the origin, reflecting the principle of diminishing marginal rate of substitution. As the consumer moves along the curve, the willingness to substitute one good for another decreases.
-
-### Formula for MRS
-
-The MRS is given by the slope of the indifference curve at any point and can be expressed as:
-
-\[
-MRS = \frac{\Delta Q_c}{\Delta Q_m}
-\]
-
-Where:
-- $\Delta Q_c$ is the change in the quantity of CDs.
-- $\Delta Q_m$ is the change in the quantity of movies.
-
-### Conclusion
-
-The MRS measures the rate at which a consumer is willing to substitute one good for another while maintaining the same level of utility. The diminishing MRS reflects the principle of diminishing marginal utility, where the additional satisfaction gained from consuming more of one good decreases as the quantity of that good increases.
-
-[Image-1: A graph showing the Marginal Rate of Substitution (MRS) with an indifference curve (IC) illustrating the trade-off between CDs and movies.]
+This illustrates how the MRS typically diminishes as the consumer substitutes one good for another, reflecting the principle of diminishing marginal rate of substitution.

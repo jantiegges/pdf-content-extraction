@@ -1,13 +1,13 @@
 # Vektorräume
 
-Unterräume
+## Unterräume
 
-## Definition 3.3 (Unterraum)
+### Definition 3.3 (Unterraum)
 
 Ist $U$ eine nichtleere Teilmenge eines $\mathbb{K}$-Vektorraums $V$ mit
 
-- $u + v \in U$ für alle $u, v \in U$ und
-- $\lambda u \in U$ für alle $u \in U$ und alle $\lambda \in \mathbb{K}$,
+- $\boldsymbol{u} + \boldsymbol{v} \in U$ für alle $\boldsymbol{u}, \boldsymbol{v} \in U$ und
+- $\lambda \boldsymbol{u} \in U$ für alle $\boldsymbol{u} \in U$ und alle $\lambda \in \mathbb{K}$,
 
 dann nennt man $U$ einen **Unterraum** von $V$.
 

@@ -1,52 +1,30 @@
 ```markdown
 # 3.4 FREE BUSINESS MODELS FREEMIUM (II)
 
-![image-1:Business Model Canvas for Skype](image-url)
+![image-1:Pie chart showing 90% of Skype users consume free services]
 
-- **Key partners**
-  - Telco partners
-  - Distribution partners
-  - Payment providers
-
-- **Key activities**
-  - Software development
-
-- **Key resources**
-  - Software developers
-  - Software
-
-- **Value proposition**
-  - Free Internet & video calling
-  - Cheap calls to phones
-
-- **Customer relationships**
-  - Mass customized
-  - Skype.com
-  - Headset partnerships
-
-- **Customer segments**
-  - Web users globally
-  - People who want to call phones
-
-- **Channels**
-
-- **Cost structure**
-  - Software development
-  - Complaint management
-
-- **Revenue streams**
-  - Free
-  - Hardware sales
-  - Pre-paid or subscription
-
----
-
-- "Freemium" stands for business models, mainly Web-based, that blend free basic services with paid premium services
+- **Freemium** stands for business models, mainly Web-based, that blend free basic services with paid premium services
 - Characterized by a large user base benefiting from a free, no-strings attached offer
 - Most users never become paying customers; only a small portion, usually less than 10 percent, subscribe to the paid premium service
 - Key metrics to watch:
   - Average cost of serving a free user
   - Rate at which free users convert to premium (paying) customers
 
-![image-2:Pie chart showing 90% of Skype users consume free services](image-url)
+| Key partners                | Key activities                | Value proposition                | Customer relationships | Customer segments         |
+|----------------------------|-------------------------------|--------------------------------|--------------------------|---------------------------|
+| Telco partners              | Software development          | Free Internet & video calling | Mass customized           | Web users globally        |
+| Distribution partners      |                               |                                | skype.com                 | People who want to call phones |
+| Payment providers          | Key resources                |                                | Headset partnerships       |                           |
+|                            | Software developers           |                                |                          |                           |
+|                            | Software                     |                                |                          |                           |
+
+| Cost structure             | Revenue streams              |
+|----------------------------|------------------------------|
+| Software development        | Free                         |
+| Complaint management        | Hardware sales               |
+|                            | Pre-paid or subscription    |
+
+```
+image-1
+```markdown
 ```

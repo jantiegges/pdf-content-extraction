@@ -1,5 +1,5 @@
-## Vektorräume
-### Eigenschaften einer Basis
+### Vektorräume
+#### Eigenschaften einer Basis
 
 Sei $X$ eine Basis des $\mathbb{K}$-Vektorraums $V$. Dann gilt:
 

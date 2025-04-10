@@ -1,5 +1,5 @@
-$\bullet$ Grundmuster der wichtigsten Emotionstheorien zeigt unterschiedliche Beziehungen zwischen den verschiedenen Komponenten der Emotion
+## Emotions-"Theorien"
 
-[image-0:Emotionstheorien]
+- Grundmuster der wichtigsten Emotionstheorien zeigt unterschiedliche Beziehungen zwischen den verschiedenen Komponenten der Emotion
 
-$\begin{aligned}& \text { James-Lange-Theorie } \\& \text { Cannon-Bard-Theorie } \\& \text { Schachter-Singer-Theorie } \\& \text { Bewertungs-Theorien } \\& \text { Facial-Feedback-Hypothese }\end{aligned}$
+[image-0:Flowchart showing different emotion theories including James-Lange, Cannon-Bard, Schachter-Singer, Evaluation theories, and Facial-Feedback Hypothesis]

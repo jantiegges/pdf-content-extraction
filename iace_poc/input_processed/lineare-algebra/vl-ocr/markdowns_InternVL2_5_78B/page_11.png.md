@@ -5,7 +5,7 @@
 Das (momentan) wichtigste Beispiel für einen Vektorraum ist
 
 \[
-\mathbb{K}^n := \left\{ \vec{a} = \begin{bmatrix} a_1 \\ a_2 \\ \vdots \\ a_n \end{bmatrix} : a_j \in \mathbb{K}, j = 1,2,\ldots,n \right\}
+\mathbb{K}^n := \left\{ \vec{a} = \begin{bmatrix} a_1 \\ a_2 \\ \vdots \\ a_n \end{bmatrix} : a_j \in \mathbb{K}, j = 1, 2, \ldots, n \right\}
 \]
 
 mit

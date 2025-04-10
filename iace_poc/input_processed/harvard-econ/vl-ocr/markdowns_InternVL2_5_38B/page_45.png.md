@@ -9,3 +9,6 @@ Rawls, John, *A Theory of Justice*, 1971, revised in 1999, Cambridge: Harvard Un
 
 Saez, Emmanuel and Stefanie Stantcheva “Generalized Social Marginal Welfare Weights for Optimal Tax Theory,” *American Economic Review* 2016. (web)
 ```
+
+[image-1:References slide with a list of academic sources]
+``` ```

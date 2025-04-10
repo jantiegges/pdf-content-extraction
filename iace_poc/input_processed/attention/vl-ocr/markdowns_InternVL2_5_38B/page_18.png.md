@@ -1,5 +1,5 @@
 ```markdown
-# Vanilla Transformer
+Vanilla Transformer
 
 **Task**
 Typical scenario for Transformers are sequence-to-sequence tasks, e.g. machine translation, which use an encoder-decoder structure to encode the input sentence and also the translated sentence during training time.
@@ -16,5 +16,7 @@ Typical scenario for Transformers are sequence-to-sequence tasks, e.g. machine t
 4. final linear layer and softmax over all tokens
 5. select most likely next translated token and feed back to the decoder
 
-[image-0:Diagram showing the structure of the Transformer model with encoder and decoder components, including embedding, positional encoding, multi-head attention, and feed-forward layers.]
+[image-0:Diagram of the Transformer architecture showing the encoder and decoder structure with embedding, positional encoding, multi-head attention, and feed-forward layers.]
 ```
+
+image-0

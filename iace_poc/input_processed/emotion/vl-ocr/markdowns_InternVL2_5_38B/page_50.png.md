@@ -16,9 +16,13 @@
   | Schauspieler | | | | |
 
 - **Emotionserfassung:**
-  - „Verhalten“: Verhaltensbeobachtung
+  - „Verhalten“ Verhaltensbeobachtung
   - zwei Fragen zum **subjektiven** Gefühlszustand:
     - (1) Wie gut oder glücklich fühlen Sie sich augenblicklich?
     - (2) Wie gereizt, ärgernich oder verletzt fühlen Sie sich augenblicklich?
   - 5 Punkte Skala: überhaupt nicht (=0) ... sehr stark (=4)
+```
+
+[image-1:Logo of TU Berlin with text "PFI WiSe21/22"]
+```markdown
 ```

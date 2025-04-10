@@ -1,4 +1,3 @@
-```markdown
 # UTILITARIAN SOCIAL WELFARE FUNCTION
 
 With a utilitarian social welfare function, society's goal is to maximize the sum of individual utilities:
@@ -14,4 +13,3 @@ If marginal utility of money decreases with income (satiation), utilitarian crit
 Taking \$1 for a rich person decreases his utility by a small amount, giving the \$1 to a poor person increases his utility by a large amount.
 
 ⇒ Transfers from rich to poor increase total utility.
-```

@@ -8,6 +8,6 @@ Abgrenzung zu anderen Konzepten
 - Gefühle beschreibt nur subjektives Erleben der Emotion
 - Emotionen können dabei Stimmungen verändern, Stimmungen machen bestimmte Emotionen "wahrscheinlicher" (Wahrnehmungstendenz)
 
-[image-1:Diagram showing the relationship between Affekt, Stimmung, and Emotion, with Gefühle as a subjective experience and other objective aspects]
+[image-1:Diagram showing the relationship between Affekt, Stimmung, and Emotion, with subcategories like Gefühl and others under Emotion, divided into subjektiv and objektiv]
 
-[image-2:Graph showing the relationship between Stimmung (mood) and Emotionen over time, with mood as a smoother curve and emotions as more fluctuating]
+[image-2:Graph depicting the relationship between Stimmung (mood) and Emotionen over time, with mood shown as a smoother line and emotions as more fluctuating lines]

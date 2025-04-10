@@ -8,4 +8,4 @@
   - Film über Beschneidungspraktiken
   - Kommentar: ohne vs. verharmlosend vs. intellektualisiert
 
-[Image-1: Diagramm der Hautleitfähigkeit über Zeitintervalle (in 15-s-Intervallen) während des Films. Drei Kurven zeigen die Reaktionen unter verschiedenen Kommentaren: "ohne Kommentar," "Verharmlosung," und "Intellektualisierung." Die Hautleitfähigkeit ist auf der y-Achse in [kΩ⁻¹] angegeben, und die x-Achse zeigt die Zeitintervalle seit dem Filmstart.]
+![image-1: Hautleitfähigkeit in Abhängigkeit von Kommentartypen während eines Films über Beschneidungspraktiken. Die x-Achse zeigt die Zeit in Intervallen von 15 Sekunden, und die y-Achse zeigt die Hautleitfähigkeit in kΩ⁻¹. Drei Kurven repräsentieren die Reaktionen: "ohne Kommentar," "Verharmlosung," und "Intellektualisierung." Die Kurve für "Intellektualisierung" zeigt eine deutlich geringere Hautleitfähigkeit im Vergleich zu den anderen beiden.]

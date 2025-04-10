@@ -4,12 +4,14 @@
 
 #### Business Model Canvas
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
-|--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon] | [image-2:A heartbeat icon] | [image-3:A plus sign with a star] | [image-4:A book icon] | [image-5:A group of people icon] |
-|              | **Key resources** |                  | Channels               |                   |
-|              | [image-6:Two hands holding water droplets] |                  | [image-7:A megaphone icon] |                   |
+|--------------|----------------|-------------------|------------------------|--------------------|
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Gift icon] | [image-4: Book icon] | [image-5: People icon] |
+|              | **Key resources** |                  | [image-6: Megaphone icon] |                    |
+|              | [image-7: Hands holding water icon] |                  | Channels           |                    |
+
 | Cost structure | Revenue streams |
-| [image-8:A dollar sign on a piece of paper] | [image-9:A money bag icon] |
+|----------------|-----------------|
+| [image-8: Dollar bill icon] | [image-9: Money bag icon] |
 
 #### Key Questions
 - What key resources do our value propositions require?

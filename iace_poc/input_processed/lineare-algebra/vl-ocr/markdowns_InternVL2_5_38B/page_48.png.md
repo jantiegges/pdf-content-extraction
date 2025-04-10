@@ -19,4 +19,8 @@ Sei \( A \in \mathbb{K}^{m \times n} \). \(\mathcal{N}(A)\) ist ein **Unterraum*
 \]
 
 \(\dim \mathcal{N}(A)\) heißt **Defekt** von \( A \) und \(\text{rang}(A) := \dim \mathcal{R}(A)\) **Rang** von \( A \).
+
+[image-1:Slide on Matrices and Linear Transformations]
 ```
+
+image-1:Slide on Matrices and Linear Transformations

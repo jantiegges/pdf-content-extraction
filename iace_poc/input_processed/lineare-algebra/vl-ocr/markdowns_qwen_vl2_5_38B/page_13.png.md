@@ -1,7 +1,7 @@
 ### Vektorräume
 #### Weitere Beispiele
 
-**Verifizieren Sie für $ V = \mathbb{R}^n $ einige der in Definition 3.1 genannten Beziehungen.**
+Verifizieren Sie für $ V = \mathbb{R}^n $ einige der in Definition 3.1 genannten Beziehungen.
 
 - Die Menge der Polynome bildet einen Vektorraum.
 - Die Menge der Polynome vom maximalen Grad $ n $ bildet einen Vektorraum.

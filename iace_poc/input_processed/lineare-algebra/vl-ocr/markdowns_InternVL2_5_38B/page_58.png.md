@@ -8,11 +8,15 @@ Wir halten somit fest:
 
 Es seien \( A \in \mathbb{K}^{m \times n} \) mit den Spalten \( \vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n \) und \( \vec{b} \in \mathbb{K}^m \).
 
-Das lineare Gleichungssystem \( A\vec{x} = \vec{b} \) ist genau dann lösbar, wenn
+Das lineare Gleichungssystem \( A \vec{x} = \vec{b} \) ist genau dann lösbar, wenn
 
 \[ \vec{b} \in \mathcal{R}(A) = \text{span}\{\vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n\}. \]
 
-Das lineare Gleichungssystem \( A\vec{x} = \vec{b} \) ist genau dann *eindeutig* lösbar, wenn \( \vec{b} \in \mathcal{R}(A) \) gilt, und die Spalten \( \vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n \) linear unabhängig sind:
+Das lineare Gleichungssystem \( A \vec{x} = \vec{b} \) ist genau dann *eindeutig* lösbar, wenn \( \vec{b} \in \mathcal{R}(A) \) gilt, und die Spalten \( \vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n \) linear unabhängig sind:
 
-\[ A\vec{x} = \vec{b} \text{ ist eindeutig lösbar} \iff \vec{b} \in \mathcal{R}(A) \text{ und } \text{rang}(A) = n. \]
+\[ A \vec{x} = \vec{b} \text{ ist eindeutig lösbar} \iff \vec{b} \in \mathcal{R}(A) \text{ und } \text{rang}(A) = n. \]
+```
+
+[image-1:Slide on the solvability of linear equation systems]
+```markdown
 ```

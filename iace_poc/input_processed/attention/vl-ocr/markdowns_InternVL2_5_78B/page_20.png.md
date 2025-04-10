@@ -19,6 +19,4 @@ For autoregressive Transformers it can be shown that they are in fact RNN models
 
 ## Random Feature Attention
 We can further build on this idea to replace the softmax and use random feature methods to approximate the softmax function. [7]
-
-[image-1: Logo of TU Berlin]
 ```

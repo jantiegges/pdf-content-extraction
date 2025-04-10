@@ -7,9 +7,11 @@ Seien \( V \) ein \( \mathbb{K} \)-Vektorraum und \( X \subseteq V \) eine Teilm
 
 Dies ist wiederum äquivalent zur Forderung
 
-\[
-\text{span}(X \setminus \{x\}) \subsetneq \text{span}(X) \quad \text{für alle} \quad x \in X.
-\]
+\[ \text{span}(X \setminus \{x\}) \subsetneq \text{span}(X) \quad \text{für alle} \quad x \in X. \]
 
-> Machen Sie sich klar, dass es sich hierbei tatsächlich um eine äquivalente Charakterisierung handelt.
+Machen Sie sich klar, dass es sich hierbei tatsächlich um eine äquivalente Charakterisierung handelt.
+
+[image-1:Slide on linear independence in vector spaces]
 ```
+
+image-1:Slide on linear independence in vector spaces

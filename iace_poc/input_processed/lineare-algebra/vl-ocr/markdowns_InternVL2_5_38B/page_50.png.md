@@ -22,3 +22,5 @@ Bestimmen Sie den Rang der Matrizen \( A = [1, 1] \) und \( B = \left[\begin{arr
 
 **Anmerkung:** Effiziente Verfahren zur Rangbestimmung werden wir im nächsten Abschnitt kennenlernen.
 ```
+
+[image-1:Slide showing a theorem about the rank of a matrix and a problem to determine the rank of given matrices]

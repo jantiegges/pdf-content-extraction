@@ -1,9 +1,9 @@
 ```markdown
 # Inhalt
 
-1. **Grundlagen**
+1. Grundlagen
 
-2. **Lineare Algebra**
+2. Lineare Algebra
    2.1 Vektorräume
    2.2 Matrizen und lineare Abbildungen
    2.3 Lineare Gleichungssysteme
@@ -15,4 +15,12 @@
    2.9 Orthogonale Abbildungen
    2.10 Eigenwerte und Eigenvektoren
    2.11 Singulärwertzerlegung
+
+Oliver Ernst (Numerische Mathematik)
+Mathematik I
+Wintersemester 2015/16
+148 / 303
+```
+
+[image-1:Slide showing the content outline of a mathematics lecture on linear algebra]
 ```

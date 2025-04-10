@@ -4,7 +4,7 @@
 
 Beim **Gauß-Jordan-Algorithmus** wird das LGS \( A\vec{x} = \vec{b}, A \in \mathbb{K}^{m \times n} \), ebenfalls in ein äquivalentes System mit Trapezform überführt.
 
-Allerdings führt man die Umformungen noch weiter und erzeugt schließlich eine Matrix \([ \tilde{A} \, | \, \tilde{\vec{b}} ]\), in der \( \tilde{A} \) folgende Blockstruktur besitzt:
+Allerdings führt man die Umformungen noch weiter und erzeugt schließlich eine Matrix \([ \tilde{A} \, | \, \tilde{b} ]\), in der \( \tilde{A} \) folgende Blockstruktur besitzt:
 
 \[
 \tilde{A} = [I_r \, R] = 
@@ -18,5 +18,5 @@ Allerdings führt man die Umformungen noch weiter und erzeugt schließlich eine 
 
 Dabei ist \( I_r \) die \( r \)-dimensionale Einheitsmatrix und \( R \in \mathbb{K}^{r \times (n-r)} \) eine beliebige Restmatrix, die auch entfallen kann.
 
-Wir wollen hier nur den Fall betrachten, dass \( A\vec{x} = \vec{b} \) eindeutig lösbar ist (\( r = n \)). Das Gleichungssystem wird dann in ein äquivalentes System \( I_n \vec{x} = \tilde{\vec{b}} \) überführt, dessen Lösung \( \vec{x} = \tilde{\vec{b}} \) direkt abgelesen werden kann.
+Wir wollen hier nur den Fall betrachten, dass \( A\vec{x} = \vec{b} \) eindeutig lösbar ist (\( r = n \)). Das Gleichungssystem wird dann in ein äquivalentes System \( I_n \vec{x} = \tilde{b} \) überführt, dessen Lösung \( \vec{x} = \tilde{b} \) direkt abgelesen werden kann.
 ```

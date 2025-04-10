@@ -10,7 +10,7 @@ The % change in demand caused by a 1% change in the price of that good:
 Elasticities are widely used because they are **unit free**
 
 \[
-\varepsilon^D = p D'(p) / D(p) \text{ is a function of } p \text{ and hence can vary with } p \text{ along the demand curve}
+\varepsilon^D = pD'(p) / D(p) \text{ is a function of } p \text{ and hence can vary with } p \text{ along the demand curve}
 \]
 
 When \( D(p) = D_0 \cdot p^\varepsilon \) with \( D_0, \varepsilon \) fixed parameters, then \( \varepsilon^D = \varepsilon \) is constant (called iso-elastic demand function)

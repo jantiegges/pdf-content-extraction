@@ -2,7 +2,7 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## KEY PARTNERS (III)
 
-![image-27:Business Model Canvas with Key Partners highlighted in red]
+![image-27:Business Model Canvas](image-27.png)
 
 ### MOTIVATIONS FOR CREATING PARTNERSHIPS
 - Optimization and economy of scale
@@ -16,3 +16,5 @@
 - Extending a company’s capabilities by relying on other firms to furnish particular resources or perform certain activities
 - Such partnerships can be motivated by needs to acquire knowledge, licenses, or access to customers
 ```
+
+image-27:Business Model Canvas

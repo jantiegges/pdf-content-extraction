@@ -3,11 +3,11 @@
 
 ## Complexity
 
-| Layer                | (a) Complexity per Layer | (b) Sequential Operations | (c) Max. Path Length |
-|----------------------|-------------------------|---------------------------|---------------------|
-| Self-Attention        | \(O(N^2 \cdot D)\)        | \(O(1)\)                   | \(O(1)\)             |
-| Recurrent            | \(O(N \cdot D^2)\)        | \(O(N)\)                    | \(O(N)\)             |
-| Convolutional        | \(O(K \cdot N \cdot D^2)\) | \(O(1)\)                   | \(O(\log_K N)\)       |
+| Layer                | (a) Complexity per Layer | (b) Sequential Operations | (c) Max. Path Length | Path |
+|----------------------|-------------------------|---------------------------|-------------------|------|
+| Self-Attention        | \(O(N^2 \cdot D)\)        | \(O(1)\)                   | \(O(1)\)           |      |
+| Recurrent            | \(O(N \cdot D^2)\)        | \(O(N)\)                    | \(O(N)\)           |      |
+| Convolutional        | \(O(K \cdot N \cdot D^2)\) | \(O(1)\)                   | \(O(\log_K N)\)     |      |
 
 _N: sequence length, D: hidden dimension, K: kernel size_
 
@@ -19,3 +19,6 @@ _Max. Path Length: shortest path between first encoder input and last decoder ou
 
 (c) Self-attention reduces maximal path length between long range dependencies of input and output (attending all elements at the same time).
 ```
+
+[image-1:Discussion on Transformers slide showing complexity comparison between different layers]
+``` ```

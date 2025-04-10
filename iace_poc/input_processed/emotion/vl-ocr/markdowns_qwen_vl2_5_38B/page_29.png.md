@@ -8,7 +8,7 @@
   - angeborene neuronale Entsprechung (hardwired) (Gray, 1982)
   - psychophysiologische Grundmuster (Kreibig, 2010, Plutchik, 1980)
 
-### Bilder
+### Bildmaterial:
 
-- **[image-0: Verschiedene Gesichtsausdrücke, die verschiedene Emotionen darstellen (Froh, Überrascht, Angst, Traurig, Wütend, Neutral)]**
-- **[image-1: Ein lachendes Kind, das Freude zeigt]**
+- [image-0: Verschiedene Gesichtsausdrücke, darstellend verschiedene Emotionen]
+- [image-1: Ein Kind, das lacht]

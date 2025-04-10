@@ -4,7 +4,6 @@
 **Trainieren Sie den Gauß-Algorithmus:**
 
 1. **Bestimmen Sie die Lösungen von $ A \vec{x} = \vec{b} $ und $ A \vec{x} = \vec{0} $ für**
-
    $$
    A = \begin{bmatrix}
    2 & -1 & -1 & 2 \\
@@ -22,7 +21,6 @@
    $$
 
 2. **Bestimmen Sie die Lösungen von**
-
    $$
    \begin{aligned}
    6x_1 + 4x_2 + 8x_3 + 17x_4 &= -20 \\

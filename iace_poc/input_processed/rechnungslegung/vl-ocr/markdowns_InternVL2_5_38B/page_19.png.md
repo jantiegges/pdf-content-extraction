@@ -7,7 +7,11 @@
 
 | Bilanzstichtag | 31.12.t1 | 31.12.t2 |
 |---------------|-----------|-----------|
-| Barwert der leistungsorientierten Verpflichtung | 6,666,67 | 14,000,00 |
-| - Planvermögen am Ende der Periode | 4,285,72 | 14,000,00 |
-| = bilanziell zu erfassender Saldo der leistungsorientierten Zusage | 2,380,95 | 0,00 |
+| Barwert der leistungsorientierten Verpflichtung | 6.666,67 | 14.000,00 |
+| - Planvermögen am Ende der Periode | 4.285,72 | 14.000,00 |
+| = bilanziell zu erfassender Saldo der leistungsorientierten Zusage | 2.380,95 | 0,00 |
+
+[image-1:Bilanzausweis Schema]
 ```
+
+image-1

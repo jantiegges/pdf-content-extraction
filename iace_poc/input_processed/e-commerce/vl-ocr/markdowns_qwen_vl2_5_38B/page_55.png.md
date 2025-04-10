@@ -12,27 +12,14 @@
 - **Gains:**
   - Kids are happy and calm
   - 2hr = right length of time
-  - occupy kids
-  - relax during busy weekend
-  - leads to great conversation
-  - both enjoyed moment
-  - share moment of fun
-  - connect with each other
-  - Visual story is easy to remember
-  - can consult Internet for more info
-  - deepen expertise
+  - Occupy kids
+  - Relax during busy weekend
+  - Affordable for group
+  - Safe environment
 - **Pains:**
-  - noise in the room
-  - manage kids' attention
-  - not all kids are happy
-  - waiting in line
-  - not able to get babysitter
-  - not intimate enough
-  - lack of light to take notes
-  - can't control speed
-  - can't capture and share
-  - too shallow for serious learning
-  - show off knowledge with friends
+  - Noise in the room
+  - Manage kids' attention
+  - Not all kids are happy
 
 ### DATE NIGHT
 - **WHEN?** Saturday evening
@@ -42,14 +29,14 @@
 
 #### Value Proposition Map
 - **Gains:**
-  - leads to great conversation
-  - both enjoyed moment
-  - share moment of fun
-  - connect with each other
+  - Both enjoyed moment
+  - Share moment of fun
+  - Connect with each other
+  - Leads to great conversation
 - **Pains:**
-  - waiting in line
-  - not able to get babysitter
-  - not intimate enough
+  - Waiting in line
+  - Not able to get babysitter
+  - Not intimate enough
 
 ### PERSONAL RESEARCH
 - **WHEN?** Any time
@@ -60,12 +47,13 @@
 #### Value Proposition Map
 - **Gains:**
   - Visual story is easy to remember
-  - can consult Internet for more info
-  - deepen expertise
+  - Can consult Internet for more info
+  - Deepen expertise
+  - Accurate story
 - **Pains:**
-  - lack of light to take notes
-  - can't control speed
-  - can't capture and share
-  - too shallow for serious learning
-  - show off knowledge with friends
+  - Lack of light to take notes
+  - Can't control speed
+  - Can't capture and share
+  - Too shallow for serious learning
+  - Show off knowledge with friends
 ```

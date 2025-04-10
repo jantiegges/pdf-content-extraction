@@ -1,21 +1,26 @@
 ```markdown
-![image-1:Diagram showing the levels of emotions and reaction patterns]
+![image-1:Diagram showing the physiological aspect of emotions with ZNS and ANS]  
+![image-2:Diagram showing the behavioral aspect of emotions with Ausdruck and Handlungen]
 
-# Was ist eine Emotion?
-## Ebene der Emotion und die Reaktionstrias
+**Was ist eine Emotion?**  
+Ebene der Emotion und die Reaktionstrias
 
-**EBENEN DER EMOTIONEN (Reaktionstrias)**
+**TEIL I**
 
-- **Ereignisaspect**
-  - **Bewertung**
-  - **Erleben**
-  - **subjektiv / kognitiv**
+- **EBENEN DER EMOTIONEN (Reaktionstrias)**
 
-- **physiologischer Aspekt**
-  - **ZNS**
-  - **ANS**
+  - **Ereignisaspect**
+    - **Bewertung**
+    - **Erleben**
+    - *subjektiv / kognitiv*
 
-- **Verhaltensaspect**
-  - **Ausdruck (expressiv)**
-  - **Handlungen (instrumentell)**
+  - **physiologischer Aspekt**
+    - **ZNS**
+    - **ANS**
+
+  - **Verhaltensaspect**
+    - **Ausdruck (expressiv)**
+    - **Handlungen (instrumentell)**
 ```
+
+image-1, image-2

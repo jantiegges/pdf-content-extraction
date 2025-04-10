@@ -1,10 +1,10 @@
-## 3.1 BUSINESS MODEL CANVAS
+# 3.1 BUSINESS MODEL CANVAS
 
-### VALUE PROPOSITION (II)
+## VALUE PROPOSITION (II)
 
-[image-1: Business Model Canvas with highlighted Value Proposition]
+![image-1:Business Model Canvas with highlighted Value Proposition block]
 
-- **Value Proposition** building block describes the bundles of products and services that create value for a specific customer segment
+- Value Proposition building block describes the bundles of products and services that create value for a specific customer segment
 - Solves a customer problem or satisfies a customer need
 - Some value propositions may be innovative and represent a new or disruptive offer
 - Others may be similar to existing market offers, but with added features and attributes

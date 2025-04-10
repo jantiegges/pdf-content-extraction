@@ -2,9 +2,9 @@ $\text { Wie entstehen Emotionen? }$
 
 Kognitive Bewertungstheorien
 
-- Experiment von Schachter und Singer zur kognitiven Bewertung emotionaler Erregung
+$\begin{aligned}& \text { Experiment von Schachter und Singer zur kognitiven } \\& \text { Bewertung emotionaler Erregung }\end{aligned}$
 
-- Idee: Ist keine angemessene Erklärung für die wahrgenommene Erregung vorhanden (keine oder falsche Info), sollte die Erregung auf die durch einen eingeweihten Schauspieler in der Wartesituation induzierte emotionale Kognition zurückgeführt werden.
+Idee: Ist keine angemessene Erklärung für die wahrgenommene Erregung vorhanden (keine oder falsche Info), sollte die Erregung auf die durch einen eingeweihten Schauspieler in der Wartesituation induzierte emotionale Kognition zurückgeführt werden.
 
 $\rightarrow$ Durch Adrenalin wird Erregung erlebt
 

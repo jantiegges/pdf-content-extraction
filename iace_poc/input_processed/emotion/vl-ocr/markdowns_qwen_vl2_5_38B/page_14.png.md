@@ -18,5 +18,5 @@
 ---
 
 ### Bilder
-- **[image-1: Verschiedene Gesichtsausdrücke von Babys, darunter Trauer, Freude, Wut, Überraschung und Angst]**  
-- **[image-2: Zwei Personen in einer konfrontativen Situation, wobei eine Person gestikuliert und die andere auf sie reagiert]**
+- [image-1: Verschiedene Gesichtsausdrücke von Babys]
+- [image-0: Zwei Personen in einer konfrontativen Situation]

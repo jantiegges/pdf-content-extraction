@@ -1,6 +1,6 @@
 # Preferences and Indifference Curves
 
-[image-0: Graph showing two indifference curves labeled \( IC_1 \) and \( IC_2 \). The x-axis represents the quantity of movies (\( Q_m \)), and the y-axis represents the quantity of CDs (\( Q_c \)). Points A, B, and C are marked on the curves.]
+[image-0: Graph showing two indifference curves labeled IC1 (U = U1) and IC2 (U = U2). The x-axis represents the quantity of movies (Qm), and the y-axis represents the quantity of CDs (Qc). Points A, B, and C are marked on the curves.]
 
-- **Indifference Curve, \( IC_1 \) (\( U = U_1 \))**: Represents a lower level of utility.
-- **Indifference Curve, \( IC_2 \) (\( U = U_2 \))**: Represents a higher level of utility.
+- **Indifference curve, IC1 (U = U1)**
+- **IC2 (U = U2)**

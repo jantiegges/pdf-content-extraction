@@ -4,10 +4,10 @@
 
 Ein Spezialfall der Matrizenmultiplikation ist die Multiplikation von Matrix und Vektor.
 
-Für $A=\left[a_{i, j}\right] \in \mathbb{K}^{m \times n}$ und $\vec{x} \in \mathbb{K}^{n}$ ist $\vec{y}=A \vec{x}$ definiert durch
+Für $A = [a_{i,j}] \in \mathbb{K}^{m \times n}$ und $\vec{x} \in \mathbb{K}^n$ ist $\vec{y} = A\vec{x}$ definiert durch
 
-$y_{i}=\sum_{j=1}^{n} a_{i, j} x_{j} \quad(i=1,2, \ldots, m)$
+$y_i = \sum_{j=1}^{n} a_{i,j} x_j \qquad (i = 1, 2, \ldots, m).$
 
-Somit ist $\vec{y}=A \vec{x}=\sum_{j=1}^{n} x_{j} \vec{a}_{j}$ eine Linearkombination der Spalten $\vec{a}_{j}$ von $A$:
+Somit ist $\vec{y} = A\vec{x} = \sum_{j=1}^{n} x_j \vec{a}_j$ eine Linearkombination der Spalten $\vec{a}_j$ von $A$:
 
-$\left[\begin{array}{l} \vec{y} \end{array}\right]=\left[\begin{array}{llll} \vec{a}_{1} & \vec{a}_{2} & \ldots & \vec{a}_{n} \end{array}\right]\left[\begin{array}{c} x_{1} \\ x_{2} \\ \vdots \\ x_{n} \end{array}\right]=x_{1}\left[\begin{array}{l} \vec{a}_{1} \end{array}\right]+x_{2}\left[\begin{array}{l} \vec{a}_{2} \end{array}\right]+\ldots+x_{n}\left[\begin{array}{l} \vec{a}_{n} \end{array}\right]$
+$\begin{bmatrix} \vec{y} \end{bmatrix} = \begin{bmatrix} \vec{a}_1 & \vec{a}_2 & \ldots & \vec{a}_n \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \\ \vdots \\ x_n \end{bmatrix} = x_1 \begin{bmatrix} \vec{a}_1 \end{bmatrix} + x_2 \begin{bmatrix} \vec{a}_2 \end{bmatrix} + \ldots + x_n \begin{bmatrix} \vec{a}_n \end{bmatrix}.$

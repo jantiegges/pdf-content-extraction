@@ -11,3 +11,5 @@
 
 - Emotionen spielen in der **angewandten Forschung** eine Rolle sowohl als **unabhängige** als auch als **abhängige Variablen**.
 ```
+
+[image-1:Logo of TU Berlin with text "PFI WiSe21/22 TEIL I"]

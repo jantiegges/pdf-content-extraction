@@ -5,7 +5,7 @@
 
 2. Lineare Algebra
    - 2.1 Vektorräume
-   - **2.2 Matrizen und lineare Abbildungen**
+   - 2.2 Matrizen und lineare Abbildungen
    - 2.3 Lineare Gleichungssysteme
    - 2.4 Determinanten
    - 2.5 Invertierbare Matrizen

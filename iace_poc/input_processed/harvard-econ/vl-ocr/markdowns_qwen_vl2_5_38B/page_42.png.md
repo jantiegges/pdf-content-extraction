@@ -1,5 +1,5 @@
 ```markdown
-## Table 2: Revealed Social Preferences
+Table 2: Revealed Social Preferences
 
 |  | (1) | (2) | (3) | (4) |
 |---|---|---|---|---|
@@ -23,6 +23,5 @@
 | % assigned first rank | 57.5% | 37.3% | 2.7% | 2.5% |
 | % assigned last rank | 2.3% | 2.9% | 25.0% | 70.8% |
 
-### Notes:
-This table reports preferences for giving a tax break and/or a benefit increase across individuals in various scenarios. Panel A considers two individuals with the same earnings, same taxes, and same disposable income but high marginal utility of income (consumption lover) vs. low marginal utility of income (frugal). In contrast to utilitarianism, 74% of people report that consumption loving is irrelevant and 21.5% think the frugal person is most deserving. Panel B considers two individuals with the same earnings, same taxes, and same disposable income but different wage rates and hence different work hours. 54.4% think hours of work are irrelevant and 42.7% think the hardworking person is more deserving. Panel C shows preferences for assigning ranks to different types of transfer recipients.
+**Notes:** This table reports preferences for giving a tax break and/or a benefit increase across individuals in various scenarios. Panel A considers two individuals with the same earnings, same taxes, and same disposable income but high marginal utility of income (consumption lover) vs. low marginal utility of income (frugal). In contrast to utilitarianism, 74% of people report that consumption loving is irrelevant and 21.5% think the frugal person is most deserving. Panel B considers two individuals with the same earnings, same taxes, and same disposable income but different wage rates and hence different work hours. 54.4% think hours of work is irrelevant and 42.7% think the hardworking person is most deserving. Panel C considers four groups of people who could receive a tax break or benefit increase: (1) a disabled person unable to work, (2) an unemployed person looking for work, (3) an unemployed person not looking for work, and (4) a welfare recipient not looking for work. The table shows the average rank assigned to each group (1 being the most deserving and 4 being the least deserving) and the percentage of respondents who assigned each group the first or last rank.
 ```

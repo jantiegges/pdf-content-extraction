@@ -1,29 +1,33 @@
 ```markdown
 # Konzepte der bilanziellen Abbildung
 
-[image-0: Konzept der bilanziellen Abbildung]
-
 ## Sachverhalt
 
-- **DBO** (in red)
-- **Plan-vermögen** (in orange)
-- **Unter-deckung** (in dashed yellow)
+- **DBO**
+
+  - Plan-vermögen
+  - Unter-deckung
 
 ## Mögliche bilanzielle Abbildungen
 
 ### Bruttoausweis
 
 - **Aktiva**
-  - Unter-deckung (in dashed yellow)
+
+  - Unter-deckung
+
 - **Passiva**
-  - DBO (in red)
-  - Plan-vermögen (in orange)
+
+  - DBO
+  - Plan-vermögen
 
 ### Nettoausweis
 
-- **Aktiva** (in green)
-- **Passiva**
-  - Unter-deckung (in dashed yellow)
-```
+- **Aktiva**
 
-Note: The image description is based on the visual content within the blue bounding-box marked with the number 0.
+- **Passiva**
+
+  - Unter-deckung
+
+[image-1: Diagram illustrating the concepts of balance sheet representation, including gross and net presentations, with sections for assets and liabilities.]
+```

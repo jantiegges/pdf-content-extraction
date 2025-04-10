@@ -25,5 +25,4 @@
    Carbon emissions and large neural network training, 2021.
 
 7. **H. Peng, N. Pappas, D. Yogatama, R. Schwartz, N. A. Smith, and L. Kong.**  
-   Random feature attention.  
-   *Co
+   Random feature attention

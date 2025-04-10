@@ -11,3 +11,8 @@
     → Barwert der Defined Benefit Obligation (DBO)
   - Marktbekannte Neufestsetzung der Bewertungsannahmen zu jedem Bewertungstichtag, insb. Berücksichtigung der erwarteten Gehalts- und Rentensteigerungen.
 ```
+
+[image-1:Bilanzierung von Pensionsplänen abhängig von Plantyp slide]
+```markdown
+image-1
+```

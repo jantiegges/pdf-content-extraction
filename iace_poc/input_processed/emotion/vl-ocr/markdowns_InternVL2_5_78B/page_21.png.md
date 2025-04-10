@@ -5,7 +5,7 @@
 
 - **Primäre Funktion** des Emotionsausdrucks ist die **Kommunikation**, mittels derer Artgenossen über **innere Zustände**, **Situationsbewertungen** und **Absichten** unterrichtet werden
 
-- Davon ausgehend finden sich bei Darwin **Energiesierung** und **Handlungsvorbereitung** als weitere **Funktionen der Emotion**
+- Davon ausgehend finden sich bei Darwin **Energetisierung** und **Handlungsvorbereitung** als weitere **Funktionen der Emotion**
 
 [image-1: Drawing of a chimpanzee looking tired and sulky]
 

@@ -27,5 +27,7 @@
 - To extend its reach even further, Google introduced AdSense, which enables its ads to be displayed on non-Google Web sites
 - Third parties can earn a portion of Google’s advertising revenue by showing Google ads on their own sites
 
-[image-1:Business Model Canvas for Google with highlighted sections for targeted ads, free search, and monetizing content]
+[image-1:Business Model Canvas for Google]
 ```
+
+image-1:Business Model Canvas for Google

@@ -6,10 +6,10 @@
 
 | Key partners                     | Key activities                     | Value proposition                     | Customer relationships                | Customer segments                     |
 |-----------------------------------|-------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| Platform development              | Platform                           | Self-publishing services              | Communities of interest               | Niche authors                         |
-| Logistics                         | Print-on-demand infrastructure     | Marketplace for niche content         | Online profile                        | Niche audiences                       |
-|                                   |                                     |                                        | Channels                               |                                        |
-|                                   |                                     |                                        | lulu.com                              |                                        |
+| Platform development              | Platform development               | Self-publishing services              | Communities of interest               | Niche authors                         |
+| Logistics                         | Logistics                          | Marketplace for niche content         | Online profile                        | Niche audiences                       |
+| Key resources                     | Print-on-demand infrastructure     |                                        | Channels                               |                                        |
+| Platform                          |                                   |                                        | lulu.com                              |                                        |
 
 | Cost structure                    | Revenue streams                    |
 |-----------------------------------|-------------------------------------|

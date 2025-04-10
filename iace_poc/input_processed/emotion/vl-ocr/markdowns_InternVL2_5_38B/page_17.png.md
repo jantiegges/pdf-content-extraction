@@ -1,17 +1,18 @@
-![image-1: Diagram illustrating the levels of emotion and reaction patterns]
+```markdown
+![image-0:Diagram showing the levels of emotion](image-0.png)
 
 # Was ist eine Emotion?
 ## Ebene der Emotion und Reaktionstrias
 
-**EBENEN DER EMOTION**
+**TEIL I**
 
-- **Bewertung**
-  - Negative Bewertung
-
-- **Erleben**
-  - Gefühlsaspekt
-  - Gefühls der Bedrohung
-  - Erlebensaspekt subjektiv/kognitiv
+- **Ebenen der Emotion**
+  - **Bewertung**
+    - Negative Bewertung
+  - **Erleben**
+    - Erlebensaspekt subjektiv / kognitiv
+    - Gefühl der Bedrohung
+  - **Furcht**
 
 - **physiologischer Aspekt**
   - Aktivität im Thalamus und der Amygdala
@@ -24,5 +25,6 @@
     - expressiv
   - Fluchtverhalten
     - instrumentel
+```
 
-**Furcht** (in the center of the diagram)
+image-0: Diagram showing the levels of emotion.

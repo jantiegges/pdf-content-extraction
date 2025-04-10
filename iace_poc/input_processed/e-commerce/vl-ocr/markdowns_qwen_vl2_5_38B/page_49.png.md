@@ -16,4 +16,4 @@
 - Things that can go wrong and have important negative consequences
 - Example: "A security breach would be disastrous for us"
 
-### [image-1:A diagram illustrating the components of value proposition design, including "Gains," "Customer jobs," and "Pains." The diagram is divided into sections with corresponding icons and descriptions.]
+![image-1: A diagram illustrating the components of value proposition design, including Gains, Customer Jobs, and Pains. The diagram is divided into three sections, with Pains highlighted in red, Customer Jobs in white, and Gains in a lighter shade. Icons represent emotional and functional aspects.](image-1)

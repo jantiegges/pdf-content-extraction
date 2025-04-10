@@ -11,5 +11,7 @@
 - Methoden zur Messung auf physiologischer Ebene:
   - Messung autonomer Parameter, z. B. Elektrokardiogramm (EKG) → Herzfrequenz, Puls, Hautleitfähigkeit, Atemfrequenz, usw.
 
-[image-0:Diagram showing the Parasympathischer Teil and Sympathischer Teil of the autonomic nervous system with connections to various organs.]
+[image-1:Diagram showing the Parasympathischer Teil and Sympathischer Teil of the autonomic nervous system with connections to various organs]
 ```
+
+image-1

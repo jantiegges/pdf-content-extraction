@@ -24,6 +24,6 @@ erzeugt Erleben der
 
 Emotion
 
-[image-1:Flowchart illustrating the James-Lange Theory of emotion, showing the sequence from a stimulating event to physical arousal, behavior, and the perception of these by the central nervous system, leading to the emotional experience.]
+[image-0:Flowchart illustrating the James-Lange Theory of emotion, showing the sequence from an exciting stimulus to physical arousal and behavior, leading to the perception of arousal and interpretation of behavior, resulting in the emotional experience.]
 
 Die kognitive Bewertung wird laut Becker-Carus & Wendt (2014) der ZweiFaktoren-Theorie von Schachter & Singer zugeordnet.

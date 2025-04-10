@@ -5,4 +5,4 @@
 - Eye-tracking has been used since the 1940s to study human attention
 - Yarbus (1967) [12]: Distribution of eye fixations is dependent on the questions asked about a presented scenery (task-specific saliency maps)
 
-[image-0:Eye-tracking patterns for different tasks on the same image]
+![image-0: Eye-tracking patterns for different tasks on the same image]

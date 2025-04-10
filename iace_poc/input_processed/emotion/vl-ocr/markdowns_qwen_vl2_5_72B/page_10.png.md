@@ -7,7 +7,7 @@ Erlebens- und kognitiver Aspekt
 
 non-verbal
 
-[image-0:Self-Assessment Manikin]
+[image-0: Self-Assessment Manikin]
 
 verbal
 

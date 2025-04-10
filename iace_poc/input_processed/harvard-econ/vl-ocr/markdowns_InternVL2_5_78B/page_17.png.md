@@ -1,4 +1,3 @@
-```markdown
 # AGGREGATE DEMAND
 
 Each individual has a demand for each good that depends on the price $\color{green} p$ of the good. Aggregating across all individuals, we get aggregate demand $\color{green} D(p)$ for the good
@@ -12,4 +11,3 @@ First unit consumed generates utility $\color{green} v'(0) = D^{-1}(0)$ and henc
 $\color{green} v'(Q) - p = 0$
 
 $\Rightarrow$ Consumer surplus can be measured as area below the demand curve and above the price horizontal line
-```

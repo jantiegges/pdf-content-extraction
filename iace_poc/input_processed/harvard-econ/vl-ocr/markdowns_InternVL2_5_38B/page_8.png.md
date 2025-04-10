@@ -1,12 +1,7 @@
 ```markdown
-![image-0:Marginal Rate of Substitution graph showing a downward sloping curve with points labeled MRS = -2 and MRS = -1/2. The x-axis represents the quantity of movies, and the y-axis represents the quantity of CDs.](image-url)
+![image-1:Marginal Rate of Substitution Graph](https://via.placeholder.com)
 
-# Marginal Rate of Substitution
-
-- **Quantity of CDs, \( Q_c \)** is plotted on the y-axis.
-- **Quantity of movies, \( Q_m \)** is plotted on the x-axis.
-- The curve represents an indifference curve (IC).
-- Points on the curve are labeled with the Marginal Rate of Substitution (MRS):
-  - MRS = -2
-  - MRS = -1/2
+The graph illustrates the Marginal Rate of Substitution (MRS) between CDs and movies. The x-axis represents the quantity of movies (Qm), and the y-axis represents the quantity of CDs (Qc). The curve labeled "IC" shows the indifference curve. Two points on the curve are marked with their respective MRS values: MRS = -2 and MRS = -1/2.
 ```
+
+image-1:Marginal Rate of Substitution Graph

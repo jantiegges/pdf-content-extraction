@@ -2,8 +2,6 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## CUSTOMER SEGMENTS (II)
 
-![image-4:Business Model Canvas](image-4:Business Model Canvas)
-
 - **Customer Segment** building block represents the core of any business model
 - Defines the different groups of people or organizations an enterprise aims to reach and serve
 - Companies may group customers into distinct segments with common needs, common behaviors, or other attributes
@@ -14,4 +12,8 @@
   - ...they require different types of relationships,
   - ...they have substantially different profitabilities, or
   - ...they are willing to pay for different aspects of the offer
+
+[image-4:Business Model Canvas with highlighted Customer Segments]
 ```
+
+image-4:Business Model Canvas with highlighted Customer Segments

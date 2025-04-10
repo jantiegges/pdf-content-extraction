@@ -3,15 +3,13 @@
 
 Demanders and suppliers interact on markets
 
-**Market equilibrium:** The equilibrium is the price $\color{green} p^*$ such that
+**Market equilibrium:** The equilibrium is the price *p*<sup>*</sup> such that
 
-$$
-\color{green} D(p^*) = S(p^*)
-$$
+\[ D(p^*) = S(p^*) \]
 
-In the simple diagram, $\color{green} p^*$ is unique if $\color{green} D(p)$ decreases with $\color{green} p$ and $\color{green} S(p)$ increases with $\color{green} p$
+In the simple diagram, *p*<sup>*</sup> is unique if *D(p)* decreases with *p* and *S(p)* increases with *p*
 
-If $\color{green} p > p^*$, then supply exceeds demand, and price needs to fall to equilibrate supply and demand
+If *p > p*<sup>*</sup>, then supply exceeds demand, and price needs to fall to equilibrate supply and demand
 
-If $\color{green} p < p^*$, then demand exceeds supply, and price needs to increase to equilibrate supply and demand
+If *p < p*<sup>*</sup>, then demand exceeds supply, and price needs to increase to equilibrate supply and demand
 ```

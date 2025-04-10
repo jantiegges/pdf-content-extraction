@@ -5,7 +5,7 @@
 
 The competitive equilibrium where supply equals demand maximizes total economic surplus (sometimes called "efficiency").
 
-- Economic surplus just counts dollars regardless of who gets them ($1 to rich producer better than $0.99 to poor consumer) ⇒ 1st welfare theorem is blind to distributional aspects.
+- Economic surplus just counts dollars regardless of who gets them ($1 to rich producer better than $.99 to poor consumer) ⇒ 1st welfare theorem is blind to distributional aspects.
 
 ## Deadweight Loss:
 

@@ -1,4 +1,3 @@
-```markdown
 # Lineare Gleichungssysteme
 ## Lösbarkeit linearer Gleichungssysteme
 
@@ -13,4 +12,3 @@ $$
 graphisch klar. Verwenden Sie im Ansatz (3.3) aus Satz 3.18 auch verschiedene $\vec{x}_0$.
 
 Verifizieren Sie die Beziehung (3.3).
-```

@@ -12,9 +12,10 @@ a_{m,1}x_1 + a_{m,2}x_2 + \cdots + a_{m,n}x_n &= b_m
 \end{aligned}
 \]
 
-(3.1)
+heißt **lineares Gleichungssystem (LGS)**, genauer: ein System von \( m \) linearen algebraischen Gleichungen in \( n \) Unbekannten.
 
-heiβt **lineares Gleichungssystem** (LGS), genauer: ein System von \( m \) linearen algebraischen Gleichungen in \( n \) Unbekannten.
-
-Dabei sind die **Koeffizienten** \( a_{i,j} \in \mathbb{K} \) sowie die Zahlen \( b_i \in \mathbb{K} \) vorgegeben, während man die Zahlen \( x_i \in \mathbb{K} \) zu bestimmen sucht.
+Dabei sind die **Koeffizienten** \( a_{i,j} \in \mathbb{K} \) sowie die Zahlen \( b_i \in \mathbb{K} \) vorgegeben, während man die Zahlen \( x_i \in \mathbb{K} \) zu bestimmen sucht. \((3.1)\)
 ```
+
+[image-1:Slide on Linear Equation Systems]
+``` ```

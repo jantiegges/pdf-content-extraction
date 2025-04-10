@@ -1,4 +1,3 @@
-```markdown
 # Merkmale von Emotionen
 
 - Diese Phänomene haben folgende Merkmale gemeinsam:
@@ -9,4 +8,3 @@
 [image-1: Red milk snake (Lampropeltis triangulum ssp.)]
 
 [image-0: Goliath birdeater (Theraphosa blondi)]
-```

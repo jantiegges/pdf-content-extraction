@@ -6,9 +6,9 @@
 - **Channel** building block describes how a company communicates with and reaches its customer segments to deliver a value proposition
 - Communication, distribution, and sales channels comprise a company's interface with customers
 - Channels serve several functions, including:
-  - Raising awareness among customers about a company's products and services,
-  - Helping customers evaluate a company's value proposition,
-  - Allowing customers to purchase specific products and services,
-  - Delivering a value proposition to customers, or
-  - Providing post-purchase customer support.
+  - ... raising awareness among customers about a company's products and services,
+  - ... helping customers evaluate a company's value proposition,
+  - ... allowing customers to purchase specific products and services,
+  - ... delivering a value proposition to customers, or
+  - ... providing post-purchase customer support.
 ```

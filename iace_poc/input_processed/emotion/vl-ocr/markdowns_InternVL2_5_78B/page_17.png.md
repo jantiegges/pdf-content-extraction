@@ -1,7 +1,7 @@
 ```markdown
 # Was ist eine Emotion?
 
-## Ebenen der Emotion und Reaktionstria
+## Ebenen der Emotion und Reaktionstrien
 
 ### TEIL I
 
@@ -26,6 +26,7 @@
     - expressiv
   - Fluchtvverhalten
     - instrumentell
+```
 
-[image-0: Slide with a diagram illustrating the levels of emotion and reaction pathways, including aspects of evaluation, experience, physiological activity, and behavioral expression.]
+[image-0: Slide with diagram showing levels of emotion and reaction patterns, including physiological and behavioral aspects.]
 ```

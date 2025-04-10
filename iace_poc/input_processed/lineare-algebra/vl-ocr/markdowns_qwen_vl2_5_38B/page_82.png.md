@@ -1,7 +1,4 @@
-### Determinanten
-#### Rechenregeln
-
-**Satz 3.21**
+### Satz 3.21
 
 Für $ A = [a_{i,j}] \in \mathbb{K}^{n \times n} $ und $ \lambda \in \mathbb{K} $ gelten:
 

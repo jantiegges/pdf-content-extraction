@@ -4,7 +4,7 @@
 
 - Pain relievers describe how products and services alleviate specific customer pains
 
-### Examples
+### EXAMPLES
 
 - Produce savings
 - Make customers feel better

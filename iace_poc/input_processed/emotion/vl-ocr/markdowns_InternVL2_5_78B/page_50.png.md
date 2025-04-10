@@ -2,7 +2,7 @@
 # Wie entstehen Emotionen?
 ## Kognitive Bewertungstheorien
 
-### TEIL I
+### Teil I
 
 - **Manipulation in 7 Gruppen:**
 

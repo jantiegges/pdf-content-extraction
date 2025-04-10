@@ -3,9 +3,15 @@
 
 ## Pop-Out Effect
 - Time to find target is independent of display size, i.e., the number of items (involuntary, bottom-up)
-- [image-1:Examples of the Pop-Out Effect, showing red lines with a single green line that stands out.]
 
 ## Serial Search
 - Time to find target is linear in display size (voluntary, top-down)
-- [image-2:Examples of Serial Search, showing red lines with green and red diagonal lines that require sequential searching.]
+
+### Examples:
+
+#### Pop-Out Effect
+- [image-1: A series of red lines with a single green line that stands out prominently]
+
+#### Serial Search
+- [image-2: A series of red lines with green lines interspersed, requiring a sequential search to identify the target]
 ```

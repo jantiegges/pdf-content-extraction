@@ -6,14 +6,14 @@ Rechenregeln für invertierbare Matrizen
 
 Seien $A, B \in \mathbb{K}^{n \times n}$ invertierbar. Dann gelten:
 
-- $A^{T}$ und $A^{H}$ sind invertierbar, und es gilt
+- $A^T$ und $A^H$ sind invertierbar, und es gilt
 
-$\left(A^{T}\right)^{-1}=\left(A^{-1}\right)^{T} \quad \text { bzw. } \quad\left(A^{H}\right)^{-1}=\left(A^{-1}\right)^{H} .$
+$\left(A^T\right)^{-1} = \left(A^{-1}\right)^T \quad \text{bzw.} \quad \left(A^H\right)^{-1} = \left(A^{-1}\right)^H.$
 
 - $A^{-1}$ ist invertierbar, und es gilt
 
-$\left(A^{-1}\right)^{-1}=A .$
+$\left(A^{-1}\right)^{-1} = A.$
 
-- $A B$ ist invertierbar, und es gilt
+- $AB$ ist invertierbar, und es gilt
 
-$(A B)^{-1}=B^{-1} A^{-1} .$
+$\left(AB\right)^{-1} = B^{-1}A^{-1}.$

@@ -24,7 +24,7 @@ _Prices change based on market conditions_
   - Price negotiated between two or more partners depending on negotiation power and/or negotiation skills
 
 - **Yield management**
-  - Price depends on inventory and time of purchase (normally used for perishable resources such as hotel rooms or airline sets)
+  - Price depends on on inventory and time of purchase (normally used for perishable resources such as hotel rooms or airline sets)
 
 - **Real-time market**
   - Price is established dynamically based on supply and demand

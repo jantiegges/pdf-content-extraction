@@ -9,3 +9,8 @@ Saez-Stantcheva '16 survey people online (using Amazon MTurk) by asking hypothet
 
 3) People put a lot of weight of what people would have done absent the government intervention (deserving poor vs. free loaders)
 ```
+
+[image-1:Slide showing key findings from Saez-Stantcheva '16 survey on social preferences]
+```markdown
+image-1
+```

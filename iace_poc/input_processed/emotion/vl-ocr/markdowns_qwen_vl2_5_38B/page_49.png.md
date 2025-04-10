@@ -10,8 +10,8 @@
 |---------------|----------|-----------|-----------|-----------|
 | Aufklärung    |          |           |           |           |
 | Nebenwirkungen| nicht nötig | keine Info | falsche Info | richtige Info |
-| Wartesituation mit |          |           |           |           |
-| euphorischem  | Gruppe 1 | Gruppe 3 | Gruppe 4 | Gruppe 6 |
-| ärgerlichem   | Gruppe 2 |           | Gruppe 5 | Gruppe 7 |
+| Wartesituation mit |       |           |           |           |
+| euphorischem  | Gruppe 1 | Gruppe 3  | Gruppe 4  | Gruppe 6  |
+| ärgerlichem   | Gruppe 2 |           | Gruppe 5  | Gruppe 7  |
 | Schauspieler  |          |           |           |           |
 ```

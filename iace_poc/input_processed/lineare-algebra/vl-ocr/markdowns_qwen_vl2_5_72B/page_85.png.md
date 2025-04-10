@@ -1,6 +1,6 @@
-Determinanten
+# Determinanten
 
-Determinante und Rang
+## Determinante und Rang
 
 Kombiniert man die letzten beiden Punkte mit den Kenntnissen über den Endzustand der Matrix $\tilde{A}$ beim Gauß-Algorithmus, so ergibt sich weiterhin:
 

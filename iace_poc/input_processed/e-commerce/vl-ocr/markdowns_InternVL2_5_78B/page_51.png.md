@@ -1,17 +1,15 @@
-```markdown
-## 3.5 VALUE PROPOSITION DESIGN PRODUCTS & SERVICES
+# 3.5 VALUE PROPOSITION DESIGN PRODUCTS & SERVICES
 
 [image-1: Diagram showing "Products & services" as a central element, divided into "Gain creators" and "Pain relievers"]
 
-### PHYSICAL/TANGIBLE
+## PHYSICAL/TANGIBLE
 - Goods, such as manufactured products
 
-### INTANGIBLE
+## INTANGIBLE
 - Products such as copyrights or services such as after-sales assistance
 
-### DIGITAL
+## DIGITAL
 - Products such as music downloads or services such as online recommendations
 
-### FINANCIAL
+## FINANCIAL
 - Products such as investment funds and insurances or services such as the financing of a purchase
-```

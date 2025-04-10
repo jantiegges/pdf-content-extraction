@@ -13,3 +13,11 @@ zu beschreiben.
 
 Determinanten mit \( n = 2 \) wurden erstmal am Ende des 16. Jh. von Cardano, größere ca. 100 Jahre später von Leibniz behandelt. Ein moderner axiomatischer Ansatz (1864) geht auf Weierstraß zurück.
 ```
+
+[image-1:Slide on Determinants in Mathematics]
+```markdown
+Oliver Ernst (Numerische Mathematik)
+Mathematik I
+Wintersemester 2015/16
+172 / 303
+```

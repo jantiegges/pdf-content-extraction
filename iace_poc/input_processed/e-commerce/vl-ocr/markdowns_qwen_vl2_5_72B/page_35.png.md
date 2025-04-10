@@ -1,8 +1,8 @@
-## 3.2 LONG TAIL BUSINESS MODELS
+## 3.2 Long Tail Business Models
 
-### EXAMPLE: LULU.COM (III)
+### Example: Lulu.com (III)
 
-[image-1:Business Model Canvas for Lulu.com]
+[image-1: Business Model Canvas for Lulu.com]
 
 - Traditional book publishing model is built on a process of selection whereby publishers screen many authors and manuscripts and select those that seem most likely to achieve minimum sales targets
 - Less promising authors and their titles are rejected because it would be unprofitable to copyedit, design, and promote books that sell poorly

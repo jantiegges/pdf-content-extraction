@@ -19,5 +19,5 @@ So far we have not introduced any learnable parameters. Further, note that every
 
 | compared to all other data features to compute its own weights to later compute output \(y_i\), e.g. in the above dot-product \(w_{1i} = x_1^T x_i\). → **query** | compared to all other data features to compute weights to compute their output, e.g. \(w_{1i} = x_1^T x_i\). → **key** | used as a feature to compute the actual output, e.g. via the contribution of \(W_{1i} x_i\) for \(y_1\). → **value** |
 
-[image-1: Blue bounding box highlighting the equation \(w_{1i} = x_1^T x_i\) in the text.]
+[image-1: Blue bounding box around the equation \(w_{1i} = x_1^T x_i\) in the "query" section.]
 ```

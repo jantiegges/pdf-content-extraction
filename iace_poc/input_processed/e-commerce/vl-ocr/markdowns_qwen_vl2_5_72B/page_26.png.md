@@ -1,10 +1,10 @@
-## 3.1 BUSINESS MODEL CANVAS
+# 3.1 BUSINESS MODEL CANVAS
 
-### KEY PARTNERS (II)
+## KEY PARTNERS (II)
 
-[image-1:Business Model Canvas with Key Partners highlighted]
+![image-1:Business Model Canvas with Key Partners highlighted]
 
-- **Key Partnership** building block describes the network of suppliers and partners that make the business model work
+- Key Partnership building block describes the network of suppliers and partners that make the business model work
 - Companies forge partnerships for many reasons, and partnerships are becoming a cornerstone of many business models
 - Companies create alliances to optimize their business models, reduce risks, or acquire resources
 - Four different types of partnerships:

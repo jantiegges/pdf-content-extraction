@@ -17,3 +17,5 @@
 - When customers seek a specific emotional state
 - Examples: feeling good, feeling secure, seeking peace of mind,...
 ```
+
+image-1:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs

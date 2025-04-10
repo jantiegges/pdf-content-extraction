@@ -11,5 +11,5 @@
     \[
     \rightarrow \text{Barwert der Defined Benefit Obligation (DBO)}
     \]
-  - Marktbbezogene Neufestsetzung der Bewertungssannahmen zu jedem Bewertungstichtag, insb. Berücksichtigung der erwarten Gelelts- und Rentensteigerungen.
+  - Marktbbezogene Neufestsetzung der Bewertungssannahmen zu jedem Bewertungstichtag, insb. Berücksichtigung der erwarten Gelhalts- und Rentensteigerungen.
 ```

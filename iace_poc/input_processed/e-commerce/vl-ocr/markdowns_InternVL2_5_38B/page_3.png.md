@@ -2,11 +2,23 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## CUSTOMER SEGMENTS (I)
 
-![image-3:Business Model Canvas with sections for Key Partners, Key Activities, Value Proposition, Customer Relationships, Channels, Customer Segments, Key Resources, Cost Structure, and Revenue Streams]
+![image-3:Business Model Canvas](https://via.placeholder.com/150)
 
-### KEY QUESTIONS
+- **Key partners**
+- **Key activities**
+- **Value proposition**
+- **Customer relationships**
+- **Channels**
+- **Customer segments**
+- **Key resources**
+- **Cost structure**
+- **Revenue streams**
+
+## KEY QUESTIONS
 - For whom are we creating value?
 - Who are our most important customers?
 
 ELECTRONIC COMMERCE | 2023 | CHAPTER 3
 ```
+
+image-3:Business Model Canvas

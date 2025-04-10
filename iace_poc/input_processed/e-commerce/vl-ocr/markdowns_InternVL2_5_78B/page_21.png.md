@@ -1,6 +1,5 @@
-## 3.1 BUSINESS MODEL CANVAS
-
-### KEY RESOURCES (II)
+# 3.1 BUSINESS MODEL CANVAS
+## KEY RESOURCES (II)
 
 [image-1: Business Model Canvas highlighting Key Resources]
 

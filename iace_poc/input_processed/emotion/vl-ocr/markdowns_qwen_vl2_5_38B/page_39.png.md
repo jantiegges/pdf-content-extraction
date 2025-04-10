@@ -1,10 +1,10 @@
 ## Emotionsmessung
 
-- Standardisierte, kontrollierte Messung von Emotionen ist auf verschiedenen Ebenen möglich
+- Standardisierte, kontrollierte Messung von Emotionen ist auf verschiedenen Ebenen möglich.
 
 ### Ebenen von Emotionen (Reaktionstrias)
 
-![image-0: Diagramm der Ebenen von Emotionen]()
+![image-1: Diagramm der Ebenen von Emotionen](image-1: Diagramm der Ebenen von Emotionen)
 
 #### Erlebensaspekt (subjektiv/kognitiv)
 - **Bewertung**

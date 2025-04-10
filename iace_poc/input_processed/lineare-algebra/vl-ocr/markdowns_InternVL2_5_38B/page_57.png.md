@@ -10,3 +10,5 @@ Sind \(\vec{a}_1, \vec{a}_2, \ldots, \vec{a}_n\) die Spalten der Matrix \(A \in 
 
 Die Suche nach einer Lösung von \(A\vec{x} = \vec{b}\) ist also gleichbedeutend mit der Suche nach Linearkombinationen der Spalten \(\vec{a}_j\), die die rechte Seite \(\vec{b}\) ergeben.
 ```
+
+[image-1:Slide on Linear Equation Systems and Solvability]

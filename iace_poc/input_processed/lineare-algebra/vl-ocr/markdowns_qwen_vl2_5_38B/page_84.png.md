@@ -1,5 +1,5 @@
-## Determinanten
-### Konsequenzen
+### Determinanten
+#### Konsequenzen
 
 - Wegen (3.5) und Satz 3.22, Punkt 2, lässt sich eine Determinante auch nach der $i$-ten Zeile entwickeln:
   $$

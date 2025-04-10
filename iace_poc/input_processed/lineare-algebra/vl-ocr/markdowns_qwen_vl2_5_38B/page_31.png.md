@@ -1,4 +1,3 @@
-```markdown
 # Matrizen und lineare Abbildungen
 ## Gleichheit von Matrizen, Vektoren als Spezialfall
 
@@ -11,4 +10,3 @@ $$
 Vektoren aus dem $\mathbb{K}^n$ (Spaltenvektoren) kann man als Matrizen aus $\mathbb{K}^{n \times 1}$ auffassen. Zeilenvektoren lassen sich analog als Elemente von $\mathbb{K}^{1 \times n}$ auffassen.
 
 Dies wird insbesondere dann deutlich, wenn wir Addition und Skalarmultiplikation für Matrizen eingeführt haben.
-```

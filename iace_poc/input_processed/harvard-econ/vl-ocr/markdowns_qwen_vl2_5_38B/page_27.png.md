@@ -1,23 +1,29 @@
 ```markdown
-## Market Equilibrium and Surpluses
+![image-1:A graph illustrating market equilibrium, consumer surplus, and producer surplus.](image-1.png)
 
-The following diagram illustrates the concept of market equilibrium and the associated consumer and producer surpluses:
+The graph shows the following:
 
-- **Market Equilibrium**: The point where the supply curve (S(p)) intersects the demand curve (D(p)). This is the equilibrium price (P*) and quantity (Q*).
+- **Axes:**
+  - The vertical axis represents price (P).
+  - The horizontal axis represents quantity (Q).
 
-- **Consumer Surplus**: The area above the equilibrium price (P*) and below the demand curve (D(p)). It represents the additional benefit consumers receive because they are willing to pay more than the equilibrium price.
+- **Curves:**
+  - **Supply Curve (S(p)):** A upward-sloping line, indicating that as price increases, the quantity supplied increases.
+  - **Demand Curve (D(p)):** A downward-sloping line, indicating that as price increases, the quantity demanded decreases.
 
-- **Producer Surplus**: The area below the equilibrium price (P*) and above the supply curve (S(p)). It represents the additional benefit producers receive because they are willing to supply the good at a price lower than the equilibrium price.
+- **Market Equilibrium:**
+  - The point where the supply and demand curves intersect is labeled as the "Market equilibrium."
+  - This point is marked with a red dot and a dashed line extending to the axes.
 
-### Diagram
+- **Consumer Surplus:**
+  - The area above the equilibrium price and below the demand curve, shaded in white, represents the consumer surplus.
 
-[Image-1: A graph showing the market equilibrium with supply and demand curves. The consumer surplus is the area above the equilibrium price and below the demand curve, shaded in white. The producer surplus is the area below the equilibrium price and above the supply curve, shaded in green. The equilibrium point is marked with a red dot, and a dashed line indicates the equilibrium price and quantity.]
+- **Producer Surplus:**
+  - The area below the equilibrium price and above the supply curve, shaded in green, represents the producer surplus.
 
-### Key Components:
-- **Supply Curve (S(p))**: Represents the quantity of a good that producers are willing to supply at different prices.
-- **Demand Curve (D(p))**: Represents the quantity of a good that consumers are willing to buy at different prices.
-- **Equilibrium Price (P*)**: The price at which the quantity supplied equals the quantity demanded.
-- **Equilibrium Quantity (Q*)**: The quantity of the good bought and sold at the equilibrium price.
+- **Key Points:**
+  - The equilibrium price is labeled as \( P^* \).
+  - The equilibrium quantity is labeled as \( Q^* \).
 
-This diagram visually represents how the interaction between supply and demand determines the market equilibrium and the resulting consumer and producer surpluses.
+This graph visually represents the concept of market equilibrium and the associated consumer and producer surpluses.
 ```

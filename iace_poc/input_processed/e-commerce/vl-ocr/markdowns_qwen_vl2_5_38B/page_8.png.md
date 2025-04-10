@@ -1,3 +1,4 @@
+```markdown
 ## 3.1 BUSINESS MODEL CANVAS
 ### VALUE PROPOSITION (III)
 
@@ -15,14 +16,17 @@
 #### "GETTING THE JOB DONE"
 - Value can be created simply by helping customers get certain jobs done.
 
+---
+
 ### Business Model Canvas
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon representing key partners] | [image-2:A waveform icon representing key activities] | [image-3:A red box with a hand holding a plus sign, representing value proposition] | [image-4:A book icon representing customer relationships] | [image-5:A group of people icon representing customer segments] |
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Hand holding plus signs icon] | [image-4: Book icon] | [image-5: People icon] |
 | Key resources |  |  | Channels |  |
-| [image-6:Two hands holding water droplets, representing key resources] |  |  | [image-7:A megaphone icon representing channels] |  |
+| [image-6: Hands holding water droplets icon] |  |  | [image-7: Megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-8:A price tag icon representing cost structure] | [image-9:A money bag icon representing revenue streams] |
+| [image-8: Coupon icon] | [image-9: Money bag icon] |
+```

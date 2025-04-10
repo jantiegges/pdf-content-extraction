@@ -15,3 +15,7 @@ Please drag and drop the four individuals into the appropriate boxes on the left
 
 Source: survey in Saez and Stantcheva (2013)
 ```
+
+[image-1:Text describing a scenario about government benefits and individuals' situations]
+```markdown
+```

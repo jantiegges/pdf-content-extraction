@@ -21,3 +21,8 @@
 
 - Der Punkt \( \cdot \), der für die Skalarmultiplikation steht, wird meistens unterdrückt.
 ```
+
+[image-1:Slide on vector notation in mathematics]
+```markdown
+image-1
+```

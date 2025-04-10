@@ -1,6 +1,6 @@
 ```markdown
-# 3.5 VALUE PROPOSITION DESIGN
-## INGREDIENTS
+## 3.5 VALUE PROPOSITION DESIGN
+### INGREDIENTS
 
 **Gain creators** describe how your products and services create customer gains.
 
@@ -14,7 +14,14 @@
 
 ### Diagram
 
-[Image-1: A diagram illustrating the components of value proposition design. The diagram is divided into two main sections: "Products & Services" on the left and "Customer Jobs" on the right. The "Products & Services" section includes "Gain creators" and "Pain relievers," while the "Customer Jobs" section includes "Gains," "Pains," and "Customer jobs." Arrows connect the two sections, indicating the relationship between the products/services and the customer needs.]
+[Image-1: Value Proposition Design Ingredients Diagram]
 
-- **List of products and services**: A value proposition is built around a list of products and services.
+- **Gain creators**: Represented by icons such as a light bulb and a bar graph.
+- **Products & services**: Represented by icons such as a gift box.
+- **Pain relievers**: Represented by an icon such as a lock.
+- **Gains**: Represented by a smiling face.
+- **Customer jobs**: Represented by a head with a thought bubble.
+- **Pains**: Represented by a frowning face.
+
+**List of products and services** a value proposition is built around.
 ```

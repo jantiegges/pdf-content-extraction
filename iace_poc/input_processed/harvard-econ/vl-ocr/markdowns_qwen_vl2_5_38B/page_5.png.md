@@ -1,11 +1,24 @@
 ## Preferences and Indifference Curves
 
-![image-1: A graph illustrating indifference curves in a two-dimensional space where the x-axis represents the quantity of movies ($Q_m$) and the y-axis represents the quantity of CDs ($Q_c$). The graph shows two indifference curves, $IC_1$ and $IC_2$, with points A, B, and C marked on them. $IC_1$ is labeled as $U = U_1$, and $IC_2$ is labeled as $U = U_2$.](image-1.png)
+![image-2: Indifference curves illustrating preferences for CDs and movies.](image-2.png)
 
-### Description:
-The graph depicts the concept of indifference curves in the context of consumer preferences. The x-axis represents the quantity of movies ($Q_m$), and the y-axis represents the quantity of CDs ($Q_c$). Two indifference curves, $IC_1$ and $IC_2$, are shown:
+The graph depicts two indifference curves, $IC_1$ and $IC_2$, representing different levels of utility ($U_1$ and $U_2$) for a consumer who consumes two goods: CDs ($Q_c$) and movies ($Q_m$).
 
-- **$IC_1$ (U = U₁)**: This curve represents a set of combinations of CDs and movies that provide the same level of utility ($U_1$) to the consumer. Points A and B lie on this curve.
-- **$IC_2$ (U = U₂)**: This curve represents a higher level of utility ($U_2$) compared to $IC_1$. Point C lies on this curve.
+- **Axes:**
+  - The vertical axis represents the quantity of CDs ($Q_c$).
+  - The horizontal axis represents the quantity of movies ($Q_m$).
 
-The indifference curves are downward sloping, indicating that as the quantity of one good increases, the quantity of the other good must decrease to maintain the same level of utility. The higher the indifference curve, the higher the level of utility.
+- **Indifference Curves:**
+  - $IC_1$: Represents a lower level of utility ($U = U_1$).
+  - $IC_2$: Represents a higher level of utility ($U = U_2$).
+
+- **Points on the Indifference Curves:**
+  - **Point A:** Lies on $IC_1$.
+  - **Point B:** Lies on $IC_1$.
+  - **Point C:** Lies on $IC_2$.
+
+- **Key Observations:**
+  - Indifference curves are downward sloping, indicating that as the quantity of one good increases, the quantity of the other good must decrease to maintain the same level of utility.
+  - Indifference curves are convex to the origin, reflecting the principle of diminishing marginal rate of substitution (MRS).
+
+This graph illustrates how a consumer's preferences can be represented using indifference curves, where each curve represents a set of consumption bundles that provide the same level of satisfaction.

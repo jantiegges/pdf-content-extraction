@@ -1,9 +1,7 @@
-```markdown
 # Welche Funktionen haben Emotionen?
 
 ## Adaptive Funktion
-- Emotionen erlauben schnelle Anpassung an Umwelt, z.B. in
-  - Gefahrensituationen, aber auch in sozialen Situationen => Erkennen von verdorbenen Lebensmitteln und Kommunikationsfunktion (Ausdruck, Anpassung, Kommunikation)
+- Emotionen erlauben schnelle Anpassung an Umwelt, z.B. in Gefahrensituationen, aber auch in sozialen Situationen => Erkennen von verdorbenen Lebensmitteln und Kommunikationsfunktion (Ausdruck, Anpassung, Kommunikation)
 - Emotionen als Verhaltensvorbereitung => Aktivierung der entsprechenden physiologischen Systeme
 
 ## Motivationsprozesse
@@ -11,4 +9,3 @@
 
 ## Emotion als Information
 - Emotionen resultieren aus Bewertungsprozessen
-```

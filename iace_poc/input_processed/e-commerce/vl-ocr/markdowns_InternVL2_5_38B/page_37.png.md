@@ -5,7 +5,7 @@
 - **Three key activities focus on development and operation of platform**
 - **Main costs incurred under this platform relate to maintaining and developing the platform**
 
-![image-1:Business Model Canvas](image-1:Business Model Canvas)
+![image-1:Business Model Canvas](image-1)
 
 - **Value proposition usually creates value in three main areas:**
   - Attracting customer segments
@@ -18,27 +18,15 @@
 - **Each customer segment produces a different revenue stream**
   - One or more segments may enjoy free offers or reduced prices, subsidized by revenues from other customer segments
 
-- **Key partners**
-- **Key activities**
-  - Platform management
-  - Service provisioning
-  - Platform promotion
-- **Key resources**
-  - Platform
-- **Value proposition**
-  - Value proposition #1
-  - Value proposition #2
-  - Value proposition #3
-- **Customer relationships**
-- **Channels**
-- **Customer segments**
-  - Customer segment #1
-  - Customer segment #2
-  - Customer segment #3
-- **Cost structure**
-  - Platform management and development
-- **Revenue streams**
-  - Revenue flow #1
-  - Revenue flow #2
-  - Revenue flow #3
+![image-2:Key Partners](image-2)
+![image-3:Key Activities](image-3)
+![image-4:Key Resources](image-4)
+![image-5:Value Propositions](image-5)
+![image-6:Customer Relationships](image-6)
+![image-7:Channels](image-7)
+![image-8:Customer Segments](image-8)
+![image-9:Revenue Streams](image-9)
+![image-10:Cost Structure](image-10)
 ```
+
+image-1:Business Model Canvas, image-2:Key Partners, image-3:Key Activities, image-4:Key Resources, image-5:Value Propositions, image-6:Customer Relationships, image-7:Channels, image-8:Customer Segments, image-9:Revenue Streams, image-10:Cost Structure

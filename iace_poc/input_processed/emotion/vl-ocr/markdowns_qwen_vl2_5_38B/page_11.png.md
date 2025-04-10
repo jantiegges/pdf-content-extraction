@@ -12,4 +12,4 @@
   - Veränderung der Atmung
   - Veränderung der elektrodermalen Aktivität / Schwitzen der Hände ...
 
-![image-0: Diagramm der Hirnstrukturen und physiologischer Reaktionen auf Emotionen]
+![image-1: Diagramm der Hirnstrukturen und physiologischer Reaktionen auf Emotionen]

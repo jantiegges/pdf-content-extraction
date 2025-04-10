@@ -1,8 +1,8 @@
 # Matrizen und lineare Abbildungen
 
-Rechenregeln für die Matrizenmultiplikation
+## Rechenregeln für die Matrizenmultiplikation
 
-## Satz 3.13
+### Satz 3.13
 
 - Für die $m$-dimensionale Einheitsmatrix
 

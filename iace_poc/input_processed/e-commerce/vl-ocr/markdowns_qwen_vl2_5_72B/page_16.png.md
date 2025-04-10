@@ -2,7 +2,7 @@
 
 ## REVENUE STREAMS (I)
 
-[image-1:Business Model Canvas with highlighted Revenue Streams section]
+![image-1:Business Model Canvas with highlighted Revenue Streams section]
 
 ### KEY QUESTIONS
 - For what value are our customers really willing to pay?

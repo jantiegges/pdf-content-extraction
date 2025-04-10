@@ -7,7 +7,7 @@ Let us assign new variables to represent each of these different roles:
 - key: \( k_i = x_i \)
 - value: \( v_i = x_i \)
 
-In addition, we introduce learnable parameters \( W_{\{k, q, v\}} \) to allow for projections of the data that can adapt to these distinct roles:
+In addition, we introduce learnable parameters \( W_{\{k,q,v\}} \) to allow for projections of the data that can adapt to these distinct roles:
 
 - query: \( q_i = W_q x_i \)
 - key: \( k_i = W_k x_i \)
@@ -20,6 +20,6 @@ Resulting in
 with scaling factor \( \sqrt{D} \) to counteract large dot-product magnitudes that would result in small gradients in the subsequent softmax computation.
 
 **Intuition** Matching a query to a set of available keys using dot-products (e.g. in databases) which eventually returns a matched value.
+```
 
 [image-1:Berlin logo]
-```

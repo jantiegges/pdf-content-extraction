@@ -12,3 +12,8 @@ Desweiteren gibt es eine ganze Reihe numerischer Algorithmen, die Sie mittels Li
 
 Die hier vorgestellten exakten Verfahren beruhen auf Umformungen in ein äquivalentes Gleichungssystem \( \tilde{A}\vec{x} = \tilde{\vec{b}} \), für das man die Lösung relativ mühelos angeben kann.
 ```
+
+[image-1:Slide on Linear Equation Systems]
+```markdown
+Oliver Ernst (Numerische Mathematik)  |  Mathematik I  |  Wintersemester 2015/16  |  156 / 303
+```

@@ -11,3 +11,7 @@
 
 - Die Determinante einer Dreiecksmatrix ist genau dann Null, wenn für eines der Diagonalelemente \(a_{i,i} = 0\) gilt.
 ```
+
+[image-1:Slide on determinants and their consequences]
+```markdown
+```

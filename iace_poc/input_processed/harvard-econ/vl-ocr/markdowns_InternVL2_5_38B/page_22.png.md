@@ -17,3 +17,7 @@ Elasticity of supply \( \varepsilon_S \) is defined as
 
 When \( S(p) = S_0 \cdot p^\varepsilon \) with \( S_0, \varepsilon \) fixed parameters, then \( \varepsilon_S = \varepsilon \) is constant (called iso-elastic supply function)
 ```
+
+[image-1:Slide showing the concept of supply curves and elasticity of supply with mathematical formulas]
+```markdown
+```

@@ -1,38 +1,34 @@
 ```markdown
 ## 3.4 FREE BUSINESS MODELS ADVERTISING (I)
 
-- **Key partners**
-  - Service provisioning
-  - Platform promotion
+- With the right product or service and high traffic the platform becomes interesting to advertisers, which allows charging fees to subsidize free products and services
 
-- **Key resources**
-  - Platform
+### Key partners
+- Platform management
+- Service provisioning
+- Platform promotion
 
-- **Value proposition**
-  - Ad space and high fragmentation
-  - Product or service
+### Key resources
+- Platform
 
-- **Customer relationships**
-  - Channels
+### Value proposition
+- Ad space and high fragmentation
+- Product or service
 
-- **Customer segments**
-  - Advertisers
-  - Users
+### Customer relationships
+- Channels
 
-- **Cost structure**
-  - Platform management and development
-  - User acquisition costs
+### Customer segments
+- Advertisers
+- Users
 
-- **Revenue stream**
-  - Ad fees
+### Cost structure
+- Main costs relate to developing and maintaining the platform
+- Traffic generation and retention costs may also arise
+- Platform management and development
+- User acquisition costs
 
-- Main costs relate to developing and maintaining the platform.
-- Traffic generation and retention costs may also arise.
+- Free products or services generate high platform traffic and increase attractiveness to advertisers
 
-- With the right product or service and high traffic the platform becomes interesting to advertisers, which allows charging fees to subsidize free products and services.
-
-- Free products or services generate high platform traffic and increase attractiveness to advertisers.
-```
-
-[image-1: Business model canvas with various components such as key partners, key resources, value proposition, customer relationships, customer segments, cost structure, and revenue stream highlighted and connected with arrows.]
+[image-1: Business model canvas with various components such as key partners, key resources, value proposition, customer relationships, customer segments, and cost structure.]
 ```

@@ -21,5 +21,5 @@ a_{1,1} & a_{1,2} & a_{1,3} & \cdots & a_{1,r} & a_{1,r+1} & \cdots & a_{1,n} \\
 
 mit \( a_{j,j} \neq 0 \, (j = 1, \ldots, r) \), wobei der untere, der rechte oder beide Teile entfallen können. Der Rang solcher Matrizen ist stets gleich \( r \).
 
-_Machen Sie sich klar, warum das so ist._
+Machen Sie sich klar, warum das so ist.
 ```

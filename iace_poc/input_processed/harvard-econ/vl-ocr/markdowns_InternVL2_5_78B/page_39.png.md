@@ -9,5 +9,5 @@ Individual B earns the same amount, $50,000 per year, also pays $10,000 in taxes
 - ○ Individual B is most deserving of the $1,000 tax break
 - ○ Both individuals are exactly equally deserving of the tax $1,000 break
 
-[image-1:Survey question about tax breaks]
+[image-1: Survey question about tax breaks]
 ```

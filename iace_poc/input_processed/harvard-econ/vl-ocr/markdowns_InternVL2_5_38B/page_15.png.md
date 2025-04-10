@@ -11,3 +11,8 @@ Changing \( p_1 \) affects the slope of the budget constraint and can be decompo
 
 For normal goods, an increase in \( p_1 \) reduces \( X_1(p_1, p_2, Y) \) through both substitution and income effects
 ```
+
+[image-1:Slide explaining price effects on goods]
+```markdown
+image-1:Slide explaining price effects on goods
+```

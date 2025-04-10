@@ -11,7 +11,7 @@
 | Cost structure | Revenue streams |
 | [image-8: Dollar bill icon] | [image-9: Money bag icon] |
 
-#### KEY QUESTIONS
+#### Key Questions
 - What value do we deliver to the customer?
 - Which one of our customer's problems do we solve?
 - Which customer needs are we satisfying?

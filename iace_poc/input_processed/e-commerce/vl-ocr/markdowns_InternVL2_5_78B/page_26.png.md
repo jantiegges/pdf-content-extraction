@@ -1,9 +1,8 @@
 ```markdown
 ## 3.1 BUSINESS MODEL CANVAS
-
 ### KEY PARTNERS (II)
 
-[image-1: Business Model Canvas with sections labeled: Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, Revenue streams]
+[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, and Revenue streams]
 
 - **Key Partnership** building block describes the network of suppliers and partners that make the business model work
 - Companies forge partnerships for many reasons, and partnerships are becoming a cornerstone of many business models

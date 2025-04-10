@@ -12,3 +12,7 @@ Ein Vektorraum \( V \) hat i. Allg. viele verschiedene Basen, die aber alle dies
 
 Wir befassen uns hier (fast) nur mit **endlich-dimensionalen** Vektorräumen \( V \) (d. h. \(\dim(V) = n < \infty\)).
 ```
+
+[image-1:Slide on vector spaces and dimension of a vector space]
+```markdown
+```

@@ -1,3 +1,4 @@
+```markdown
 ## 3.1 BUSINESS MODEL CANVAS
 ### REVENUE STREAMS (II)
 
@@ -13,17 +14,14 @@
 
 - Type of pricing mechanism chosen can make a big difference in terms of revenues generated.
 
-### Business Model Canvas Overview [image-1:Business Model Canvas with Revenue Streams highlighted]
+### Business Model Canvas Elements
 
-The Business Model Canvas is a strategic management tool that provides a visual representation of a business model. The slide highlights the **Revenue Streams** block, which is crucial for understanding how a company generates income from its customers. The canvas includes the following elements:
+| Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
+|--------------|----------------|-------------------|------------------------|-------------------|
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Plus and minus icons] | [image-4: Book icon] | [image-5: People icon] |
+| Key resources | [image-6: Water droplets icon] |  | [image-7: Megaphone icon] |  |
 
-- **Key partners**: Collaborators and stakeholders who contribute to the business model.
-- **Key activities**: Core activities required to operate the business.
-- **Value proposition**: The unique value offered to customers.
-- **Customer relationships**: The type of relationship the company establishes with its customers.
-- **Customer segments**: The groups of customers the business targets.
-- **Channels**: The methods used to reach and deliver value to customers.
-- **Cost structure**: The costs incurred in running the business.
-- **Revenue streams**: The sources of income generated from each customer segment.
-
-The **Revenue Streams** block is emphasized in red, indicating its importance in the overall business model. The slide also notes that pricing mechanisms can vary significantly and impact the revenues generated.
+| Cost structure | Revenue streams |
+|----------------|-----------------|
+| [image-8: Money icon] | [image-9: Money bag icon] |
+```

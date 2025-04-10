@@ -6,7 +6,7 @@
 - Fragebögen (verbal/non-verbal), Interview, Auswertung von schriftlichen Dokumenten (z. B. produziertem Text)
 
 #### non-verbal
-![image-0: Self-Assessment Manikin](image-0.png)
+[Image-0: Self-Assessment Manikin (entnommen aus Bradley & Lang, 1994, S. 51)]
 
 #### verbal
 - interested
@@ -19,5 +19,5 @@
 ...
 5. extremely
 
-Items der Positive Negative Affect Scale
+Items der Positive Negative Affect Scale (entnommen aus Watson et al., 1988, S. 1070)
 ```

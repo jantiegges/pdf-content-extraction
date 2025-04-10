@@ -22,10 +22,10 @@
 ## C. Transfer Recipients and free loaders
 
 |                        | Disabled person unable to work | Unemployed looking for work | Unemployed not looking for work | Welfare recipient not looking for work |
-|------------------------|-----------------------------------|-------------------------------|------------------------------------|-------------------------------------------|
-| Average rank (1-4) assigned | 1.4                               | 1.6                            | 3.0                                 | 3.5                                       |
-| % assigned first rank  | 57.5%                             | 37.3%                          | 2.7%                                | 2.5%                                       |
-| % assigned last rank   | 2.3%                              | 2.9%                           | 25.0%                               | 70.8%                                      |
+|------------------------|-----------------------------------|----------------------------|-----------------------------------|------------------------------------------|
+| Average rank (1-4) assigned | 1.4                               | 1.6                        | 3.0                               | 3.5                                      |
+| % assigned first rank  | 57.5%                             | 37.3%                      | 2.7%                              | 2.5%                                     |
+| % assigned last rank   | 2.3%                              | 2.9%                       | 25.0%                             | 70.8%                                    |
 
 ### # obs. = 1,098
 

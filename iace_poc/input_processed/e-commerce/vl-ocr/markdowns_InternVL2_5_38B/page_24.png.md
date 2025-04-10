@@ -2,8 +2,6 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## KEY ACTIVITIES (II)
 
-[image-24:Business Model Canvas diagram]
-
 - **Key Activities** building block describes the most important things a company must do to make its business model work successfully
 - Required to create and offer a value proposition, reach markets, maintain customer relationships, and earn revenues (like key resources)
 
@@ -15,4 +13,8 @@
 
 ### PLATFORM/NETWORK
 - Includes platform management, service provisioning, and platform promotion, where a platform may be a network, matchmaking services, software, and (even) brands
+
+[image-1:Business Model Canvas diagram showing Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Channels, Key Resources, Cost Structure, and Revenue Streams]
 ```
+
+image-1:Business Model Canvas diagram showing Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Channels, Key Resources, Cost Structure, and Revenue Streams.

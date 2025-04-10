@@ -12,8 +12,7 @@ python src/application.py \
     --layoutdet-enumerationtags True \
     --layoutdet-line-width 12 \
     --layoutdet-font-size 30 \
-    --pdfconversion-skip True \
-    --layoutdet-skip True \
+    --vlocr-skip True \
     --vlocr-model "gemini-2.0-flash-exp" \
     --gemini-apikey None \
     --vlocr-batchsize 1 \

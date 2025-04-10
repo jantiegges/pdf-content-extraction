@@ -9,7 +9,7 @@
 We have seen supporting evidence for this from our previous search experiment:
 
 ## Pop-Out Effect
-[image-1: A panel with red and green lines, where a single green line stands out among red lines.]
+[image-0: A panel with a grid of red lines and a single green line that stands out prominently.]
 
 The panel is first disassembled into basic color, orientation or intensity maps, thus the target is unique with respect to a single feature dimension.
 - fast target pop-out

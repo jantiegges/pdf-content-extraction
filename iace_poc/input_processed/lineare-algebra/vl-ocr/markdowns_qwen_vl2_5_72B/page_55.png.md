@@ -1,6 +1,6 @@
 # Lineare Gleichungssysteme
 
-Lösbarkeit linearer Gleichungssysteme
+## Lösbarkeit linearer Gleichungssysteme
 
 Ein homogenes System besitzt immer (mindestens) eine Lösung, nämlich $\vec{x}=\vec{0}$. Die Lösungsmenge von $A \vec{x}=\vec{0}$ ist gerade der Kern $\mathcal{N}(A)$ von $A$.
 

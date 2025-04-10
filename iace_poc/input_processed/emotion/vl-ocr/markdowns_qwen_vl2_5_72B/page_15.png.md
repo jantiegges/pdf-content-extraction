@@ -1,12 +1,8 @@
-$\text { Was ist eine Emotion? }$
+$\bullet$ Besondere Beachtung hat traditionell das mimische Verhalten gefunden
 
-Der Verhaltensaspekt
+$\bullet$ Die bei Emotionen auftretende Mimik ist kulturübergreifend gleich und wird deshalb häufig als genetisch bedingt betrachtet
 
-$\begin{aligned}& \text { Besondere Beachtung hat traditionell das mimische } \\& \text { Verhalten gefunden }\end{aligned}$
-
-Die bei Emotionen auftretende Mimik ist kulturübergreifend gleich und wird deshalb häufig als genetisch bedingt betrachtet
-
-Messung des Verhaltensaspekts:
+$\bullet$ Messung des Verhaltensaspekts:
 
 - Elektromyografie (Aufzeichnung der Muskelaktivität)
 
@@ -14,7 +10,7 @@ Messung des Verhaltensaspekts:
 
 - Mimik-Analyse-Tools (computergestützt, Face Reader)
 
-[image-1: A diagram showing the placement of electrodes on a face for electromyography]
+[image-1: A diagram showing the placement of electrodes on a face for measuring muscle activity]
 
 [image-2: A close-up of a face with electrodes attached to specific muscle groups]
 

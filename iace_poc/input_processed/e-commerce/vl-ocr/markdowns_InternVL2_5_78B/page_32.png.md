@@ -1,6 +1,5 @@
 ```markdown
 # 3.1 BUSINESS MODEL CANVAS
-
 ## EXAMPLE: APPLE IPOD/ITUNES BUSINESS CASE
 
 ### Key partners
@@ -34,6 +33,7 @@
 ### Revenue streams
 - large hardware revenues
 - some music revenues
+```
 
 [image-1: Business Model Canvas for Apple iPod/iTunes Business Case]
 ```

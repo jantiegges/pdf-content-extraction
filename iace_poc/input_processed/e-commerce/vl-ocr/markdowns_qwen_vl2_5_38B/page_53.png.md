@@ -14,5 +14,5 @@ Gain creators describe how products and services create customer gains.
 - Fulfill a desire customers dream about
 - Produce positive outcomes matching a customer's success and failure criteria
 
-![image-1: A diagram illustrating the concept of gain creators. The diagram is divided into three sections: "Gain creators," "Products & services," and "Pain relievers." The "Gain creators" section is highlighted in red and includes icons representing growth (a bar graph) and a gift box. The "Products & services" section includes an icon of a cloud, and the "Pain relievers" section includes an icon of a pill.](image-1)
+![image-1: A diagram illustrating the concept of gain creators, products/services, and pain relievers. The diagram is divided into three sections: "Gain creators" (red section with icons of a bar graph and a gift box), "Products & services" (white section with icons of a cloud and a gift box), and "Pain relievers" (white section with an icon of a pill).](image-1)
 ```

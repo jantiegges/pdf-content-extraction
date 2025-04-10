@@ -1,18 +1,15 @@
 ```markdown
-# 3.1 BUSINESS MODEL CANVAS
-## COST STRUCTURE (I)
-
-### Business Model Canvas
+## 3.1 BUSINESS MODEL CANVAS
+### COST STRUCTURE (I)
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon] | [image-2:A waveform icon] | [image-3:A flower icon] | [image-4:A book icon] | [image-5:A group of people icon] |
-| Key resources |  |  | Channels |  |
-| [image-6:Two hands holding a resource icon] |  |  | [image-7:A megaphone icon] |  |
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Flower icon] | [image-4: Book icon] | [image-5: People icon] |
+| Key resources | [image-6: Hands holding water icon] |  | [image-7: Megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-8:A receipt icon] | [image-9:A money bag icon] |
+| [image-8: Receipt icon] | [image-9: Money bag icon] |
 
 ### KEY QUESTIONS
 - What are the most important costs inherent in our business model?

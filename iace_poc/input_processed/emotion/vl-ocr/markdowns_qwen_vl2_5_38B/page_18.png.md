@@ -18,8 +18,7 @@
 - **Emotion**  
   - Konkreter Auslöser (Objekt, Gedanke)
   - Kurze Dauer
-  - Intensiv
-  - Objektbezogen
+  - Reaktionsähnliche Eigenschaften
 
 - **Stimmung**  
   - Subtiler, „unbewusster“

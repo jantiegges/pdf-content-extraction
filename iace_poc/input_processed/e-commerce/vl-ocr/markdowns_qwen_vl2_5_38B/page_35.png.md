@@ -4,16 +4,14 @@
 
 #### Business Model Canvas
 
-| Key partners                     | Key activities                     | Value proposition          | Customer relationships | Customer segments       |
-|-----------------------------------|------------------------------------|----------------------------|------------------------|-------------------------|
-| Content acquisition               | Publishing                        | Broad content ("hits")     |                        | Broad audience          |
-|                                   | Sales                             |                            | Channels               |                         |
-|                                   |                                    |                            | Retail network         |                         |
+| Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
+|--------------|----------------|-------------------|------------------------|-------------------|
+|              | Content acquisition<br>Publishing<br>Sales | Broad content ("hits") |  | Broad audience |
+|              | Key resources<br>Publishing knowledge<br>Sales |  | Channels<br>Retail network |  |
 
-| Key resources                    | Cost structure                    | Revenue streams            |
-|-----------------------------------|------------------------------------|----------------------------|
-| Publishing knowledge             | Publishing/ Marketing              | Wholesale revenue          |
-| Sales                            |                                    |                            |
+| Cost structure | Revenue streams |
+|----------------|-----------------|
+| Publishing/ Marketing | Wholesale revenue |
 
 #### Key Points
 

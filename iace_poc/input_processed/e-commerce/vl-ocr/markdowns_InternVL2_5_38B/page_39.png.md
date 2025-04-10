@@ -10,7 +10,11 @@
   2. **FREE** basic services with optional premium services (freemium model)
   3. Bait & Hook model, whereby a free or inexpensive initial offer lures customers in repeat purchases
 
-[image-1:Website with a free offer advertisement]
-[image-2:Microsoft Skype advertisement page]
-[image-3:WELT subscription offer page]
+[image-1:ntv website showing a free offer with a red banner]
+[image-2:Microsoft Skype website promoting free calls]
+[image-3:weltplus website offering a subscription service with a discount]
+```
+
+image-1, image-2, image-3
+```markdown
 ```

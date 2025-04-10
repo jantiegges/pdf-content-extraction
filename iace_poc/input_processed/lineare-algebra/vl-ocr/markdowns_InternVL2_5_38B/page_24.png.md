@@ -3,7 +3,7 @@
 
 ## Eigenschaften einer Basis
 
-Sei \( X \) eine Basis des \(\mathbb{K}\)-Vektorraums \( V \). Dann gilt:
+Sei \( X \) eine Basis des \( \mathbb{K} \)-Vektorraums \( V \). Dann gilt:
 
 - Entfernt man aus \( X \) einen beliebigen Vektor \( x \), dann ist \( X \setminus \{ x \} \) kein Erzeugendensystem von \( V \).
 
@@ -13,3 +13,5 @@ Sei \( X \) eine Basis des \(\mathbb{K}\)-Vektorraums \( V \). Dann gilt:
 
   Mit anderen Worten: Eine Basis von \( V \) ist eine **maximale Menge linear unabhängiger Vektoren** aus \( V \).
 ```
+
+[image-1:Slide on properties of a basis in vector spaces]

@@ -7,10 +7,12 @@
 - **Erleben**
 
 ### Ebenen der Emotionen (Reaktionstrias)
-- **physiologischer Aspekt**
-  - ZNS (Zentralnervensystem)
-  - ANS (Autonome Nervensystem)
-- **Verhaltensaspekt**
-  - **Ausdruck (expressiv)**
-  - **Handlungen (instrumentell)**
+
+#### physiologischer Aspekt
+- **ZNS** (Zentralnervensystem)
+- **ANS** (Autonome Nervensystem)
+
+#### Verhaltensaspekt
+- **Ausdruck** (expressiv)
+- **Handlungen** (instrumentell)
 ```

@@ -2,7 +2,7 @@ Was ist eine Emotion?
 
 Der Verhaltensaspekt – Zwei Teilaspekte
 
-$\text { Ausdrucksaspekt }$
+\section*{Ausdrucksaspekt}
 
 - betrifft unwillkürliches, expressives Ausdrucksverhalten, insbesondere:
   - Gesichtsausdruck (Mimik)
@@ -12,7 +12,7 @@ $\text { Ausdrucksaspekt }$
 
 [image-1:Six different facial expressions of a baby]
 
-$\text { Handlungsaspekt }$
+\section*{Handlungsaspekt}
 
 - betrifft willkürliche, instrumentelle Handlungen, wie z.B.:
   - Angriffsreaktionen
@@ -20,4 +20,4 @@ $\text { Handlungsaspekt }$
   - Vermeidungsverhalten...
   - und natürlich auch Sprache
 
-[image-2:A man and a woman in an argument]
+[image-0:A man and a woman in an argument]

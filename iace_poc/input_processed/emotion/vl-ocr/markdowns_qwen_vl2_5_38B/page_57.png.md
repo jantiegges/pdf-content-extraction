@@ -1,4 +1,4 @@
-# Zusammenfassung
+## Zusammenfassung
 
 - Emotion ist ein Reaktionssyndrom, welches sich auf der kognitiven, der physiologischen und der Verhaltensebene zeigt.
 - genaues Zusammenspiel dieser 3 Komponenten bei der Emotionsentstehung bis heute unklar.

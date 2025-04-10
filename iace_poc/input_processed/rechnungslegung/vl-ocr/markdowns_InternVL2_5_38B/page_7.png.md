@@ -15,3 +15,6 @@
   - Anwartschaftsdeckungsvfahren (Teilwertverfahren)
   - Zinssatz 6 %
 ```
+
+[image-1:Relevante Normen slide]
+```

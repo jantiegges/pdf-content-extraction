@@ -11,15 +11,15 @@ y_i &= \text{softmax}\left(\frac{q_i^T k_j}{\sqrt{D}}\right) v_i \\
 \end{aligned}
 \]
 
-This allows autoregressive Transformer inference with linear complexity and constant memory [3].
+This allows autoregressive Transformer inference with linear complexity and constant memory.
 
 ## Transformers as RNNs
 
-For autoregressive Transformers it can be shown that they are in fact RNN models. Autoregressive refers to the assumption that only past values are used to predict future values, i.e. if the sum only goes until $N = i$ in above summations) [3]. Still,
+For autoregressive Transformers it can be shown that they are in fact RNN models. Autoregressive refers to the assumption that only past values are used to predict future values, i.e. if the sum only goes until $N = i$ in above summations. Still,
 
 ## Random Feature Attention
 
-We can further build on this idea to replace the softmax and use random feature methods to approximate the softmax function. [7]
+We can further build on this idea to replace the softmax and use random feature methods to approximate the softmax function.
 
 [image-1:Logo of the organization]
 

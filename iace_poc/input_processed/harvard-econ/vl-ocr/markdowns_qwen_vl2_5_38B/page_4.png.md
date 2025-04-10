@@ -1,4 +1,3 @@
-```markdown
 # PREFERENCES AND INDIFFERENCE CURVES
 
 **Indifference curve:** A graphical representation of all bundles of goods that make an individual equally well off.
@@ -9,4 +8,3 @@ Indifference curves have two essential properties, both of which follow naturall
 
 1. Consumers prefer higher indifference curves.
 2. Indifference curves are always downward sloping.
-```

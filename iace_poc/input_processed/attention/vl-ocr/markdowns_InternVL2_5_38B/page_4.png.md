@@ -1,5 +1,7 @@
 ```markdown
-# Attentional Capture
+Attentional Capture
 
-[image-1:A crying baby lying in a crib wearing a grey onesie.]
+[image-1:A crying baby in a grey onesie lying on a cushioned surface]
 ```
+
+image-1

@@ -27,7 +27,7 @@ sowie der **rechten Seite**
 schreibt man (3.1) kürzer als:
 
 \[ 
-A \vec{x} = \vec{b}. \tag{3.2}
+A \vec{x} = \vec{b}.
 \]
 
 Ein lineares Gleichungssystem \( A \vec{x} = \vec{b} \) heißt **homogen**, wenn \( \vec{b} = \vec{0} \) und **inhomogen**, wenn \( \vec{b} \neq \vec{0} \).

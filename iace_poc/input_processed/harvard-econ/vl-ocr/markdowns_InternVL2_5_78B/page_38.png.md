@@ -1,4 +1,3 @@
-```markdown
 # TESTING PEOPLE SOCIAL PREFERENCES
 
 Saez-Stantcheva '16 survey people online (using Amazon MTurk) by asking hypothetical questions to elicit social preferences. Key findings:
@@ -8,4 +7,3 @@ Saez-Stantcheva '16 survey people online (using Amazon MTurk) by asking hypothet
 2) People put weight on whether income has been earned through effort vs. not (hard working vs. leisure lover)
 
 3) People put a lot of weight of what people would have done absent the government intervention (deserving poor vs. free loaders)
-```

@@ -1,7 +1,19 @@
 ```markdown
 # 3.1 BUSINESS MODEL CANVAS VALUE PROPOSITION (III)
 
-![image-8:Business Model Canvas with sections for Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Channels, Key Resources, Cost Structure, and Revenue Streams]
+![image-8:Business Model Canvas](image-8:Business Model Canvas)
+
+- **Key partners**
+- **Key activities**
+- **Value proposition**
+- **Customer relationships**
+- **Customer segments**
+- **Key resources**
+- **Channels**
+- **Cost structure**
+- **Revenue streams**
+
+---
 
 ## NEWNESS
 - Some value propositions satisfy an entirely new set of needs that customers previously did not perceive because there was no similar offering
@@ -16,4 +28,10 @@
 
 ## "GETTING THE JOB DONE"
 - Value can be created simply by helping customers get certain jobs done
+
+---
+
+ELECTRONIC COMMERCE | 2023 | CHAPTER 3
 ```
+
+image-8:Business Model Canvas

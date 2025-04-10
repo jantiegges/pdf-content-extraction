@@ -2,14 +2,8 @@
 
 ### Market Equilibrium
 
-- **Market Equilibrium**: The point where the supply and demand curves intersect, indicating the price and quantity at which the market clears.
-  
-- **Consumer Surplus**: The area between the demand curve and the market price, representing the benefit consumers receive from paying less than the maximum price they are willing to pay.
-
-- **Producer Surplus**: The area between the supply curve and the market price, representing the benefit producers receive from selling at a price higher than the minimum they are willing to accept.
-
-- **Deadweight Burden Triangle**: Represents the loss of economic efficiency when the equilibrium outcome is not achieved, often due to market interventions such as taxes or subsidies.
-
-- **Inefficient Quantity (Q)**: Quantity at which the market is not in equilibrium, leading to a deadweight loss.
-
-- **Equilibrium Quantity (Q\*)**: Quantity at which the market is in equilibrium, maximizing total surplus.
+- **Consumer Surplus**: The area above the equilibrium price (P*) and below the demand curve (D(p)).
+- **Producer Surplus**: The area below the equilibrium price (P*) and above the supply curve (S(p)).
+- **Market Equilibrium**: The point where the supply and demand curves intersect, denoted as Q*.
+- **Deadweight Burden Triangle**: Represents the inefficiency in the market, shown as the shaded area between the supply and demand curves beyond the equilibrium point.
+- **Inefficient Quantity (Q)**: Quantity at which the market is not in equilibrium, leading to inefficiency.

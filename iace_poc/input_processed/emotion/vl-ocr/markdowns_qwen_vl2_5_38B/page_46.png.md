@@ -6,9 +6,8 @@
   - Ärger führt zur „Erhitzung“,
   - Furcht ließ „erkalten“.
 
-![image-1: Diagramm der Herzfrequenzänderung und Temperaturänderung bei verschiedenen Emotionen (Ärger, Furcht, Trauer, Fröhlichkeit, Überraschung, Ekel)](image-1.png)
+![image-1: Diagramm der Herzfrequenzänderung und Temperaturänderung bei verschiedenen Emotionen](image-1.png)
 
-- **Herzfrequenzänderung [Schläger/min]**: Die Herzfrequenzänderung wird auf der linken y-Achse dargestellt.
-- **Temperaturänderung [Grad]**: Die Temperaturänderung wird auf der rechten y-Achse dargestellt.
-- **Emotionen**: Ärger, Furcht, Trauer, Fröhlichkeit, Überraschung, Ekel.
+- **Herzfrequenzänderung [Schläger/min]**
+- **Temperaturänderung [Grad]**
 ```

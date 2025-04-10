@@ -4,7 +4,7 @@
 
 ### Definition 3.1 (Vektorraum)
 
-Ein **K-Vektorraum** \( V := (V; +, \cdot) \) besteht aus einer Menge \( V \neq \emptyset \), deren Elemente **Vektoren** genannt werden, sowie zwei Operationen: einer **(Vektor)addition** \( +: V \times V \to V \) und einer **Skalarmultiplikation** \( \cdot: K \times V \to V \).
+Ein **K**-Vektorraum \( V := (V; +, \cdot) \) besteht aus einer Menge \( V \neq \emptyset \), deren Elemente **Vektoren** genannt werden, sowie zwei Operationen: einer **(Vektor)addition** \( +: V \times V \to V \) und einer **Skalarmultiplikation** \( \cdot: K \times V \to V \).
 
 Dabei müssen folgende Regeln gelten:
 

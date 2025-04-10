@@ -2,7 +2,7 @@
 # Wie entstehen Emotionen?
 ## kognitiv-psychophys. Emotionstheorien
 
-### Teil I
+**TEIL I**
 
 - **Cannon-Bard-Theorie** (Cannon, 1927)
   - Drei Punkte aus Cannons Kritik an der James-Lange-Theorie:
@@ -13,5 +13,7 @@
 - Emotionen haben einen **zentralnervösen Ursprung**
 - Richtung und Qualität bedingt durch kortikale Reaktionen und **Gedanken**
 
-[image-1: Diagram showing the process of emotional response according to the Cannon-Bard Theory. It includes steps: Erregender Reiz (Stimulus), Gehirnaktivierung und Verarbeitung (Brain activation and processing), leading to Erregung (Arousal), Verhalten (Behavior), and Emotionale Erfahrung (Emotional Experience).]
+[image-1: Diagram showing the Cannon-Bard Theory process with steps: Erregender Reiz, Gehirnaktivierung und Verarbeitung, leading to Erregung, Verhalten, and Emotionale Erfahrung]
 ```
+
+image-1: Diagram showing the Cannon-Bard Theory process with steps: Erregender Reiz, Gehirnaktivierung und Verarbeitung, leading to Erregung, Verhalten, and Emotionale Erfahrung.

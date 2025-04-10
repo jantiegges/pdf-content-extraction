@@ -1,11 +1,11 @@
 ```markdown
-# Ausweis Gesamtergebnis
+## Ausweis Gesamtergebnis
 
 - Für das Gesamtergebnis ergibt sich folgendes Schema (IAS 19.120):
 
 | Periode                     | t1         | t2         |
 |-----------------------------|------------|------------|
-| Dienstzeitaufwand der Periode |            |            |
+| **Dienstzeitaufwand der Periode** |
 | laufender Dienstzeitaufwand | 5.714,29   | 7.000,00   |
 | +/- nachzuverrechnender Dienstzeitaufwand |            |            |
 | +/- Abgeltungen             |            |            |

@@ -11,3 +11,8 @@
 ## Emotion als Information
 - Emotionen resultieren aus Bewertungsprozessen
 ```
+
+[image-1:Logo of TU Berlin with text "PFI WiSe21/22 TEIL I"]
+```markdown
+![Logo of TU Berlin with text "PFI WiSe21/22 TEIL I"](image-1)
+```

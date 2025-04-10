@@ -10,4 +10,4 @@
       - Pauschal darf eine Restlaufzeit von 15 Jahren angenommen werden
 - Deutsches Steuerrecht (§ 6a EStG)
   - Anwartschaftsdeckungsverfahren (Teilwertverfahren)
-  - Zinssatz $6 \%$
+  - Zinssatz 6 %

@@ -5,30 +5,32 @@ $(A$ quadratisch mit vollem Rang)
 
 $$
 \begin{bmatrix}
-1 & * & * & \dots & * & * & | & * \\
-0 & * & * & \dots & * & * & | & * \\
-0 & * & * & \dots & * & * & | & * \\
-\vdots & \vdots & \vdots & \ddots & \vdots & \vdots & | & \vdots \\
-0 & * & * & \dots & * & * & | & * \\
-0 & * & * & \dots & * & * & | & *
+0 & \begin{bmatrix}
+1 & * & * & \dots & * & * \\
+0 & * & * & \dots & * & * \\
+0 & * & * & \dots & * & * \\
+\vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
+0 & * & * & \dots & * & * \\
+0 & * & * & \dots & * & *
+\end{bmatrix}
 \end{bmatrix}
 \rightarrow
 \begin{bmatrix}
-1 & 0 & * & \dots & * & * & | & * \\
-0 & 1 & * & \dots & * & * & | & * \\
-0 & 0 & * & \dots & * & * & | & * \\
-\vdots & \vdots & \vdots & \ddots & \vdots & \vdots & | & \vdots \\
-0 & 0 & * & \dots & * & * & | & * \\
-0 & 0 & * & \dots & * & * & | & *
+1 & 0 & * & \dots & * & * \\
+0 & 1 & * & \dots & * & * \\
+0 & 0 & * & \dots & * & * \\
+\vdots & \vdots & \vdots & \ddots & \vdots & \vdots \\
+0 & 0 & * & \dots & * & * \\
+0 & 0 & * & \dots & * & *
 \end{bmatrix}
 \rightarrow \dots \rightarrow
 \begin{bmatrix}
-1 & 0 & 0 & \dots & 0 & 0 & | & * \\
-0 & 1 & 0 & \dots & 0 & 0 & | & * \\
-0 & 0 & 1 & \dots & 0 & 0 & | & * \\
-\vdots & \vdots & \vdots & \ddots & \vdots & \vdots & | & \vdots \\
-0 & 0 & 0 & \dots & 1 & 0 & | & * \\
-0 & 0 & 0 & \dots & 0 & 1 & | & *
+1 & 0 & 0 & \dots & 0 & 0 & * \\
+0 & 1 & 0 & \dots & 0 & 0 & * \\
+0 & 0 & 1 & \dots & 0 & 0 & * \\
+\vdots & \vdots & \vdots & \ddots & \vdots & \vdots & \vdots \\
+0 & 0 & 0 & \dots & 1 & 0 & * \\
+0 & 0 & 0 & \dots & 0 & 1 & *
 \end{bmatrix}
 $$
 

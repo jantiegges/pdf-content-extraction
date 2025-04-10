@@ -1,20 +1,7 @@
 ```markdown
-**Wie entstehen Emotionen?**
-Kognitive Bewertungstheorien
-
-**TEIL I**
-
 - Was in der Theorie von Schachter und Singer kognitiv bewertet wird, ist die Ursache der eigenen (unspezifischen) physiologischen Erregung. Die Bewertung wiederum erzeugt den emotionalen Zustand
 
-[image-0:Diagram showing the emotional state of participants based on physiological reactions and information provided]
-
-- Vpn mit Salzlösungs-injektion
-  - ohne Information über physiologische Reaktion
-  - richtig informiert über physiologische Reaktion
-    - emotionaler Zustand der Versuchspersonen wird nicht durch das Verhaltensmodell des Helfers beeinflusst
-
-- Vpn mit Adrenalin-injektion
-  - ohne Information über physiologische Reaktion
-  - falsch informiert über physiologische Reaktion
-    - emotionaler Zustand der Versuchspersonen ahmt das Verhaltensmodell des Helfers nach
+![image-0:Flowchart showing the emotional state of participants based on physiological reactions and information provided. The chart is divided into two main columns: one for participants with saline injection and one for participants with adrenaline injection. Each column is further divided into subcategories based on the information given about physiological reactions.](image-0.png)
 ```
+
+image-0:Flowchart showing the emotional state of participants based on physiological reactions and information provided. The chart is divided into two main columns: one for participants with saline injection and one for participants with adrenaline injection. Each column is further divided into subcategories based on the information given about physiological reactions.

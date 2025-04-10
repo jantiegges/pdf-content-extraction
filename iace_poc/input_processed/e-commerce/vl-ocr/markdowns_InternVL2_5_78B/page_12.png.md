@@ -1,8 +1,6 @@
 ```markdown
 ## 3.1 BUSINESS MODEL CANVAS CHANNELS (III)
 
-[image-1: Business Model Canvas focusing on Channels]
-
 ### Channel types
 
 - **Own**
@@ -33,4 +31,6 @@
 
 5. **After sales**
    - How do we provide post-purchase customer support?
+
+[image-12: Business Model Canvas Channels diagram]
 ```

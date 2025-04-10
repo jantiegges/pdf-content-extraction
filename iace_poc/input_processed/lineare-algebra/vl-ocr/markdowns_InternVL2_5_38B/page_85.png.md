@@ -13,7 +13,7 @@ Das bedeutet wiederum, dass man die eindeutige Lösbarkeit eines linearen Gleich
 
 ---
 
-**Bestimmen Sie alle \( \alpha \in \mathbb{R} \), für die das LGS \( A \vec{x} = \vec{b} \) mit**
+Bestimmen Sie alle \(\alpha \in \mathbb{R}\), für die das LGS \( A \vec{x} = \vec{b} \) mit
 
 \[ 
 A = \begin{bmatrix}
@@ -23,5 +23,9 @@ A = \begin{bmatrix}
 \end{bmatrix} 
 \]
 
-und beliebigem \( \vec{b} \in \mathbb{R}^3 \) eine eindeutige Lösung besitzt
+und beliebigem \(\vec{b} \in \mathbb{R}^3\) eine eindeutige Lösung besitzt
+```
+
+[image-1:Slide on determinants and rank in linear algebra]
+```markdown
 ```

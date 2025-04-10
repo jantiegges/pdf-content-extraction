@@ -1,6 +1,6 @@
 ```markdown
-# Lineare Gleichungssysteme
-## Ermittlung der Lösung
+Lineare Gleichungssysteme  
+Ermittlung der Lösung
 
 Trainieren Sie den Gauß-Algorithmus:
 
@@ -25,13 +25,15 @@ A = \begin{bmatrix}
 2. Bestimmen Sie die Lösungen von
 
 \[
-\begin{align*}
+\begin{aligned}
 6x_1 + 4x_2 + 8x_3 + 17x_4 &= -20 \\
 3x_1 + 2x_2 + 5x_3 + 8x_4 &= -8 \\
 3x_1 + 2x_2 + 7x_3 + 7x_4 &= -4 \\
 2x_3 - x_4 &= 4
-\end{align*}
+\end{aligned}
 \]
 
-3. Wie viele Lösungen besitzt das LGS \(\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \end{bmatrix} = \begin{bmatrix} 0 \\ 1 \end{bmatrix}\)?
+3. Wie viele Lösungen besitzt das LGS \(\begin{bmatrix} 1 & 2 \\ 2 & 4 \end{bmatrix} \begin{bmatrix} x_1 \\ x_2 \end{bmatrix} = \begin{bmatrix} 0 \\ 1 \end{bmatrix} \)?
 ```
+
+[image-1:Matrix A and vector b for linear equations]

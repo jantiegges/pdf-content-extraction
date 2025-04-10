@@ -3,7 +3,7 @@
 
 - **IAS 19 „Leistungen an Arbeitnehmer“**
   - Anwartsbarwertverfahren
-  - Zinssatz für langfristige Industrieanleihen bester Bonität
+  - Zinssatz für langfristige Industrianleihen bester Bonität
 
 - **HGB (§ 253 HGB)**
   - Anwartsbarwert- oder Anwartschaftsdeckungsverfahren (Teilwertverfahren)

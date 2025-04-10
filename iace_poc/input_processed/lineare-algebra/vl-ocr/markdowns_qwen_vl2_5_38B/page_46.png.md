@@ -1,6 +1,5 @@
-```markdown
-# Matrizen und lineare Abbildungen
-## Lineare Abbildungen von $\mathbb{K}^n$ nach $\mathbb{K}^m$
+### Matrizen und lineare Abbildungen
+#### Lineare Abbildungen von $\mathbb{K}^n$ nach $\mathbb{K}^m$
 
 Auf Seite 140 hatten wir bereits bestätigt, dass Abbildungen der Form
 
@@ -11,6 +10,8 @@ $$
 linear sind.
 
 Es stellt sich nun heraus, dass sich **jede** lineare Abbildung von $\mathbb{K}^n$ nach $\mathbb{K}^m$ in dieser Form schreiben lässt.
+
+---
 
 ### Satz 3.15
 
@@ -25,4 +26,3 @@ In den Spalten $\vec{a}_j$ von $A$ stehen dabei gerade die Bilder der Einheitsve
 $$
 \vec{a}_j = A\vec{e}_j \qquad (j = 1, \dots, n).
 $$
-```

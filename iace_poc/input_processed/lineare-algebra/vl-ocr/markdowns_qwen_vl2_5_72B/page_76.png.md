@@ -1,4 +1,4 @@
-Determinanten
+# Determinanten
 
 Die Determinante ist eine Abbildung, die einer quadratischen Matrix $A \in \mathbb{K}^{n \times n}$ eine Zahl zuordnet. Sie wird u. A. benutzt um
 
@@ -6,6 +6,6 @@ Die Determinante ist eine Abbildung, die einer quadratischen Matrix $A \in \math
 * die lineare Unabhängigkeit von $n$ Vektoren,
 * die Veränderung von Flächen/Volumina bei Anwendung der Abbildung $A$ zu beschreiben.
 
-Historisches zum Determinantenbegriff
+## Historisches zum Determinantenbegriff
 
 Determinanten mit $n=2$ wurden erstmals am Ende des 16. Jh. von Cardano, größere ca. 100 Jahre später von Leibniz behandelt. Ein moderner axiomatischer Ansatz (1864) geht auf Weierstraß zurück.

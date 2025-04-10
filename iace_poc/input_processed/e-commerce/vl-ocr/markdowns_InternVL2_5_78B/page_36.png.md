@@ -11,4 +11,4 @@
 - Multi-sided platform that serves and connects authors and readers with a Long-Tail of user-generated niche content
 ```
 
-Note: The image description is based on the content of the slide, specifically the Business Model Canvas for Lulu.com.
+Note: The image description is based on the content within the blue bounding box labeled as 1.

@@ -2,7 +2,7 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## CUSTOMER SEGMENTS (III)
 
-![image-5:Business Model Canvas](image-url)
+![image-5:Business Model Canvas](image-5.png)
 
 - **MASS MARKET**
   - Does not distinguish between different customer segments
@@ -19,3 +19,5 @@
 - **MULTI-SIDED PLATFORMS**
   - Organizations that serve two or more interdependent customer segments and all segments are required to make the business model work
 ```
+
+image-5:Business Model Canvas

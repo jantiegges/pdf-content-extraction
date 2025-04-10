@@ -1,4 +1,3 @@
-```markdown
 # Lineare Gleichungssysteme
 ## Gauß- vs. Gauß-Jordan-Verfahren
 
@@ -19,4 +18,3 @@ A X = B,
 $$
 
 wobei $ X \in \mathbb{R}^{n \times \ell} $ gesucht ist, und $ B \in \mathbb{R}^{n \times \ell} $ als Spalten gerade die rechten Seiten $ \vec{b}_i $ enthält.
-```

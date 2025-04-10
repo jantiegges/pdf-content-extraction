@@ -6,9 +6,9 @@
 
 ### „akuter“ Zustand
 - **Situative Furcht**
-  [image-1: Eine Person zeigt Angst und schreit, während eine andere Person eine bedrohliche Geste macht.]
+  [image-1: Eine Person, die erschrocken und ängstlich aussieht, während eine andere Person eine Hand erhoben hat.]
 
 ### allgemeine, persönliche Disposition / Eigenschaft
 - **Ängstlichkeit**
-  [image-2: Ein kleines Kind klammert sich an den Beinbereich einer Person und schaut ängstlich.]
+  [image-0: Ein kleines Kind, das sich an einem Erwachsenen festhält und besorgt wirkt.]
 ```

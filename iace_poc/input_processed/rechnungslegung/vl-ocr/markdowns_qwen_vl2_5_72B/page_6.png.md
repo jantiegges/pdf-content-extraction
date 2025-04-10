@@ -5,5 +5,3 @@
 ### Lerneinheit 35: Bilanzierung von Pensionsplänen
 
 Literatur: Pellens, Fülbier, Gassen und Sellhorn, Internationale Rechnungslegung, Kapitel 14
-
-[image-1: Humboldt-Universität zu Berlin logo]

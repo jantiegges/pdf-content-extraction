@@ -1,6 +1,6 @@
 ```markdown
 # Matrizen und lineare Abbildungen
-_Anleitung zum Falk-Schema_
+Anleitung zum Falk-Schema
 
 Nur die grau markierte Zeile bzw. Spalte von \( A \) und \( B \) geht in die Berechnung von \( c_{i,j} \) ein. Folgendes Vorgehen:
 
@@ -13,3 +13,5 @@ Berechnen Sie für
 
 die Produkte \( AB \) und \( BA \) und vergleichen Sie die Ergebnisse. Was können Sie aus dem Vergleich schließen?
 ```
+
+[image-1:Slide showing matrix multiplication instructions and example matrices A and B]

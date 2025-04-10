@@ -1,4 +1,3 @@
-```markdown
 # 3.1 BUSINESS MODEL CANVAS
 ## KEY RESOURCES (I)
 
@@ -9,4 +8,3 @@
 - Our distribution channels?
 - Customer relationships?
 - Revenue streams?
-```

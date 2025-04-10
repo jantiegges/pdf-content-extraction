@@ -7,28 +7,7 @@ Zwei Vektoren, $\vec{a} = [a_j]_{j=1}^n$ und $\vec{b} = [b_j]_{j=1}^n \in \mathb
 Nullvektor und inverse Vektoren sind im $\mathbb{K}^n$ gegeben durch
 
 $$
-\vec{0} =
-\begin{bmatrix}
-0 \\
-0 \\
-\vdots \\
-0
-\end{bmatrix}
-\quad \text{bzw.} \quad
--\vec{a} =
-\begin{bmatrix}
--a_1 \\
--a_2 \\
-\vdots \\
--a_n
-\end{bmatrix},
-\text{ falls } \vec{a} =
-\begin{bmatrix}
-a_1 \\
-a_2 \\
-\vdots \\
-a_n
-\end{bmatrix}.
+\vec{0} = \begin{bmatrix} 0 \\ 0 \\ \vdots \\ 0 \end{bmatrix} \quad \text{bzw.} \quad -\vec{a} = \begin{bmatrix} -a_1 \\ -a_2 \\ \vdots \\ -a_n \end{bmatrix}, \text{ falls } \vec{a} = \begin{bmatrix} a_1 \\ a_2 \\ \vdots \\ a_n \end{bmatrix}.
 $$
 
 ---

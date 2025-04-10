@@ -3,15 +3,15 @@
 
 Let us assign new variables to represent each of these different roles:
 
-- $ \rightarrow query: \ q_i = x_i $
-- $ \rightarrow key: \ k_i = x_i $
-- $ \rightarrow value: \ v_i = x_i $
+- $ \rightarrow query: \, q_i = x_i $
+- $ \rightarrow key: \, k_i = x_i $
+- $ \rightarrow value: \, v_i = x_i $
 
 In addition, we introduce learnable parameters $ W_{\{k, q, v\}} $ to allow for projections of the data that can adapt to these distinct roles:
 
-- $ query: \ q_i = W_q x_i $
-- $ key: \ k_i = W_k x_i $
-- $ value: \ v_i = W_v x_i $
+- $ query: \, q_i = W_q x_i $
+- $ key: \, k_i = W_k x_i $
+- $ value: \, v_i = W_v x_i $
 
 Resulting in
 

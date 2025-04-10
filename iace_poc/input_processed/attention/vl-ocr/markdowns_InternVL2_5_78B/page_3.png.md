@@ -1,3 +1,3 @@
 # Attentional Capture
 
-[image-2: A cross in the center of a blank slide]
+[image-1: A cross in the center of the slide]

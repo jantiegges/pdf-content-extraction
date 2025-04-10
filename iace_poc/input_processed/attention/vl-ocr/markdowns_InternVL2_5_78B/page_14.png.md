@@ -21,7 +21,7 @@ and
 
 \[ y_i = \sum_j W_{ij} v_j \]
 
-with \( W_{ij} = \text{softmax} \, w_{ij} \),
+with \( W_{ij} = \text{softmax } w_{ij} \),
 
 with scaling factor \( \sqrt{D} \) to counteract large dot-product magnitudes that would result in small gradients in the subsequent softmax computation.
 
@@ -29,5 +29,5 @@ with scaling factor \( \sqrt{D} \) to counteract large dot-product magnitudes th
 
 Matching a query to a set of available keys using dot-products (e.g. in databases) which eventually returns a matched value.
 
-[image-1: Logo of TU Berlin]
+[image-1: TU Berlin logo]
 ```

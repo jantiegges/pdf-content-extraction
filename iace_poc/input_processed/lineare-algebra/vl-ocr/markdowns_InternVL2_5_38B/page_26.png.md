@@ -19,3 +19,5 @@ Argumentieren Sie auch mit Hilfe der auf den letzten beiden Folien behandelten E
 
 Man charakterisiere die 1- und 2-dimensionalen Untervektorräume des \(\mathbb{R}^3\) geometrisch.
 ```
+
+[image-1:Slide on vector spaces and dimensions]

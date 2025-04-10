@@ -12,5 +12,5 @@ kognitiv-psychophys. Emotionstheorien
 
 Die kognitive Bewertung wird laut Becker-Carus & Wendl (2014) der Zwei-Faktoren-Theorie von Schachter & Singer zugeordnet.
 
-[image-1: Flowchart showing the process of emotional response according to the James-Lange Theory. The flowchart includes the following elements: "Erregender Reiz" (causal stimulus) leads to "Erregung" (arousal) and "Verhalten" (behavior), which then lead to "Wahrgenommene Erregung, Interpretation des Verhaltens" (perceived arousal, interpretation of behavior), resulting in "Emotionale Erfahrung" (emotional experience).]
+[image-0: Flowchart illustrating the James-Lange Theory process, showing the sequence: Erregernder Reiz (Sensory Stimulus) → Erregung (Arousal) and Verhalten (Behavior) → Wahrgenommene Erregung, Interpretation des Verhaltens (Perceived Arousal, Interpretation of Behavior) → Emotionale Erfahrung (Emotional Experience)]
 ```

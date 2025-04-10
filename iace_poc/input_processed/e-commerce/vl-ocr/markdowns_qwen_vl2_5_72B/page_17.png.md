@@ -1,6 +1,6 @@
-## 3.1 BUSINESS MODEL CANVAS
+# 3.1 BUSINESS MODEL CANVAS
 
-### REVENUE STREAMS (II)
+## REVENUE STREAMS (II)
 
 [image-1:Business Model Canvas with highlighted Revenue Streams section]
 

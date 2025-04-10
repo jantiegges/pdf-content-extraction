@@ -10,4 +10,6 @@ with input sequence $x_{1:T}$, previous elements in the target sequence $y_{1:t-
 
 $-\sum_{t=1}^{N} \log p\left(y_{t} \mid y_{1:t-1}, x_{1:T}\right)$
 
-[image-1:Heatmap with concentric circles of varying colors]
+[image-1:Logo of the institution]
+
+[image-2:Heatmap visualization]

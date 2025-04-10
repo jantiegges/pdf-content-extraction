@@ -18,3 +18,5 @@
 
 *d. h. die Determinante ist das Produkt der (Haupt-)Diagonalelemente.*
 ```
+
+[image-1:Slide showing mathematical rules for determinants in linear algebra]

@@ -29,7 +29,9 @@
   - instant access
   - no babysitter needed
 
-![image-1:Diagram showing a value proposition design with various solutions for the same customer, including dinner in town, movies on big screen, spa for couples, movie home rentals, and online visual art exhibit.]
+![image-1:Value Proposition Design for dinner in town, movies on big screen, spa for couples, movie home rentals, and online visual art exhibit]
 
-![image-2:Diagram showing a customer's pains and gains, with sections for both enjoying the moment, leads to great conversation, share moment of fun, connect with each other, waiting in line, not able to get babysitter, and not intimate enough.]
+![image-2:Customer Pains and Gains Wheel showing both enjoyed moment, leads to great conversation, share moment of fun, connect with each other, waiting in line, not able to get babysitter, not intimate enough]
 ```
+
+image-1:Value Proposition Design for dinner in town, movies on big screen, spa for couples, movie home rentals, and online visual art exhibit, image-2:Customer Pains and Gains Wheel showing both enjoyed moment, leads to great conversation, share moment of fun, connect with each other, waiting in line, not able to get babysitter, not intimate enough]

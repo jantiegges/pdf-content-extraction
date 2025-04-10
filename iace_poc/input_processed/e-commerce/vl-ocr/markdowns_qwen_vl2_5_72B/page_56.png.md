@@ -2,28 +2,6 @@
 
 ## Same Customer, Different Solutions
 
-[image-1: Value Proposition Canvas for different customer solutions]
+[image-1: A diagram illustrating various value propositions for different customer solutions, including dinner in town, movies on a big screen, spa for couples, movie website, movie home rentals, and online visual art exhibit.]
 
-[image-2: Customer Experience Wheel]
-
-$\text{Ideal for conversation}$
-
-$\text{Intimate setting}$
-
-$\text{Stress relief}$
-
-$\text{Choose time to go}$
-
-$\text{Home comfort}$
-
-$\text{Control of experience}$
-
-$\text{Instant access}$
-
-$\text{Both enjoyed moment}$
-
-$\text{Waiting in line}$
-
-$\text{Not able to get babysitter}$
-
-$\text{Not intimate enough}$
+[image-2: A circular diagram showing the outcomes of different customer experiences, highlighting positive aspects like leading to great conversation and negative aspects like waiting in line.]

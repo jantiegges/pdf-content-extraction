@@ -3,7 +3,7 @@
 ## Complexity
 
 | Layer | (a) Complexity per Layer | (b) Sequential Operations | (c) Max. Path Length |
-| --- | --- | --- | --- |
+|---|---|---|---|
 | Self-Attention | $O(N^2 \cdot D)$ | $O(1)$ | $O(1)$ |
 | Recurrent | $O(N \cdot D^2)$ | $O(N)$ | $O(N)$ |
 | Convolutional | $O(K \cdot N \cdot D^2)$ | $O(1)$ | $O(\log_k N)$ |
@@ -18,4 +18,4 @@ Max. Path Length: shortest path between first encoder input and last decoder out
 
 (c) Self-attention reduces maximal path length between long range dependencies of input and output (attending all elements at the same time).
 
-[image-1:Heatmap showing the attention weights in a transformer model]
+[image-1:Heatmap visualization of attention scores]

@@ -8,16 +8,12 @@ diskreter vs. dimensionaler Ansatz
   - Arousal – Erregungskomponente / Energiemobilisierung, hohe Erregung – keine Erregung
   - Valenz – Bewertungskomponente, positiv (angenehm) vs. negativ
 
-### [image-1:Arousal-Valenz-Diagramm]
-- **Achse 1 (Horizontal): Valenz**
-  - Links: Negativ (unangenehm)
-  - Rechts: Positiv (angenehm)
-- **Achse 2 (Vertikal): Activation**
-  - Oben: Hohe Erregung (Activation)
-  - Unten: Niedrige Erregung (Deactivation)
-- **Quadranten:**
-  - Oben links: Unpleasant (unangenehm, hoch erregt)
-  - Oben rechts: Pleasant (angenehm, hoch erregt)
-  - Unten links: Unpleasant (unangenehm, niedrig erregt)
-  - Unten rechts: Pleasant (angenehm, niedrig erregt)
+### [image-1: Diagramm der Core Affects]
+```markdown
+| Valenz | (unangenehm) | Activation |
+|--------|--------------|------------|
+|        | Unpleasant   |            |
+|        |              | Deactivation |
+|        | Arousal      |            |
+```
 ```

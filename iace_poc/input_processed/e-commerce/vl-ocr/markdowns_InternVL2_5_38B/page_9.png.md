@@ -24,3 +24,5 @@
 ### ACCESSIBILITY
 - Making products and services available to customers who previously lacked access to them
 ```
+
+[image-1:Berlin logo]

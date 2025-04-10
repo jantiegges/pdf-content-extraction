@@ -2,7 +2,7 @@
 
 ## CUSTOMER RELATIONSHIPS (I)
 
-[image-1:Business Model Canvas with highlighted Customer Relationships section]
+![image-1:Business Model Canvas with highlighted Customer Relationships section]
 
 ### KEY QUESTIONS
 - What type of relationship does each of our customer segments expect us to establish and maintain with them?

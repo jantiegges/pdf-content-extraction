@@ -18,3 +18,7 @@ heißen *j-ter* \((n\text{-dimensionaler})\) **Einheitsvektor** des \(\mathbb{K}
 
 Zwei Vektoren im \(\mathbb{R}^2\) bilden genau dann eine Basis des \(\mathbb{R}^2\), wenn sie nicht auf einer Geraden liegen. Dreie Vektoren im \(\mathbb{R}^3\) bilden genau dann eine Basis des \(\mathbb{R}^3\), wenn sie nicht in einer Ebene liegen.
 ```
+
+[image-1:Slide on vector spaces and bases in \(\mathbb{K}^n\)]
+```markdown
+```

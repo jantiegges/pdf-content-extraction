@@ -2,7 +2,7 @@
 
 ## VALUE PROPOSITION (I)
 
-![image-1:Business Model Canvas with icons representing key partners, key activities, key resources, value proposition, customer relationships, customer segments, channels, cost structure, and revenue streams]
+![image-1:Business Model Canvas with icons representing key partners, key activities, key resources, value proposition, customer relationships, channels, customer segments, cost structure, and revenue streams]
 
 ### KEY QUESTIONS
 - What value do we deliver to the customer?

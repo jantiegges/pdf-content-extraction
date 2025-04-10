@@ -1,14 +1,14 @@
 ```markdown
-# Merkmale von Emotionen
+Merkmale von Emotionen
 
 - Diese Phänomene haben folgende Merkmale gemeinsam:
   - aktuelle (,"akute") psychische Zustände von Personen
 
 - ,,"akuter" Zustand
-  - situative Furcht
-    [image-1:A black and white image of a person screaming in fear]
+  - [image-1:Situative Furcht]
 
 - allgemeine, persönliche Disposition / Eigenschaft
-  - Ängstlichkeit
-    [image-0:A color image of a child clinging to an adult's leg]
+  - [image-0:Ängstlichkeit]
 ```
+
+image-1, image-0

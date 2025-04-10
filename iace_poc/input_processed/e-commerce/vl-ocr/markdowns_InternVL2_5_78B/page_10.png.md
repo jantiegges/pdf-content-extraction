@@ -3,7 +3,7 @@
 
 ### CHANNELS (I)
 
-[image-1: Business Model Canvas with sections labeled: Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, Revenue streams]
+[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, and Revenue streams]
 
 ### KEY QUESTIONS
 

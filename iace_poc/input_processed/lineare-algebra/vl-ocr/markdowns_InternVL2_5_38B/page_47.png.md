@@ -10,3 +10,11 @@ Machen Sie sich die Aussage von Satz 3.15 klar, indem Sie
 - die Beziehung \( \vec{a}_j = A\vec{e}_j \) bestätigen,
 - die beiden genannten Teilschritte zu einer Gesamtargumentation zusammenfügen.
 ```
+
+[image-1:Slide on matrices and linear transformations]
+```markdown
+Oliver Ernst (Numerische Mathematik)  
+Mathematik I  
+Wintersemester 2015/16  
+143 / 303
+```

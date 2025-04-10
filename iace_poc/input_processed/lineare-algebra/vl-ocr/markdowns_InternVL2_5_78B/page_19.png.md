@@ -1,8 +1,8 @@
 ```markdown
 # Vektorräume
-## Linearkombinationen, lineare Hüllen
+## Linearkombinationen, lineare Hülle
 
-Die lineare Hülle span(X) ist also gerade die Menge aller Linearkombinationen von Vektoren aus X.
+Die lineare Hülle span(X) ist also geräde die Menge aller Linearkombinationen von Vektoren aus X.
 
 - span{**v**} = {λ**v** : λ ∈ **K**},
 - span{**v**, **w**} = {λ**v** + μ**w** : λ, μ ∈ **K**}

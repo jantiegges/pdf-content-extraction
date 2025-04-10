@@ -15,5 +15,5 @@
 - When customers seek a specific emotional state
 - Examples: feeling good, feeling secure, seeking peace of mind,...
 
-![image-1: A diagram illustrating customer jobs, gains, and pains. The diagram is divided into three sections: "Customer jobs" (red), "Gains" (white with a smiling face), and "Pains" (white with a frowning face). The sections are connected by a central figure representing a customer.](image-1)
+![image-1: A diagram illustrating customer jobs, gains, and pains. The diagram is divided into three sections: "Gains" (positive outcomes), "Pains" (negative outcomes), and "Customer Jobs" (the tasks or problems customers are trying to solve). The "Customer Jobs" section is highlighted in red, indicating its importance.](image-1)
 ```

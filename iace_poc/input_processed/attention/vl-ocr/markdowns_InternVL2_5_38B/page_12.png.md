@@ -18,5 +18,7 @@ This does not enforce a temporal structure of the sequence but it naturally emer
 
 → growing evidence that “attention is not explanation” [11]
 
-[image-0:Attention heatmap showing alignment between source and target tokens during translation]
+[image-0:Attention heatmap showing translation focus between French and English tokens]
 ```
+
+image-0:Attention heatmap showing translation focus between French and English tokens

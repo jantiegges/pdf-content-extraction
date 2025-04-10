@@ -11,3 +11,8 @@ First unit consumed generates utility \( v'(0) = D^{-1}(0) \) and hence surplus 
 
 ⇒ Consumer surplus can be measured as area below the demand curve and above the price horizontal line
 ```
+
+[image-1:Graph showing the relationship between price and quantity demanded, illustrating consumer surplus as the area below the demand curve and above the price line.]
+```markdown
+[image-1:Graph showing the relationship between price and quantity demanded, illustrating consumer surplus as the area below the demand curve and above the price line.]
+```

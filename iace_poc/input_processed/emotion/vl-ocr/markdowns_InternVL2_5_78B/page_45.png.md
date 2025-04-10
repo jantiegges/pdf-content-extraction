@@ -11,7 +11,7 @@ Drei Punkte aus Cannons Kritik an der James-Lange-Theorie:
 - Reaktionen des ANS **zu langsam** für die schnelle emotionale Reaktion
 
 - Emotionen haben einen **zentralnervösen Ursprung**
-- Richtung und Qualität bedingt durch kortikale Reaktionen und Gedanken
+- Richtung und Qualität bedingt durch **kortikale Reaktionen und Gedanken**
 
-[image-1: Diagram illustrating the Cannon-Bard Theory, showing the simultaneous occurrence of an external stimulus leading to brain activation and processing, resulting in physiological arousal, bodily changes, and emotional experience.]
+[image-1: Diagram illustrating the Cannon-Bard Theory, showing the simultaneous occurrence of neural activation, experience, and physiological changes.]
 ```

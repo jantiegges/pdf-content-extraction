@@ -1,5 +1,5 @@
 ```markdown
-# Beispiel Nettozinsaufwand
+## Beispiel Nettozinsaufwand
 
 - **Abwandlung des Ausgangsbeispiels:** In Periode 1 führt das Unternehmen dem Pensionsfonds lediglich drei Viertel des Barwerts der in der Periode zusätzlich erdienten Pensionsansprüche zu.
 - **Damit ergibt sich folgende Nettoschuld:**

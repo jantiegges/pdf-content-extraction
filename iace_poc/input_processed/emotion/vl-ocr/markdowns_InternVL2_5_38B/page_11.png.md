@@ -10,7 +10,7 @@
   Muskeltonusveränderungen,
   Veränderungen der Gefäßweite, etc.)
 
-- **Peripher-physiologische Veränderungen sind z.B.:**
+- **Peripherer-physiologische Veränderungen sind z.B.:**
   - Veränderung der **peripheren Durchblutung** (Erröten / Erblassen)
   - Veränderung der **Herzschlagfrequenz**
   - Veränderung der **Atmung**
@@ -18,3 +18,5 @@
 
 [image-1:Diagram showing the brain and physiological responses to emotions, including connections to the visual cortex, amygdala, thalamus, and other brain regions, with indicators for heart rate, muscle contraction, and blood pressure.]
 ```
+
+image-1

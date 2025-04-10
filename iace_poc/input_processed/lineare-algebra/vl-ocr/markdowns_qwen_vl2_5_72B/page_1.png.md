@@ -10,6 +10,6 @@ Wintersemester 2015/16
 
 [image-1:QR code and logo for TU Chemnitz Mathematics]
 
-Mathematik!
+$\text { Mathematik! }$
 
 TU Chemnitz

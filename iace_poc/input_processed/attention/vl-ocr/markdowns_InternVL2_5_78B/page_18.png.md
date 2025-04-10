@@ -5,16 +5,22 @@
 Typical scenario for Transformers are sequence-to-sequence tasks, e.g. machine translation, which use an encoder-decode structure to encode the input sentence and also the translated sentence during training time.
 
 ## Encoder
-1. **embedding and positional encoding of input token**
-2. **subsequently pass through all \( N = 6 \) Transformer blocks**
-3. **route encoder output to the encoder**
+(i) embedding and positional encoding of input token
 
-[image-0: Diagram of Transformer architecture showing encoder and decoder blocks, including embedding, positional encoding, multi-head attention, and feed-forward layers.]
+(ii) subsequently pass through all \( N = 6 \) Transformer blocks
+
+(iii) route encoder output to the encoder
 
 ## Decoder
-1. **embedding and positional encoding of output token (partially masked)**
-2. **subsequently pass through all \( N = 6 \) Transformer blocks**
-3. **Transformer encoder blocks additionally received inputs from the encoder that inform the translation**
-4. **final linear layer and softmax over all tokens**
-5. **select most likely next translated token and feed back to the decoder**
+(i) embedding and positional encoding of output token (partially masked)
+
+(ii) subsequently pass through all \( N = 6 \) Transformer blocks
+
+(iii) Transformer encoder blocks additionally received inputs from the encoder that inform the translation
+
+(iv) final linear layer and softmax over all tokens
+
+(v) select most likely next translated token and feed back to the decoder
+
+[image-0: Diagram of Transformer architecture with Encoder and Decoder blocks]
 ```

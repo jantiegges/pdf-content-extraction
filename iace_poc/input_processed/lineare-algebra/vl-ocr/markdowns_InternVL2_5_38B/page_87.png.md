@@ -15,4 +15,12 @@
    2.9 Orthogonale Abbildungen
    2.10 Eigenwerte und Eigenvektoren
    2.11 Singulärwertzerlegung
+
+Oliver Ernst (Numerische Mathematik)  
+Mathematik I  
+Wintersemester 2015/16  
+183 / 303
+```
+
+[image-1:Inhaltsverzeichnis einer Vorlesung über Mathematik]
 ```

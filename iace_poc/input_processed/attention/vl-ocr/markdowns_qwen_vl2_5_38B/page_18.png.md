@@ -16,6 +16,5 @@ Typical scenario for Transformers are sequence-to-sequence tasks, e.g., machine 
 4. **final linear layer and softmax over all tokens**
 5. **select most likely next translated token and feed back to the decoder**
 
-### Diagram
-[Image-0: Diagram of the Vanilla Transformer architecture showing the encoder and decoder blocks with their respective components, including embedding, positional encoding, multi-head attention, feed-forward layers, and normalization steps.]
+[Image-0: Diagram of the Vanilla Transformer architecture showing the encoder and decoder blocks with their respective components, including input embedding, positional encoding, multi-head attention, feed-forward layers, and output probabilities.]
 ```

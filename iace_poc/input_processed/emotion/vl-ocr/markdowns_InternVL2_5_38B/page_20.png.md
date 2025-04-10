@@ -3,16 +3,16 @@
 
 - aus evolutionorientierter Sicht: Motivation eines Verhaltens auch ohne eine Einsicht in die biologische Notwendigkeit
 
-![image-1:Diagram showing the evaluation of stimuli leading to approach or avoidance behaviors.](image-1:Diagram showing the evaluation of stimuli leading to approach or avoidance behaviors.)
+![image-0:Diagram showing the evaluation of stimuli leading to approach or avoidance behaviors.](image-0.png)
 
-- Reizereignis — Bewertung
+- Reizereignis —— Bewertung
   - angenehm
     - Annäherung
       - Explorieren
         - Erwartung, Hoffnung
       - Orientierung
         - Überraschung
-      - Eingriff
+      - Eingehören
         - vertrauensvolles Akzeptieren
       - Paaren
         - Freude, Erregung
@@ -27,3 +27,5 @@
       - Erbrechen
         - Ekel
 ```
+
+image-0: Diagram showing the evaluation of stimuli leading to approach or avoidance behaviors.

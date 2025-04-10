@@ -5,11 +5,13 @@
 
 ![image-0: Diagramm zur kognitiven Bewertungstheorie von Schachter und Singer](image-0.png)
 
-### Diagramm-Erläuterung:
-- **Vpn mit Salzlösungs-injektion**: Versuchspersonen, die eine Salzlösung injiziert bekommen.
-- **Vpn mit Adrenalin-injektion**: Versuchspersonen, die Adrenalin injiziert bekommen.
-- **ohne Information über physiologische Reaktion**: Versuchspersonen, die keine Informationen über ihre physiologische Reaktion erhalten.
-- **richtig informiert über physiologische Reaktion**: Versuchspersonen, die korrekt über ihre physiologische Reaktion informiert werden.
-- **falsch informiert über physiologische Reaktion**: Versuchspersonen, die falsch über ihre physiologische Reaktion informiert werden.
-- **emotionaler Zustand der Versuchspersonen wird nicht durch das Verhaltensmodell des Helfers beeinflusst**: Der emotionale Zustand der Versuchspersonen bleibt unbeeinflusst vom Verhalten des Helfers.
-- **emotionaler Zustand der Versuchspersonen ahmt das Verhaltensmodell des Helfers nach**: Der emotionale Zustand der Versuchspersonen wird durch das Verhalten des Helfers beeinflusst.
+- **Diagramm-Erläuterung:**
+  - **Vpn mit Salzlösungs-Injektion:** Versuchspersonen erhalten eine Salzlösungsinjektion.
+  - **Vpn mit Adrenalin-Injektion:** Versuchspersonen erhalten eine Adrenalininjektion.
+  - **Verschiedene Informationsbedingungen:**
+    - **Ohne Information über physiologische Reaktion:** Versuchspersonen erhalten keine Informationen über ihre physiologische Reaktion.
+    - **Richtig informiert über physiologische Reaktion:** Versuchspersonen werden korrekt über ihre physiologische Reaktion informiert.
+    - **Falsch informiert über physiologische Reaktion:** Versuchspersonen werden falsch über ihre physiologische Reaktion informiert.
+  - **Ergebnisse:**
+    - **Emotionaler Zustand der Versuchspersonen wird nicht durch das Verhaltensmodell des Helfers beeinflusst:** Wenn Versuchspersonen nicht über ihre physiologische Reaktion informiert sind, bleibt ihr emotionaler Zustand unbeeinflusst.
+    - **Emotionaler Zustand der Versuchspersonen ahmt das Verhaltensmodell des Helfers nach:** Wenn Versuchspersonen über ihre physiologische Reaktion informiert sind (korrekt oder falsch), ähmt ihr emotionaler Zustand das Verhaltensmodell des Helfers nach.

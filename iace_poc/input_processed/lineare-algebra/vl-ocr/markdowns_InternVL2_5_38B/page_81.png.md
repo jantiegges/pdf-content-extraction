@@ -1,8 +1,4 @@
 ```markdown
-# Determinanten
-
-## Notation, Beispiele
-
 Man verwendet für Determinanten mit \( n \geq 2 \) auch folgende verkürzende Schreibweise:
 
 \[
@@ -12,15 +8,14 @@ a_{2,1} & a_{2,2} & \cdots & a_{2,n} \\
 \vdots & \vdots & \ddots & \vdots \\
 a_{n,1} & a_{n,2} & \cdots & a_{n,n}
 \end{vmatrix}
-:= \det \left( \begin{matrix}
+:= \det
+\begin{pmatrix}
 a_{1,1} & a_{1,2} & \cdots & a_{1,n} \\
 a_{2,1} & a_{2,2} & \cdots & a_{2,n} \\
 \vdots & \vdots & \ddots & \vdots \\
 a_{n,1} & a_{n,2} & \cdots & a_{n,n}
-\end{matrix} \right)
+\end{pmatrix}
 \]
-
-[image-1:Matrix notation for determinants]
 
 Berechnen Sie folgende Determinanten:
 
@@ -47,5 +42,8 @@ Berechnen Sie folgende Determinanten:
 \end{vmatrix}
 \]
 
+[image-1:Matrix notation for determinants]
 [image-0:Examples of determinants to calculate]
 ```
+
+image-1, image-0

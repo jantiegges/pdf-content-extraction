@@ -9,7 +9,7 @@ Beim Gauß-Jordan-Verfahren spart man das Rückwärts einsetzen, muss aber eine 
 Besonders vorteilhaft ist Gauß-Jordan jedochn dann, wenn es um die Lösung mehrerer LGS mit gleicher Koeffizientenmatrix \( A \in \mathbb{R}^{n \times n} \), rang(\( A \)) = \( n \), und verschiedenen rechten Seiten geht:
 
 \[
-A\vec{x} = \vec{b}_1, \quad A\vec{x} = \vec{b}_2, \quad \ldots, \quad A\vec{x} = \vec{b}_\ell
+A \vec{x} = \vec{b}_1, \quad A \vec{x} = \vec{b}_2, \quad \ldots, \quad A \vec{x} = \vec{b}_\ell
 \]
 
 Diese Aufgabe ist gleichbedeutend mit der Lösung der Matrixgleichung

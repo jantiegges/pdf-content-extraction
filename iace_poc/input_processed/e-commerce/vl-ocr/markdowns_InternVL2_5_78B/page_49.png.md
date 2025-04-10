@@ -12,9 +12,9 @@
 
 ### OBSTACLES
 - Things that prevent customers from getting started with a job or that slow them down
-  - **Example:** "I cannot afford any of the existing solutions"
+  - Example: "I cannot afford any of the existing solutions"
 
 ### RISKS (UNDESIRED POTENTIAL OUTCOMES)
 - Things that can go wrong and have important negative consequences
-  - **Example:** "A security breach would be disastrous for us"
+  - Example: "A security breach would be disastrous for us"
 ```

@@ -1,4 +1,5 @@
-![image-1:Konzepte der bilanziellen Abbildung](image-url)
+```markdown
+![image-1: Konzepte der bilanziellen Abbildung](image-1.png)
 
 # Konzepte der bilanziellen Abbildung
 
@@ -9,10 +10,17 @@
 
 ## Mögliche bilanzielle Abbildungen
 - **Bruttoausweis**
-  - **Aktiva**: Planvermögen, Unter-deckung
-  - **Passiva**: DBO
+  - **Aktiva**
+    - Planvermögen
+    - Unter-deckung
+  - **Passiva**
+    - Planvermögen
+    - DBO
 - **Nettoausweis**
   - **Aktiva**
-  - **Passiva**: Unter-deckung
+  - **Passiva**
+    - Unter-deckung
+```
 
-[Note: Replace "image-url" with the actual URL if needed.]
+image-1
+```

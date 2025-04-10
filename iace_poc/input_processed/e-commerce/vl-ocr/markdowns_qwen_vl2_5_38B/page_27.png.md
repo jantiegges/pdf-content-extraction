@@ -20,7 +20,7 @@
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon representing key partners] | [image-2:A waveform icon representing key activities] | [image-3:A plus sign icon representing value proposition] | [image-4:A book icon representing customer relationships] | [image-5:A group of people icon representing customer segments] |
+| [image-1:A handshake icon representing key partners] | [image-2:A waveform icon representing key activities] | [image-3:A plus sign with a star icon representing value proposition] | [image-4:A book icon representing customer relationships] | [image-5:A group of people icon representing customer segments] |
 | Key resources |  |  | Channels |  |
 | [image-6:Two water droplets icon representing key resources] |  |  | [image-7:A megaphone icon representing channels] |  |
 

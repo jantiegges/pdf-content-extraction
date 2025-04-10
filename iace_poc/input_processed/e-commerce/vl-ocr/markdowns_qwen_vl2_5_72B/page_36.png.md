@@ -1,8 +1,8 @@
-## 3.2 LONG TAIL BUSINESS MODELS
+## 3.2 Long Tail Business Models
 
-### EXAMPLE: LULU.COM (IV)
+### Example: Lulu.com (IV)
 
-[image-1:Business Model Canvas for Lulu.com]
+[image-1: Business Model Canvas for Lulu.com]
 
 - Lulu.com turned traditional bestseller-centric publishing model on its head by enabling anyone to publish
 - Business model is based on helping niche and amateur authors bring their work to market

@@ -32,3 +32,7 @@ _Prices change based on market conditions_
 - **Auctions**
   - Prices is determined by outcome of competitive bidding
 ```
+
+[image-19:Slide showing different pricing strategies in a business model canvas]
+```markdown
+```

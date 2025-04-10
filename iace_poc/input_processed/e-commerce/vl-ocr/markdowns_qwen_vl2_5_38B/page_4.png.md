@@ -13,15 +13,15 @@
   - they have substantially different profitabilities, or
   - they are willing to pay for different aspects of the offer.
 
-### Business Model Canvas Overview [image-1:Business Model Canvas with Customer Segments highlighted in red]
+### Business Model Canvas Elements
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-2:Handshake icon] | [image-3:Waveform icon] | [image-4:Plus and minus icons] | [image-5:Book icon] | [image-6:Person with rays icon] |
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Interconnected circles icon] | [image-4: Book icon] | [image-5: Sunburst icon] |
 | Key resources |  |  | Channels |  |
-| [image-7:Water droplets icon] |  |  | [image-8:Speaker icon] |  |
+| [image-6: Water droplets icon] |  |  | [image-7: Megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-9:Dollar sign icon] | [image-10:Money bag icon] |
+| [image-8: Dollar sign icon] | [image-9: Money bag icon] |
 ```

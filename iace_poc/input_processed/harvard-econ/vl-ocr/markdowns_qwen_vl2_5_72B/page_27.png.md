@@ -1,3 +1,3 @@
-[image-0:Market equilibrium with consumer and producer surplus]
+[image-1:Market equilibrium with consumer and producer surplus]
 
 The figure illustrates the market equilibrium where the supply curve \( S(p) \) intersects the demand curve \( D(p) \). The point of intersection is marked as the market equilibrium. The area above the equilibrium price and below the demand curve represents the consumer surplus, while the area below the equilibrium price and above the supply curve represents the producer surplus.

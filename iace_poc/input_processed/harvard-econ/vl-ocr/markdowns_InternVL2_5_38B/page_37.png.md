@@ -15,3 +15,8 @@ Standard welfarist approach is based on individual utilities. This fails to capt
 
    ⇒ Individuals should be compensated for inequalities they are not responsible for (e.g., family background, inheritance, intrinsic ability) but not for inequalities they are responsible for (being hard working vs. loving leisure)
 ```
+
+[image-1:Slide on Other Social Justice Principles]
+```markdown
+image-1:Slide on Other Social Justice Principles
+```

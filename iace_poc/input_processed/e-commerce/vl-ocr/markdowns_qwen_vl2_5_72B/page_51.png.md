@@ -1,8 +1,8 @@
-# 3.5 Value Proposition Design
+## 3.5 Value Proposition Design
 
-## Products & Services
+### Products & Services
 
-![image-1:Diagram showing the relationship between products and services, gain creators, and pain relievers]
+[image-1: A diagram illustrating the concept of products and services as gain creators and pain relievers]
 
 ### Physical/Tangible
 - Goods, such as manufactured products

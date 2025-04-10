@@ -1,11 +1,10 @@
-```markdown
 # Matrizen und lineare Abbildungen
 ## Matrizen in Trapezform
 
 Es gibt aber Matrizen, bei denen man den Rang sofort ablesen kann. Ein Beispiel sind Matrizen in **Trapezform**:
 
-\[
-A = 
+$$
+A =
 \begin{bmatrix}
 a_{1,1} & a_{1,2} & a_{1,3} & \dots & a_{1,r} & a_{1,r+1} & \dots & a_{1,n} \\
 0 & a_{2,2} & a_{2,3} & \dots & a_{2,r} & a_{2,r+1} & \dots & a_{2,n} \\
@@ -18,9 +17,8 @@ a_{1,1} & a_{1,2} & a_{1,3} & \dots & a_{1,r} & a_{1,r+1} & \dots & a_{1,n} \\
 0 & 0 & 0 & \dots & 0 & 0 & \dots & 0
 \end{bmatrix}
 \in \mathbb{K}^{m \times n},
-\]
+$$
 
 mit $a_{j,j} \neq 0 \, (j = 1, \dots, r)$, wobei der untere, der rechte oder beide Teile entfallen können. Der Rang solcher Matrizen ist stets gleich $r$.
 
 Machen Sie sich klar, warum das so ist.
-```

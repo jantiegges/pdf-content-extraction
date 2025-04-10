@@ -1,7 +1,7 @@
 ```markdown
 # Relevante Normen
 
-- **IAS 19 „Leistungen an Arbeitnehmern“**
+- **IAS 19 „Leistungen an Arbeitnehmer“**
   - Anwärtschaftsbarwertverfahren
   - Zinsatz für langfristige Industrieanleihen besser Bonität
 
@@ -9,7 +9,7 @@
   - Anwärtschaftsbarwert- oder Anwärtschaftsdeckungsverfahren (Teilwertverfahren)
   - Für Altersversorgungsverpflichtungen gilt:
     - Abzinsung mit dem in ihrer Restlaufzeit entsprechenden durchschnittlichen Marktzinssatz der vergangenen zehn Geschäftsjahre (Bekanntgabe durch Bundesbank)
-      - Pauschal eine Restlaufzeit von 15 Jahren angenommen werden
+      - Pauschal darf eine Restlaufzeit von 15 Jahren angenommen werden
 
 - **Deutsches Steuerrecht (§ 6a EstG)**
   - Anwärtschaftsdeckungsverfahren (Teilwertverfahren)

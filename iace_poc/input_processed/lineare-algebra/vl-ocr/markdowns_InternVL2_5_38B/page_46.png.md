@@ -22,3 +22,5 @@ Es stellt sich nun heraus, dass sich jede lineare Abbildung von \(\mathbb{K}^n\)
 
 \[ \vec{a}_j = A\vec{e}_j \quad (j = 1, \ldots, n). \]
 ```
+
+[image-1:Slide showing a mathematical theorem about linear mappings and matrices]

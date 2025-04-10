@@ -1,4 +1,3 @@
-```markdown
 # Lineare Gleichungssysteme
 ## Lösbarkeit linearer Gleichungssysteme
 
@@ -11,4 +10,3 @@ x_1 \vec{a}_1 + x_2 \vec{a}_2 + \cdots + x_n \vec{a}_n = \vec{b}
 $$
 
 Die Suche nach einer Lösung von $A \vec{x} = \vec{b}$ ist also gleichbedeutend mit der Suche nach Linearkombinationen der Spalten $\vec{a}_j$, die die rechte Seite $\vec{b}$ ergeben.
-```

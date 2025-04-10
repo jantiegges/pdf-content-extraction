@@ -9,3 +9,5 @@ Since social welfare is determined by the minimum utility in society, social wel
 
 Rawlsian criterion is even more redistributive than utilitarian criterion: society wants to extract as much tax revenue as possible from the middle and rich to make transfers to the poor as large as possible
 ```
+
+[image-1:Slide explaining Rawlsian Social Welfare Function]

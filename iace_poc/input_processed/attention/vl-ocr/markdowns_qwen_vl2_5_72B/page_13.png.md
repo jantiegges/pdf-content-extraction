@@ -4,7 +4,7 @@ Assume inputs $\mathbf{x}=\left\{\mathbf{x}_{i}, \ldots, \mathbf{x}_{N}\right\}$
 
 $y_{i}=\sum_{j}^{N} W_{i j} x_{j} \text { with row-normalization } \sum_{j}^{N} W_{i j}=1$
 
-Attention weights $W_{i j}$ are computed directly from the inputs ( $\rightarrow$ self-attention), e.g. using a dot-product:
+Attention weights $W_{i j}$ are computed directly from the inputs ($\rightarrow$ self-attention), e.g. using a dot-product:
 
 $w_{i j}=x_{i}^{T} x_{j} \text { with softmax normalization } W_{i j}=\frac{\exp w_{i j}}{\sum_{j} \exp w_{i j}}$
 

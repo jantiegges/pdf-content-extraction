@@ -1,41 +1,13 @@
-![image-1:Leistungsortientierte Verpflichtungen und Planvermögen im DAX 30 (2018)](image-url)
+```markdown
+![image-1:Leistungssorientierte Verpflichtungen und Planvermögen im DAX 30 (2018)](image-1.png)
 
-- **Title:** Leistungsortientierte Verpflichtungen und Planvermögen im DAX 30 (2018)
-- **Legend:**
-  - Rückstellung (dark gray)
-  - Verpflichtungswert (light gray)
-  - Planvermögen (blue)
+Leistungssorientierte Verpflichtungen und Planvermögen im DAX 30 (2018)
 
-- **Companies and Values:**
-  - **Volkswagen:** Rückstellung ~30,000, Verpflichtungswert ~45,000
-  - **Allianz:** Rückstellung ~10,000, Verpflichtungswert ~20,000
-  - **Bayer:** Rückstellung ~10,000, Verpflichtungswert ~20,000
-  - **ThyssenKrupp:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **BASF:** Rückstellung ~10,000, Verpflichtungswert ~20,000
-  - **Siemens:** Rückstellung ~10,000, Verpflichtungswert ~30,000
-  - **Daimler:** Rückstellung ~10,000, Verpflichtungswert ~20,000
-  - **Deutsche Lufthansa:** Rückstellung ~5,000, Verpflichtungswert ~15,000
-  - **Deutsche Telekom:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Deutsche Post:** Rückstellung ~5,000, Verpflichtungswert ~15,000
-  - **Continental:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **E.on:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **RWE:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Münchener Rück:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Merck:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **BMW:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Linde:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Covestro:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Fresenius SE:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Henkel:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Bayerische Motoren Werke (BMW):** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Infineon Technologies:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Fresenius Medical Care:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Vonovia:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **HeidelbergCement:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Deutsche Bank:** Rückstellung ~5,000, Verpflichtungswert ~20,000
-  - **Adidas:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Deutsche Börse:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **SAP:** Rückstellung ~5,000, Verpflichtungswert ~10,000
-  - **Wirecard:** Rückstellung ~5,000, Verpflichtungswert ~10,000
+- Rückstellung
+- Verpflichtungswert
+- Planvermögen
 
-- **Source:** Blohfeld, K./Öcking, S./Hagemann, T., Pensionsverpflichtungen im DAX30 – Konzernabschlüsse 2018, in: KoR, 2019, S. 491-498.
+Quelle: Blohfeld, K./Öcking, S./Hagemann, T., Pensionsverpflichtungen im DAX30 – Konzernabschlüsse 2018, in: KoR, 2019, S. 491-498.
+```
+
+image-1:Leistungssorientierte Verpflichtungen und Planvermögen im DAX 30 (2018)
