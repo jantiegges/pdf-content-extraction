@@ -203,3 +203,7 @@ def create_markdowns_from_xlsx(folderpath: str) -> None:
 
     except Exception as e:
         print(f"An error occurred: {e}")
+
+
+def postprocess_markdowns(folderpath):
+    raise NotImplementedError

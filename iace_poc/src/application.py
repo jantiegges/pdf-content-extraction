@@ -9,7 +9,7 @@ from pathlib import Path
 from tqdm import tqdm
 import pandas as pd
 from convert_pdfs import convert_multiple_pdfs, find_pdfs_in_subfolders
-from utils import merge_xlsx_outputs, create_markdowns_from_xlsx
+from utils import merge_xlsx_outputs, create_markdowns_from_xlsx, postprocess_markdowns
 import torch
 from inference_engine.doclayout_yolo_custom_inference import YoloCustomInference
 from vllm import LLM, SamplingParams
@@ -316,13 +316,17 @@ def main(args):
             excel_filename = str(this_path_extension) + "/" + args.vlocr_model + ".xlsx"
             df.to_excel(excel_filename, index=False, header=True)
 
-    if args.create_markdowns or args.create_markdowns_linked:
-        create_markdowns_from_xlsx(
-            folderpath=args.output_path, linked=args.create_markdowns_linked
-        )
+    if args.create_markdowns:
+        print("Creating markdowns")
+        create_markdowns_from_xlsx(folderpath=args.output_path)
 
     if args.merge_xlsx:
+        print("Merging xlsx")
         merge_xlsx_outputs(folderpath=args.output_path)
+
+    if args.create_markdowns or args.create_markdowns_linked:
+        print("Linking markdowns with image crops")
+        postprocess_markdowns(folderpath=args.output_path)
 
     print("All done. Existing.")
 

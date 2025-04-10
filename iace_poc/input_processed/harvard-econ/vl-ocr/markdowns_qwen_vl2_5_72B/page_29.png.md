@@ -1,3 +1,0 @@
-[image-1:Market equilibrium with consumer and producer surplus]
-
-The figure illustrates the market equilibrium where the supply curve \( S(p) \) intersects the demand curve \( D(p) \). The market equilibrium is marked by the point where the two curves cross. The area above the equilibrium price and below the demand curve represents the consumer surplus, while the area below the equilibrium price and above the supply curve represents the producer surplus. The shaded gray triangle indicates the deadweight burden, which is the loss in economic efficiency when the market is not at equilibrium. The dashed lines and arrows highlight the inefficient quantity \( Q \) compared to the equilibrium quantity \( Q^* \).

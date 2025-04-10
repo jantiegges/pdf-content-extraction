@@ -1,3 +1,0 @@
-[image-1:Graph showing a demand curve with consumer surplus labeled.]
-
-The graph illustrates a demand curve labeled as \( D(p) \). The vertical axis represents the price \( P \), and the horizontal axis represents the quantity \( Q \). The equilibrium price and quantity are marked as \( P^* \) and \( Q^* \) respectively. The area labeled "Consumer surplus" is the triangular region above the equilibrium price \( P^* \) and below the demand curve.
