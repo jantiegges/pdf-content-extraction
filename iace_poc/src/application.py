@@ -293,7 +293,7 @@ def main(args):
 
         toc = time.time()
 
-        print(f"⏳ VL OCR took {toc - tic:.6f} seconds")
+        print(f"⏳ VL OCR took {toc - tic:.6f} seconds\n")
 
         # Save outputs as xlsx
         for ipath, answers in zip(responses_pths, responses):
