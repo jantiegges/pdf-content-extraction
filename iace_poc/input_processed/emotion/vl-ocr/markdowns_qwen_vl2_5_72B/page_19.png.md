@@ -1,0 +1,1 @@
+$\text { Funktionen von Emotionen }$

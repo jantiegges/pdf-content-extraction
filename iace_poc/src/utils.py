@@ -45,7 +45,7 @@ def merge_xlsx_outputs(folderpath: str) -> None:
         # List all items in the folderpath
         items = os.listdir(folderpath)
 
-        for item in tqdm(items, total=len(items), descr="🛠️  Merging .xlsx outputs"):
+        for item in tqdm(items, total=len(items), desc="🛠️  Merging .xlsx outputs"):
             item_path = os.path.join(folderpath, item)
             item_path = os.path.join(item_path, "vl-ocr")
 

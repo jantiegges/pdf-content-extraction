@@ -1,0 +1,32 @@
+```markdown
+## 3.1 BUSINESS MODEL CANVAS
+### VALUE PROPOSITION (III)
+
+#### NEWNESS
+- Some value propositions satisfy an entirely new set of needs that customers previously did not perceive because there was no similar offering.
+
+#### PERFORMANCE
+- Improving product or service performance is a traditional and common way to create value.
+- But: improved performance has its limits.
+
+#### CUSTOMIZATION
+- Tailoring products and services to the specific needs of individual customers or customer segments creates value.
+- Mass customization and customer co-creation are established concepts, which still fulfill the economies of scale.
+
+#### "GETTING THE JOB DONE"
+- Value can be created simply by helping customers get certain jobs done.
+
+---
+
+### Business Model Canvas
+
+| Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
+|--------------|----------------|-------------------|------------------------|-------------------|
+| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Hand holding plus signs icon] | [image-4: Book icon] | [image-5: People icon] |
+| Key resources |  |  | Channels |  |
+| [image-6: Hands holding water droplets icon] |  |  | [image-7: Megaphone icon] |  |
+
+| Cost structure | Revenue streams |
+|----------------|-----------------|
+| [image-8: Coupon icon] | [image-9: Money bag icon] |
+```

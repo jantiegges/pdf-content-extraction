@@ -1,0 +1,3 @@
+[image-1:Market equilibrium with consumer and producer surplus, deadweight burden triangle]
+
+The figure illustrates the market equilibrium where the supply curve \( S(p) \) intersects the demand curve \( D(p) \). The market equilibrium is marked by the point where the two curves intersect. The consumer surplus is the area above the equilibrium price and below the demand curve, while the producer surplus is the area below the equilibrium price and above the supply curve. The deadweight burden triangle represents the inefficiency in the market, which is the area between the supply and demand curves but outside the equilibrium point.

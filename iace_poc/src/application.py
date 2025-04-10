@@ -324,7 +324,7 @@ def main(args):
         print("Merging xlsx")
         merge_xlsx_outputs(folderpath=args.output_path)
 
-    if args.create_markdowns or args.create_markdowns_linked:
+    if args.create_markdowns_linked:
         print("Linking markdowns with image crops")
         postprocess_markdowns(folderpath=args.output_path)
 
