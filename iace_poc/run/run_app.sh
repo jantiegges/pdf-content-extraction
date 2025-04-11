@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/bash -x
 python src/application.py \
     --input-path "/home/dny/ws/pdf-content-extraction/iace_poc/input" \
     --output-path "/home/dny/ws/pdf-content-extraction/iace_poc/output" \

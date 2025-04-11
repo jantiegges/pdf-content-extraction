@@ -1,6 +1,16 @@
-#!/bin/bash
+#!/bin/bash -x
 
-python src/application.py \
+PAR_CONDA_ENV_NAME=iace
+PAR_PATH_TO_PROGRAM=run_app_jureca_gpu1.sh
+
+# Source conda environment
+source ~/.bashrc
+conda activate $PAR_CONDA_ENV_NAME
+
+# IMPORTANT WORKAROUND FOR DC-HWAI PARTITION - not using RDMA, otherwise does not work
+export NCCL_NET_GDR_LEVEL=0 # set to 0 for H100
+
+python ../src/application.py \
  --input-path "/p/scratch/westai0039/dny/iace_poc/input" \
  --output-path "/p/scratch/westai0039/dny/iace_poc/output" \
  --layoutdet-model "/p/scratch/westai0039/dny/iace_poc/models/doclayout_yolo_doctstructbench_imgsz1024.pt" \
