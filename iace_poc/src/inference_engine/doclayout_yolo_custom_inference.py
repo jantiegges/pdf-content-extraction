@@ -158,6 +158,8 @@ class YoloCustomInference:
             box_color=self.box_color,  # (255, 0, 0),
             txt_color=self.txt_color,  # (255, 255, 255),
             label_pos=self.label_pos,
+            filter_boxes=True,
+            filter_boxes_threshold=0.5,
         )
 
     def save_results(

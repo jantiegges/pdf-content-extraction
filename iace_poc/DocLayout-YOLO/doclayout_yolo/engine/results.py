@@ -8,6 +8,7 @@ Usage: See https://docs.doclayout_yolo.com/modes/predict/
 from copy import deepcopy
 from functools import lru_cache
 from pathlib import Path
+from typing import List, Union
 
 import numpy as np
 import torch
@@ -20,6 +21,98 @@ from doclayout_yolo.utils.torch_utils import smart_inference_mode
 import os
 import torch
 from PIL import Image
+
+
+def compute_iou(box1: torch.Tensor, box2: torch.Tensor) -> tuple[float, float]:
+    """
+    Compute the intersection over union (IoU) of two bounding boxes,
+    relative to each individual box's area.
+
+    Args:
+        box1: Tensor of shape [4] representing [x1, y1, x2, y2]
+        box2: Tensor of shape [4] representing [x1, y1, x2, y2]
+
+    Returns:
+        Tuple: IoU values (intersection/area1, intersection/area2)
+    """
+    # Determine the coordinates of the intersection rectangle
+    x1 = torch.max(box1[0], box2[0])
+    y1 = torch.max(box1[1], box2[1])
+    x2 = torch.min(box1[2], box2[2])
+    y2 = torch.min(box1[3], box2[3])
+
+    # Compute intersection area
+    inter_area = torch.clamp(x2 - x1, min=0) * torch.clamp(y2 - y1, min=0)
+
+    # Compute areas of the two boxes
+    area1 = (box1[2] - box1[0]) * (box1[3] - box1[1])
+    area2 = (box2[2] - box2[0]) * (box2[3] - box2[1])
+
+    # Return IoU relative to each box
+    iou1 = float(inter_area / area1) if area1 > 0 else 0.0
+    iou2 = float(inter_area / area2) if area2 > 0 else 0.0
+
+    return iou1, iou2
+
+
+def filter_bounding_boxes(
+    boxes: Union[torch.Tensor, List[torch.Tensor]],
+    threshold: float = 0.9,
+    class_filter: List[int] = None,
+) -> List[torch.Tensor]:
+    """
+    Remove boxes that contain smaller boxes by more than threshold IoU.
+    Keeps the smaller boxes instead.
+
+    Args:
+        boxes (Union[torch.Tensor, List[torch.Tensor]]): Tensor of shape [N, 4] or list of [x1, y1, x2, y2] tensors.
+        threshold (float): IoU threshold for containment decision.
+
+    Returns:
+        List[torch.Tensor]: Filtered list with container boxes removed.
+    """
+    removed: set[int] = set()
+
+    for i in range(len(boxes)):
+        if i in removed:
+            continue
+        for j in range(len(boxes)):
+            if i == j or j in removed:
+                continue
+
+            box_i = boxes[i]
+            box_j = boxes[j]
+
+            c_i = int(box_i.cls)
+            c_j = int(box_j.cls)
+
+            if c_i not in class_filter:
+                removed.add(i)
+                if c_j not in class_filter:
+                    removed.add(j)
+                    break
+                break
+
+            elif c_j not in class_filter:
+                removed.add(j)
+                if c_i not in class_filter:
+                    removed.add(i)
+                    break
+                break
+
+            iou_i, iou_j = compute_iou(box_i.xyxy.squeeze(), box_j.xyxy.squeeze())
+
+            # If box i contains box j
+            if iou_j > threshold:
+                removed.add(i)
+                break
+
+            # If box j contains box i
+            elif iou_i > threshold:
+                removed.add(j)
+
+    # Return list of boxes that were not removed
+    return [boxes[i] for i in range(len(boxes)) if i not in removed]
 
 
 def save_cropped_box(box_tensor, image, save_folder, filename="cropped.jpg"):
@@ -35,6 +128,9 @@ def save_cropped_box(box_tensor, image, save_folder, filename="cropped.jpg"):
     # Ensure the tensor is on CPU and convert to list of ints
     box = box_tensor.to("cpu").tolist()
     box = list(map(int, box))
+
+    # Convert to RGB
+    image = image.convert("RGB")
 
     # Crop the image
     cropped_image = image.crop(box)  # box is [left, upper, right, lower]
@@ -408,6 +504,8 @@ class Results(SimpleClass):
         box_color=(255, 0, 0),
         txt_color=(255, 255, 255),
         label_pos="dynamic",
+        filter_boxes=False,
+        filter_boxes_threshold=0.9,
     ):
         """
         Plots the detection results on an input RGB image. Accepts a numpy array (cv2) or a PIL Image.
@@ -494,57 +592,63 @@ class Results(SimpleClass):
         if pred_boxes is not None and show_boxes:
             curr_enumeration_tag = 0
             image_orig = deepcopy(annotator.im)
-            for d in reversed(pred_boxes):
+
+            if filter_boxes:
+                filtered_pred_boxes = filter_bounding_boxes(
+                    boxes=pred_boxes,
+                    threshold=filter_boxes_threshold,
+                    class_filter=class_filter,
+                )
+            else:
+                filtered_pred_boxes = pred_boxes
+
+            for d in reversed(filtered_pred_boxes):
                 c, conf, id = (
                     int(d.cls),
                     float(d.conf) if conf else None,
                     None if d.id is None else int(d.id.item()),
                 )
 
-                if c in class_filter:
+                name = ("" if id is None else f"id:{id} ") + names[c]
+                label = (f"{name} {conf:.2f}" if conf else name) if labels else None
 
-                    name = ("" if id is None else f"id:{id} ") + names[c]
-                    label = (f"{name} {conf:.2f}" if conf else name) if labels else None
+                if enumeration_tags:
+                    label = str(curr_enumeration_tag)
+                    curr_enumeration_tag += 1
 
-                    if enumeration_tags:
-                        label = str(curr_enumeration_tag)
-                        curr_enumeration_tag += 1
+                box = (
+                    d.xyxyxyxy.reshape(-1, 4, 2).squeeze()
+                    if is_obb
+                    else d.xyxy.squeeze()
+                )
+                # annotator.box_label(
+                #     box, label, color=colors(c, True), rotated=is_obb
+                # )
 
-                    box = (
-                        d.xyxyxyxy.reshape(-1, 4, 2).squeeze()
-                        if is_obb
-                        else d.xyxy.squeeze()
+                # Save box content
+                if enumeration_tags:
+
+                    cropped_box_path = Path(filename)
+                    cropped_box_path = (
+                        cropped_box_path.parent / "image_crops" / cropped_box_path.stem
                     )
-                    # annotator.box_label(
-                    #     box, label, color=colors(c, True), rotated=is_obb
-                    # )
+                    cropped_box_path.mkdir(parents=True, exist_ok=True)
 
-                    # Save box content
-                    if enumeration_tags:
-
-                        cropped_box_path = Path(filename)
-                        cropped_box_path = (
-                            cropped_box_path.parent
-                            / "image_crops"
-                            / cropped_box_path.stem
-                        )
-                        cropped_box_path.mkdir(parents=True, exist_ok=True)
-
-                        save_cropped_box(
-                            image=image_orig,
-                            box_tensor=box,
-                            save_folder=str(cropped_box_path),
-                            filename="image_" + label + ".png",
-                        )
-
-                    annotator.box_label(
-                        box,
-                        label,
-                        color=box_color,
-                        txt_color=txt_color,
-                        rotated=is_obb,
-                        label_pos=label_pos,
+                    save_cropped_box(
+                        image=image_orig,
+                        box_tensor=box,
+                        save_folder=str(cropped_box_path),
+                        filename="image_" + label + ".png",
                     )
+
+                annotator.box_label(
+                    box,
+                    label,
+                    color=box_color,
+                    txt_color=txt_color,
+                    rotated=is_obb,
+                    label_pos=label_pos,
+                )
 
         # Plot Classify results
         if pred_probs is not None and show_probs:
