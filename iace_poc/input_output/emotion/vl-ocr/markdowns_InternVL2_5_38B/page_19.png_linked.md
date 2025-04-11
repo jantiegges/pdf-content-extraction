@@ -1,3 +1,0 @@
-```markdown
-Funktionen von Emotionen
-```

@@ -1,3 +1,0 @@
-```markdown
-# Discussion on Transformers
-```

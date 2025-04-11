@@ -300,7 +300,10 @@ def process_markdown_files(file_paths: List[Path]) -> None:
             if matches:
                 for x in matches:
                     # Construct the image markdown line and add it above the current line
-                    image_line = f"![image-{x}](../image_crops/{filename_no_ext}/image_{x}.png)\n"
+                    name_impr = filename_no_ext.split(".")[0]
+                    image_line = (
+                        f"![image-{x}](../image_crops/{name_impr}/image_{x}.png)\n"
+                    )
                     new_lines.append(image_line)
             new_lines.append(line)
 
