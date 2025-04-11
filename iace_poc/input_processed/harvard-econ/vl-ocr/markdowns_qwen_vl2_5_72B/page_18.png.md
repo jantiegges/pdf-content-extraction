@@ -1,8 +1,7 @@
 [image-0:A demand curve graph showing consumer surplus]
 
-The graph illustrates a demand curve \( D(p) \) with the following components:
+The graph illustrates the concept of consumer surplus in a market. The demand curve, denoted as \( D(p) \), is a downward-sloping line that represents the relationship between the price \( p \) and the quantity \( q \) demanded. The consumer surplus is the area above the price \( p^* \) and below the demand curve up to the quantity \( q^* \).
 
-- The vertical axis represents the price \( P \).
-- The horizontal axis represents the quantity \( Q \).
-- The point \( (P^*, Q^*) \) represents the equilibrium price and quantity.
-- The area above the equilibrium price \( P^* \) and below the demand curve is labeled as "Consumer surplus."
+- \( p^* \) is the market price.
+- \( q^* \) is the quantity demanded at the market price.
+- The consumer surplus is the triangular area between the demand curve and the horizontal line at \( p^* \).

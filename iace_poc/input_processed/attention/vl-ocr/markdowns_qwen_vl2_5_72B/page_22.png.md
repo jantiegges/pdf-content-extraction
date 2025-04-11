@@ -1,10 +1,10 @@
 # Vision Transformers [2]
 
-Convolution-free
+## Convolution-free
 
 Instead of using convolutional layers represent an image as a sequence of image patches (tokens).
 
-[image-0:Vision Transformer Architecture]
+![image-0:Vision Transformer architecture diagram]
 
 Vision Transformers achieve comparable or higher classification performance than best-performing CNNs, some insights into the differences include [8, 5]:
 

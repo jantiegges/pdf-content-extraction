@@ -1,6 +1,6 @@
 ```markdown
-Determinanten  
-Geometrische Interpretation
+# Determinanten
+## Geometrische Interpretation
 
 Sei \( A \in \mathbb{R}^{n \times n} \) und \(\text{vol}(S)\) das \( n \)-dimensionale Volumen* einer geeigneten** Punktmenge \( S \). Dann ist das Volumen des Bildes \( f(S) \) unter \( f(\vec{x}) = A\vec{x} \) gegeben durch
 
@@ -10,10 +10,8 @@ Sei \( A \in \mathbb{R}^{n \times n} \) und \(\text{vol}(S)\) das \( n \)-dimens
 
 Determinanten können also als Flächen- oder Volumenverzerrungsfaktor interpretiert werden:
 
-[image-1:Illustration showing a unit square transformed by matrix A into a parallelogram]
+[image-0:Illustration showing a unit square transformed by matrix A into a parallelogram with area |det(A)|]
 
-* in 2D ist das eine Fläche, in 3D das gewohnte Volumen  
-** „Geeignet“ lässt sich im Rahmen der Mathematik sauber definieren. Gängige geometrische Objekte machen i.d.R. kein Problem.
+\* in 2D ist das eine Fläche, in 3D das gewohnte Volumen  
+\*\* „Geeignet“ lässt sich im Rahmen der Mathematik sauber definieren. Gängige geometrische Objekte machen i.d.R. kein Problem.
 ```
-
-image-1: Illustration showing a unit square transformed by matrix A into a parallelogram.

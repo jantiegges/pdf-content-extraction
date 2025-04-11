@@ -17,7 +17,7 @@
 
 - Solange wir allgemeine Vektorräume betrachten, verwenden wir für Vektoren fette kleine lateinische Buchstaben \((\boldsymbol{a}, \boldsymbol{b}, \ldots)\) und kleine griechische Buchstaben für Skalare.
 
-- Für den Spezialfall \(\mathbb{K}^n\), insbesondere für \(\mathbb{R}^n\) verwenden wir für Vektoren die Schreibweise mit dem Pfeil \((\vec{a}, \vec{b}, \ldots)\) und deren Komponenten die Schreibweise \(a_j, b_j, \ldots\) \((j = 1, \ldots, n)\).
+- Für den Spezialfall \(\mathbb{K}^n\), insbesondere für \(\mathbb{R}^n\) verwenden wir für Vektoren die Schreibweise mit dem Pfeil \((\vec{a}, \vec{b}, \ldots)\) und deren Komponenten die Schreibweise \(a_j, b_j, \ldots \ (j = 1, \ldots, n)\).
 
 - Der Punkt \(\cdot\), der für die Skalarmultiplikation steht, wird meistens unterdrückt.
 ```

@@ -13,7 +13,3 @@ Taking $1 for a rich person decreases his utility by a small amount, giving the 
 
 \[ \Rightarrow \] Transfers from rich to poor increase total utility
 ```
-
-[image-1:Slide explaining the utilitarian social welfare function and its implications on wealth redistribution]
-```markdown
-```

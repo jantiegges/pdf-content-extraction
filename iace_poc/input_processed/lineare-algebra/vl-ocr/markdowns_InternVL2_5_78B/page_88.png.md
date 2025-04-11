@@ -5,7 +5,9 @@
 
 Eine quadratische Matrix \( A \in \mathbb{K}^{n \times n} \) heißt **invertierbar** oder **regulär**, wenn es eine Matrix \( B \in \mathbb{K}^{n \times n} \) gibt mit
 
-\[ AB = BA = I_n. \tag{3.6} \]
+\[ 
+AB = BA = I_n. \tag{3.6}
+\]
 
 Die Matrix \( B \) ist dann eindeutig durch \( A \) bestimmt, wird die **Inverse** von \( A \) genannt und mit \( A^{-1} \) bezeichnet.
 

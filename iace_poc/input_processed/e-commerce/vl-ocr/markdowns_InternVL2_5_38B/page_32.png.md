@@ -2,11 +2,11 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## EXAMPLE: APPLE IPOD/ITUNES BUSINESS CASE
 
-![image-32:Business Model Canvas for Apple iPod/iTunes](image-32.png)
+![image-0:Business Model Canvas for Apple iPod/iTunes](image-0:Business Model Canvas for Apple iPod/iTunes)
 
 - **Key partners**
-  - OEMs
   - record companies
+  - OEMs
 
 - **Key activities**
   - hardware design
@@ -39,5 +39,3 @@
 - **iTunes store**
 - **apple.com**
 ```
-
-image-32:Business Model Canvas for Apple iPod/iTunes

@@ -1,12 +1,14 @@
 ## Emotionsinduktion
 
-### Bild 1: Emotionen durch visuelle Reize
-- **Bild 1.1**: [image-0: Ein Rottweiler mit geöffnetem Maul, der bedrohlich wirkt]
-- **Bild 1.2**: [image-0: Eine Nahaufnahme einer kaputten Wand mit Schmutz und Unordnung]
+### Bildmaterial
 
-### Bild 2: Emotionen durch menschliche Gesichtsausdrücke
-- **Bild 2.1**: [image-1: Ein Junge mit neutraler Miene, der einen Strohhalm im Mund hat]
-- **Bild 2.2**: [image-1: Ein Junge, der lacht und einen Strohhalm im Mund hat]
+- **[image-0: Zwei emotionale Bilder]**
+  - Links: Ein Hund mit bedrohlichem Gesichtsausdruck.
+  - Rechts: Eine Nahaufnahme von Insekten auf einem Baumstamm.
+
+- **[image-1: Zwei Kinder]**
+  - Links: Ein Kind mit ernstem Gesichtsausdruck.
+  - Rechts: Ein Kind, das lacht.
 
 ### Tabelle: Übersicht von Filmausschnitten zur Induktion von spezifischen Emotionen
 
@@ -20,7 +22,9 @@
 | *Trainspotting* | Ekel | Protagonist taucht in eine verdreckte Toilettenküssel hinein. (4.07 min) |
 
 ### Zitat
+
 „Velten-Aussagen und Musik sind v. a. zur Induktion von Stimmungen geeignet. Mit Filmsequenzen und Imaginationsverfahren lassen sich besonders gut distinkte Emotionen herstellen.“
 
 ### Quelle
-Brandstätter et al., 2013, S. 149
+
+Brandstätter et al., 2013, S. 149.

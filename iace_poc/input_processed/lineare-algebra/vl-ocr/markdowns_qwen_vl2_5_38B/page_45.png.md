@@ -8,8 +8,10 @@ Die Definition der Linearität für allgemeine Vektorräume lautet wie folgt:
 
 Seien $V$ und $W$ Vektorräume über $\mathbb{K}$. Eine Abbildung $f: V \to W$ heißt **linear**, wenn
 
-- $f(\mathbf{x} + \mathbf{y}) = f(\mathbf{x}) + f(\mathbf{y}) \quad \text{für alle } \mathbf{x}, \mathbf{y} \in V$,
-- $f(\lambda \mathbf{x}) = \lambda f(\mathbf{x}) \quad \text{für alle } \lambda \in \mathbb{K}, \, \mathbf{x} \in V$.
+- $f(\boldsymbol{x} + \boldsymbol{y}) = f(\boldsymbol{x}) + f(\boldsymbol{y}) \quad \text{für alle } \boldsymbol{x}, \boldsymbol{y} \in V$,
+- $f(\lambda \boldsymbol{x}) = \lambda f(\boldsymbol{x}) \quad \text{für alle } \lambda \in \mathbb{K}, \ \boldsymbol{x} \in V$.
+
+---
 
 Sind folgende Abbildungen linear im Sinne von Definition 3.14:
 

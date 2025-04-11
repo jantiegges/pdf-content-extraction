@@ -1,6 +1,8 @@
 # Forschungsfragen zur Emotion
 
-## Emotionen als Reaktionssyndrom, welches die kognitive, die physiologische und die Verhaltensebene betrifft
+## TEIL 1
+
+- **Emotionen als Reaktionssyndrom, welches die kognitive, die physiologische und die Verhaltensebene betrifft**
 
 ### Zentrale Fragen
 - Was ist eine Emotion?

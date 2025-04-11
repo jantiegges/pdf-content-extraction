@@ -2,7 +2,7 @@
 # Externe Finanzierung über Planvermögen
 
 - Um die spätere Pensionsleistung erbringen zu können, sind finanzielle Mittel erforderlich, die innerhalb oder außerhalb des Unternehmens angesammelt werden.
-- Außerbhalb des Unternehmens angesammelte Mittel bilden das Planvermögen (plan assets).
+- Außenhalb des Unternehmens angesammelte Mittel bilden das Planvermögen (plan assets).
 - Damit sich externe angesammeltes Vermögen als Planvermögen qualifiziert, darf es den Gläubigern des betriebenen Unternehmens selbst in einem Insolvenzverfahren nicht zur Verfügung stehen.
 - Die Bewertung des Planvermögens erfolgt zum bilanzuliegenden Zeitwert (IFRS 13).
 ```

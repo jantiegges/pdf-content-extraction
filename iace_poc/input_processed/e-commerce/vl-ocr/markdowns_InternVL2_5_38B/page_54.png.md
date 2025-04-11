@@ -24,23 +24,42 @@
 - **Expensive**
 - **Limited options**
 
-### A MOVIE THEATER'S BUSINESS MODEL
-| Key partners                | Key activities            | Key resources                  | Value proposition                | Customer relationships | Channels         | Customer segments |
-|----------------------------|---------------------------|--------------------------------|---------------------------------|---------------------------|------------------|-------------------|
-| Movie distributors         | Source movies             | Theaters (good location)      | Immersive storytelling experience | Mass market                 | Theaters         | Moviegoers        |
-| Food distributors          | Run facilities            | Display equipment              |                                 |                           | Online ticketing |                   |
+### A MOVIE THEATER’S BUSINESS MODEL
+1. **Key Partners**
+   - Movie distributors
+   - Food distributors
 
-| Cost structure            | Revenue streams          |
-|---------------------------|---------------------------|
-| Staff                      | Ticket sales               |
-| Movie rights               | Foods & drinks             |
-| Food & drinks              | Rent                      |
-| Rent                       |                           |
+2. **Key Activities**
+   - Source movies
+   - Run facilities
 
-[image-1:Diagram showing factors that drive the moviegoer]
-[image-2:Business model canvas for a movie theater]
-```
+3. **Key Resources**
+   - Theaters (good location)
+   - Display equipment
 
-image-1, image-2
-```markdown
+4. **Value Proposition**
+   - Immersive storytelling experience
+
+5. **Customer Relationships**
+   - Mass market
+
+6. **Channels**
+   - Theaters
+   - Online ticketing
+
+7. **Customer Segments**
+   - Moviegoers
+
+8. **Cost Structure**
+   - Staff
+   - Movie rights
+   - Food & drinks
+   - Rent
+
+9. **Revenue Streams**
+   - Ticket sales
+   - Foods & drinks
+
+[image-0:Diagram showing factors that drive moviegoers]
+[image-1:Business model canvas for a movie theater]
 ```

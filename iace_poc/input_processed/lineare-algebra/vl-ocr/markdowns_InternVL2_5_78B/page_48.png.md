@@ -13,7 +13,7 @@ Aufgrund der Linearität besitzen sowohl \( \mathcal{N}(A) \) als auch \( \mathc
 
 ### Satz 3.16
 
-Sei \( A \in \mathbb{K}^{m \times n} \). \( \mathcal{N}(A) \) ist ein **Unterraum** von \( \mathbb{K}^n \). \( \mathcal{R}(A) \) ist ein **Unterraum** von \( \mathbb{K}^m \). Es gilt
+Sei \( A \in \mathbb{K}^{m \times n} \). \( \mathcal{N}(A) \) ist **ein Unterraum** von \( \mathbb{K}^n \). \( \mathcal{R}(A) \) ist **ein Unterraum** von \( \mathbb{K}^m \). Es gilt
 
 \[
 \dim \mathcal{N}(A) + \dim \mathcal{R}(A) = n.

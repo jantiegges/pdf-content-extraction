@@ -2,7 +2,7 @@
 ## 3.5 VALUE PROPOSITION DESIGN
 ### CUSTOMER JOBS (II)
 
-[image-1: Diagram illustrating customer jobs with sections labeled "Gains," "Customer jobs," and "Pains"]
+[image-10: Diagram showing a circle divided into three sections labeled "Gains," "Customer jobs," and "Pains," with a silhouette of a person's head in the center.]
 
 #### SUPPORTING JOBS
 

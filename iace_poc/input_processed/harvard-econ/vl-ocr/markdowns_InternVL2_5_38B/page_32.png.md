@@ -9,8 +9,3 @@ In reality, 2nd welfare theorem does not work because redistribution of initial 
 
 First part of class considers policies that trade-off equity and efficiency
 ```
-
-[image-1:Slide explaining the 2nd Welfare Theorem fallacy and the trade-off between equity and efficiency]
-```markdown
-32 | 45
-```

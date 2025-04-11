@@ -4,7 +4,7 @@
 
 ### Satz 3.13
 
-- **Für die \( m \)-dimensionale Einheitsmatrix**
+- **Für die m-dimensionale Einheitsmatrix**
 
   \[
   I_m := \begin{bmatrix}
@@ -17,12 +17,7 @@
 
   gilt \( I_m A = A \) für alle \( A \in \mathbb{K}^{m \times n} \).
 
-- **Für die \( n \)-dimensionale Einheitsmatrix \( I_n \in \mathbb{K}^{n \times n} \) gilt \( A I_n = A \) für alle \( A \in \mathbb{K}^{m \times n} \).**
+- **Für die n-dimensionale Einheitsmatrix** \( I_n \in \mathbb{K}^{n \times n} \) gilt \( A I_n = A \) für alle \( A \in \mathbb{K}^{m \times n} \).
 
-- **Für die wie gekennzeichnet dimensionierten Nullmatrizen gilt \( A O_{n \times p} = O_{m \times p} \) und \( O_{q \times m} A = O_{q \times n} \) für alle \( A \in \mathbb{K}^{m \times n} \).**
-```
-
-[image-1:Slide showing matrix multiplication rules and properties of identity and zero matrices]
-```markdown
-image-1
+- **Für die wie gekennzeichnet dimensionierten Nullmatrizen** gilt \( A O_{n \times p} = O_{m \times p} \) und \( O_{q \times m} A = O_{q \times n} \) für alle \( A \in \mathbb{K}^{m \times n} \).
 ```

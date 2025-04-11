@@ -2,7 +2,7 @@
 ## 3.2 LONG TAIL BUSINESS MODELS
 ### EXAMPLE: LULU.COM (I)
 
-![image-1:Lulu.com homepage showcasing various services for authors and publishers.](image-1.png)
+![image-0: Lulu.com homepage showcasing various services for authors and publishers.](image-0.png)
 
 - **Create, publish and sell your book for free.**
   - **Publish for Free**

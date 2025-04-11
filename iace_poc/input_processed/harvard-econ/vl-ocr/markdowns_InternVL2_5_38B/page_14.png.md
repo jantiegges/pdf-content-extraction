@@ -11,6 +11,3 @@ Income effect is the effect of giving extra income \( Y \) on the demand for goo
 
 Example: if leisure is a normal good, you work less (i.e. get more leisure) if you are given a transfer
 ```
-
-[image-14:Slide explaining income effects on demand for goods]
-``` ```

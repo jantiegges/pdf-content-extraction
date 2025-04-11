@@ -37,12 +37,12 @@
 - Hardware sales
 - Pre-paid or subscription
 
-#### Image Description
-- [image-1: Pie chart showing that 90% of Skype users consume free services]
+#### Pie Chart
+- **90% of Skype users consume free services** [image-1: Pie chart showing 90% of Skype users consume free services]
 
-#### Notes
+#### Characteristics of Freemium
 - "Freemium" stands for business models, mainly Web-based, that blend free basic services with paid premium services.
-- Characterized by a large user base benefiting from a free, no-strings attached offer.
+- Characterized by a large user base benefiting from a free, no-strings-attached offer.
 - Most users never become paying customers; only a small portion, usually less than 10 percent, subscribe to the paid premium service.
 
 #### Key Metrics to Watch

@@ -1,7 +1,8 @@
 ```markdown
-## 3.1 BUSINESS MODEL CANVAS VALUE PROPOSITION (II)
+## 3.1 BUSINESS MODEL CANVAS
+### VALUE PROPOSITION (II)
 
-[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Key resources, Value proposition, Customer relationships, Channels, Customer segments, Cost structure, and Revenue streams.]
+[image-0: Business Model Canvas with sections labeled Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
 
 - **Value Proposition** building block describes the bundles of products and services that create value for a specific customer segment
 - Solves a customer problem or satisfies a customer need

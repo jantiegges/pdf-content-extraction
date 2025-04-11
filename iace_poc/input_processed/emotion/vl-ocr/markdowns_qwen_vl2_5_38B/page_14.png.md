@@ -18,5 +18,5 @@
 ---
 
 ### Bilder
-- [image-1: Verschiedene Gesichtsausdrücke von Babys]
-- [image-0: Zwei Personen in einer konfrontativen Situation]
+- **[image-1: Verschiedene Gesichtsausdrücke von Babys]**
+- **[image-0: Zwei Personen in einer konfrontativen Situation]**

@@ -1,30 +1,29 @@
 ```markdown
-![image-0:Diagram showing the levels of emotion](image-0.png)
+![image-0:Diagram showing the levels of emotion and reaction patterns] 
 
 # Was ist eine Emotion?
 ## Ebene der Emotion und Reaktionstrias
 
-**TEIL I**
+### Ebenen der Emotion
 
-- **Ebenen der Emotion**
-  - **Bewertung**
-    - Negative Bewertung
-  - **Erleben**
-    - Erlebensaspekt subjektiv / kognitiv
-    - Gefühl der Bedrohung
-  - **Furcht**
+- **Bewertung**
+  - Negative Bewertung
 
-- **physiologischer Aspekt**
-  - Aktivität im Thalamus und der Amygdala
-  - ZNS
-  - ANS
-  - Sympath. Aktivität (z. B. Herzfrequenz)
+- **Erleben**
+  - Erlebensaspekt subjektiv / kognitiv
+  - Gefühl der Bedrohung
 
-- **Verhaltensaspekt**
-  - Ausdruck des Gesichts
-    - expressiv
-  - Fluchtverhalten
-    - instrumentel
+- **Furcht**
+
+### Physiologischer Aspekt
+- Aktivität im Thalamus und der Amygdala
+- Sympath. Aktivität (z. B. Herzfrequenz)
+- ZNS
+- ANS
+
+### Verhaltensaspekt
+- Ausdruck des Gesichts
+  - expressiv
+- Fluchtverhalten
+  - instrumentell
 ```
-
-image-0: Diagram showing the levels of emotion.

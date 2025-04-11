@@ -1,7 +1,7 @@
 ```markdown
 # 3.5 VALUE PROPOSITION DESIGN PAINS
 
-![image-1:Diagram showing Customer Jobs, Gains, and Pains]
+![image-0:Diagram showing Customer Jobs, Gains, and Pains]
 
 ## UNDESIRABLE OUTCOMES, PROBLEMS, CHARACTERISTICS
 - **Functional**: a solution does not work (well) or has negative side effects
@@ -18,5 +18,3 @@
 - Things that can go wrong and have important negative consequences
 - **Example**: "A security breach would be disastrous for us"
 ```
-
-image-1:Diagram showing Customer Jobs, Gains, and Pains

@@ -13,7 +13,3 @@ If \( p > p^* \), then supply exceeds demand, and price needs to fall to equilib
 
 If \( p < p^* \), then demand exceeds supply, and price needs to increase to equilibrate supply and demand
 ```
-
-[image-1:Slide explaining market equilibrium with equations and conditions]
-```markdown
-```

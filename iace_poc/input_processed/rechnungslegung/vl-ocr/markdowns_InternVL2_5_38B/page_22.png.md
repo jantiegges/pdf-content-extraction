@@ -9,8 +9,3 @@
   - Offenlegung wesentlicher versicherungsmathematischer Annahmen, z.B. Kalkulationszinssätze sowie Gehalts- und Rententrends (IAS 19.144).
   - Erwartete Beiträge zum Pensionsplan, die im nächsten Geschäftsjahr zu zahlen sind, Informationen über Finanzierungsvereinbarungen und -richtlinien sowie über das Fälligkeitsprofil der Verpflichtung (IAS 19.147).
 ```
-
-[image-1:Slide on Disclosure Requirements]
-```markdown
-image-1
-```

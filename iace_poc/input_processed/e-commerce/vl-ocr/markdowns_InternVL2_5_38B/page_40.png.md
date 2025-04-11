@@ -8,17 +8,32 @@
 
 - Free products or services generate high platform traffic and increase attractiveness to advertisers
 
-| Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
-|-------------|----------------|-------------------|------------------------|-------------------|
-| Platform management | Service provisioning | Ad space and high fragmentation |  | Advertisers |
-| Platform promotion |  | Product or service | Channels | Users |
+![image-0:Business Model Canvas for Free Business Models Advertising](image-0.png)
 
-| Key resources | Cost structure | Revenue streams |
-|--------------|---------------|------------------|
-| Platform | Platform management and development | Ad fees |
-|  | User acquisition costs | Free |
+- **Key Partners**
+  - Platform management
+  - Service provisioning
+  - Platform promotion
 
-[image-1:Business Model Canvas for Free Business Models Advertising]
+- **Key Activities**
+  - Platform management and development
+  - User acquisition costs
+
+- **Key Resources**
+  - Platform
+
+- **Value Proposition**
+  - Ad space and high fragmentation
+
+- **Customer Relationships**
+
+- **Channels**
+
+- **Customer Segments**
+  - Advertisers
+  - Users
+
+- **Revenue Streams**
+  - Ad fees
+  - Free
 ```
-
-image-1:Business Model Canvas for Free Business Models Advertising

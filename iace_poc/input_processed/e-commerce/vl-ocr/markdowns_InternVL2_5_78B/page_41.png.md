@@ -1,6 +1,8 @@
 ```markdown
 ### 3.4 FREE BUSINESS MODELS ADVERTISING (II)
 
+[image-1: Business Model Canvas for Free Advertising Model]
+
 - **Key partners**
   - Distribution agreements with public transport networks
 
@@ -34,9 +36,6 @@
   - Free newspaper
   - Fees for ad space in paper
 
-- Assures high circulation through free offer and by focusing on distributing in high-traffic commuter zones and public transport networks
-- Minimizes costs by cutting editorial team to produce a daily paper just good enough for a commute read
-
 - Advertising is a well-established revenue source that enables free offers
 - FREE based on advertising is a particular form of multi-sided platform pattern
 - One side of the platform is designed to attract users with free content, products, or services
@@ -44,6 +43,4 @@
 - Example: Metro (free newspaper in Stockholm)
   - Offered for free
   - Distributed in high-traffic commuter zones and public transport networks by hand and with self-service racks
-
-[image-1: Business model canvas for a free newspaper business model]
 ```

@@ -2,7 +2,7 @@
 
 ## VALUE PROPOSITION (III)
 
-![image-1:Business Model Canvas with icons representing key partners, key activities, key resources, value proposition, customer relationships, channels, customer segments, cost structure, and revenue streams]
+![image-1:Business Model Canvas with icons representing key partners, key activities, value proposition, customer relationships, customer segments, key resources, channels, cost structure, and revenue streams]
 
 ### NEWNESS
 - Some value propositions satisfy an entirely new set of needs that customers previously did not perceive because there was no similar offering

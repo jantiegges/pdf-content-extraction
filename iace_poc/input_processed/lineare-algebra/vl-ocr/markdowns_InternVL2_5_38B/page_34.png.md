@@ -12,6 +12,3 @@ Für \( A, B \in \mathbb{R}^{3 \times 2} \) mit
 
 berechne man \( A + B \) und \( A - 3B \).
 ```
-
-[image-1:Slide showing matrix operations and definitions in linear algebra]
-``` ```

@@ -9,15 +9,15 @@
 ---
 
 ### Abbildungen:
-- **[image-0: Der mit Denken verbundene obere Weg]**:  
-  - **Prafrontaler Kortex**
+- **[image-0: Der mit Denken verbundene obere Weg]**  
+  - **Präfrontaler Kortex**
   - **Sensorischer Kortex**
   - **Thalamus**
   - **Amygdala**
   - **Angstreiz**
   - **Angstreaktion**
 
-- **[image-1: Der schnelle untere Weg]**:  
+- **[image-1: Der schnelle untere Weg]**  
   - **Thalamus**
   - **Amygdala**
   - **Angstreiz**
@@ -27,5 +27,5 @@
 
 ### Erläuterung:
 Im zweigleisigen Gehirn kann sensorischer Input entweder:
-- **a** über den Thalamus zur weiteren Auswertung und anschließender Übertragung an die Amygdala oder
-- **b** direkt zur Amygdala über den Thalamus geleitet werden, um eine schnelle emotionale Reaktion zu ermöglichen.
+- **a** zum Kortex (über den Thalamus) zur weiteren Auswertung und anschließenden Übertragung an die Amygdala; oder
+- **b** direkt zur Amygdala (über den Thalamus) geleitet werden, um eine schnelle emotionale Reaktion zu ermöglichen.

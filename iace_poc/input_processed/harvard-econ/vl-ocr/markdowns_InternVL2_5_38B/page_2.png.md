@@ -9,7 +9,3 @@ Narrow view of human behavior that works reasonably well for consumption choices
 
 **Empirical tools:** The set of tools designed to analyze data and answer questions raised by theoretical analysis.
 ```
-
-[image-2:Slide showing definitions of theoretical and empirical tools in economics]
-```markdown
-```

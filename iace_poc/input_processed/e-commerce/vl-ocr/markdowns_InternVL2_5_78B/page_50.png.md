@@ -1,7 +1,6 @@
-```markdown
 ## 3.5 VALUE PROPOSITION DESIGN GAINS
 
-[image-1: Diagram showing a circle divided into four sections labeled "Gains," "Customer jobs," "Pains," and an icon of a person's head.]
+[image-10: Pie chart illustrating Gains, Pains, and Customer Jobs]
 
 ### REQUIRED GAINS
 - Gains without which a solution would not work
@@ -20,4 +19,3 @@
 - Go beyond customers expectations and desires
 - Gains customers would not mention if they were asked
   - Examples: a touch screen was not expected as a feature of a phone that customers expect before the launch of the iPhone
-```

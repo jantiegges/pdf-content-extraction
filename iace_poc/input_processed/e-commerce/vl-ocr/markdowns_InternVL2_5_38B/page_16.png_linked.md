@@ -1,0 +1,14 @@
+```markdown
+# 3.1 BUSINESS MODEL CANVAS
+## REVENUE STREAMS (I)
+
+![image-0](../image_crops/page_16/image_0.png)
+![image-0:Business Model Canvas Diagram](image-placeholder)
+
+### KEY QUESTIONS
+- For what value are our customers really willing to pay?
+- For what do they currently pay?
+- How are they currently paying?
+- How would they prefer to pay?
+- How much does each revenue stream contribute to overall revenues?
+```

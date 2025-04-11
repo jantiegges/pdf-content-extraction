@@ -17,5 +17,3 @@ Berechnen Sie \( A^2 \) für
 
 Finden Sie eine Matrix \( B \in \mathbb{R}^{2 \times 3} \), so dass \( AB = O \).
 ```
-
-[image-1:Slide showing matrix operations and properties in a lecture on linear algebra.]

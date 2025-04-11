@@ -1,6 +1,6 @@
 # PRICE EFFECTS
 
-How does $X_{1}\left(p_{1}, p_{2}, Y\right)$ vary with $p_{1}$?
+How does $X_{1}\left(p_{1}, p_{2}, Y\right)$ vary with $p_{1}$ ?
 
 Changing $p_{1}$ affects the slope of the budget constraint and can be decomposed into 2 effects:
 

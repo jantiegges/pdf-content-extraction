@@ -1,24 +1,21 @@
 ## Preferences and Indifference Curves
 
-![image-2: Indifference curves illustrating preferences for CDs and movies.](image-2.png)
+![image-2: Indifference curves illustrating preferences for CDs and movies](image-2.png)
 
 The graph depicts two indifference curves, $IC_1$ and $IC_2$, representing different levels of utility ($U_1$ and $U_2$) for a consumer who consumes two goods: CDs ($Q_c$) and movies ($Q_m$).
 
-- **Axes:**
-  - The vertical axis represents the quantity of CDs ($Q_c$).
-  - The horizontal axis represents the quantity of movies ($Q_m$).
+### Key Points:
+- **Indifference Curve $IC_1$ ($U = U_1$)**: This curve shows combinations of CDs and movies that provide the same level of utility $U_1$. Points $A$ and $B$ lie on this curve.
+- **Indifference Curve $IC_2$ ($U = U_2$)**: This curve shows combinations of CDs and movies that provide a higher level of utility $U_2$ compared to $U_1$. Point $C$ lies on this curve.
+- **Convexity**: The curves are convex to the origin, indicating diminishing marginal rate of substitution (MRS) between CDs and movies.
+- **Higher Utility**: As we move to higher indifference curves (e.g., from $IC_1$ to $IC_2$), the consumer achieves a higher level of utility.
 
-- **Indifference Curves:**
-  - $IC_1$: Represents a lower level of utility ($U = U_1$).
-  - $IC_2$: Represents a higher level of utility ($U = U_2$).
+### Labels:
+- **$Q_c$**: Quantity of CDs.
+- **$Q_m$**: Quantity of movies.
+- **Points**:
+  - $A$: A point on $IC_1$.
+  - $B$: Another point on $IC_1$.
+  - $C$: A point on $IC_2$.
 
-- **Points on the Indifference Curves:**
-  - **Point A:** Lies on $IC_1$.
-  - **Point B:** Lies on $IC_1$.
-  - **Point C:** Lies on $IC_2$.
-
-- **Key Observations:**
-  - Indifference curves are downward sloping, indicating that as the quantity of one good increases, the quantity of the other good must decrease to maintain the same level of utility.
-  - Indifference curves are convex to the origin, reflecting the principle of diminishing marginal rate of substitution (MRS).
-
-This graph illustrates how a consumer's preferences can be represented using indifference curves, where each curve represents a set of consumption bundles that provide the same level of satisfaction.
+This graph illustrates how a consumer's preferences can be represented using indifference curves, where each curve represents a set of consumption bundles that yield the same level of satisfaction.

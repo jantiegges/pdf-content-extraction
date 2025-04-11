@@ -1,29 +1,15 @@
-$\text { Wie entstehen Emotionen? }$
+## Wie entstehen Emotionen?
 
-kognitiv-psychophys. Emotionstheorien
+kognitiv-psychophysische Emotionstheorien
 
-$\bullet$ James-Lange-Theorie
+### James-Lange-Theorie
 
-(James, 1890; Lange,
-
-1885)
+(James, 1890; Lange, 1885)
 
 - emotionaler Stimulus
+- erzeugt körperliche Veränderung
+- Feedback der körperlichen Veränderung (periphere Systeme) an das ZNS erzeugt Erleben der Emotion
 
-- erzeugt körperliche
+[image-0: Flowchart showing the process of emotion generation according to the James-Lange theory, starting with an exciting stimulus leading to arousal and behavior, followed by the perception of arousal and interpretation of behavior, resulting in emotional experience.]
 
-Veränderung
-
-- Feedback der körperlichen
-
-Veränderung (periphere
-
-Systeme) an das ZNS
-
-erzeugt Erleben der
-
-Emotion
-
-[image-0:Flowchart illustrating the James-Lange Theory of emotion, showing the sequence from an exciting stimulus to physical arousal and behavior, leading to the perception of arousal and interpretation of behavior, resulting in the emotional experience.]
-
-Die kognitive Bewertung wird laut Becker-Carus & Wendt (2014) der ZweiFaktoren-Theorie von Schachter & Singer zugeordnet.
+Die kognitive Bewertung wird laut Becker-Carus & Wendt (2014) der Zwei-Faktoren-Theorie von Schachter & Singer zugeordnet.

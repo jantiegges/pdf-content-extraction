@@ -1,5 +1,5 @@
 ```markdown
-[image-1: Business Model Canvas with sections labeled Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
+[image-0: Business Model Canvas with sections labeled Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
 
 - **Cost Structure** building block describes all costs incurred to operate a business model
 - Costs can be calculated easily after defining key resources, key activities, and key partnerships

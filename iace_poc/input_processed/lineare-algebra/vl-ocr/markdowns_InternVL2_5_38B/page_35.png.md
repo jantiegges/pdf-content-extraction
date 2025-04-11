@@ -18,7 +18,3 @@ Für eine komplexe Matrix \( A = [a_{i,j}] \in \mathbb{C}^{m \times n} \) defini
 
 Hat \( A \) nur reelle Einträge, so sind \( A^T \) und \( A^H \) identisch.
 ```
-
-[image-1:Slide on matrix transposition and conjugate transpose]
-```markdown
-```

@@ -3,7 +3,7 @@ Aktueller Forschungsstand
 
 - Entstehen einer Emotion durch eine Vielzahl von Faktoren
 
-![image-1:Diagram showing the factors influencing the emergence of emotion](image-1.png)
+![image-0:Diagram showing the factors influencing the experience of emotion.](image-0:Diagram showing the factors influencing the experience of emotion.)
 
 - Vielzahl von Theorien und Modellen erklären das Entstehen von Emotionen
 - Uneinigkeit darüber, was eine Emotion eigentlich ist
@@ -19,10 +19,8 @@ Aktueller Forschungsstand
 - autonome Erregung → bewertete Erregung
 - emotionaler Glaube, bewertete Erregung, wahrgenommener Ausdruck → erlebte Emotion
 
-**Theories:**
+**Theorien:**
 - Facial-Feedback-Theorie
 - Bewertungstheorie
 - Schachter-Singer-Theorie
 ```
-
-image-1: Diagram showing the factors influencing the emergence of emotion.

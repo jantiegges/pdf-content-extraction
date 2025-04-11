@@ -2,7 +2,7 @@
 
 ## KEY RESOURCES (III)
 
-[image-1:Business Model Canvas with Key Resources highlighted]
+[image-0:Business Model Canvas with Key Resources highlighted]
 
 ### PHYSICAL
 - Includes physical assets like manufacturing facilities, building, vehicles, machines, systems, point-of-sales systems, and distribution networks

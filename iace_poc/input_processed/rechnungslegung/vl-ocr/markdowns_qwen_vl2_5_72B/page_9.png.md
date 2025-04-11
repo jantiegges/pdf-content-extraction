@@ -1,33 +1,23 @@
 # Konzepte der bilanziellen Abbildung
 
-[image-0:Diagramm der bilanziellen Abbildungskonzepte]
+[image-0:Sachverhalt und mögliche bilanzielle Abbildungen]
 
-Sachverhalt
+$\text{DBO}$
 
-$\text { DBO }$
+$\text{Planvermögen}$
 
-Planvermögen
+$\text{Unterdeckung}$
 
-Unterdeckung
+$\text{Aktiva}$
 
-Mögliche bilanzielle Abbildungen
+$\text{Passiva}$
 
-Bruttoausweis
+$\text{Bruttoausweis}$
 
-Nettoausweis
+$\text{Nettoausweis}$
 
-Aktiva
+$\text{Aktiva}$
 
-Passiva
+$\text{Passiva}$
 
-Aktiva
-
-Passiva
-
-Unterdeckung
-
-Planvermögen
-
-DBO
-
-Unterdeckung
+$\text{Unterdeckung}$

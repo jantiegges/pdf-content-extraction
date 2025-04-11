@@ -1,5 +1,5 @@
 ```markdown
-## Angabepflichten
+# Angabepflichten
 
 - Es sind umfangreiche Angabepflichten definiert, die allerdings nicht als abschließende Liste zu verstehen sind (IAS 19.137).
 - IAS 19 nennt u.a.:

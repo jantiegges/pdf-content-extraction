@@ -18,9 +18,5 @@ a_{m,1} & c_{m,1} & \cdots & c_{m,j} & \cdots & c_{m,p} \\
 \end{array}
 \]
 
-Oliver Ernst (Numerische Mathematik) Mathematik I
-
-[image-1:Falk-Schema for matrix multiplication]
+[image-1: Falk-Schema for matrix multiplication]
 ```
-
-image-1

@@ -18,12 +18,6 @@
 
 #### Business Model Canvas
 
-| Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
-|--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon representing key partners] | [image-2:A waveform icon representing key activities] | [image-3:A plus sign with a star icon representing value proposition] | [image-4:A book icon representing customer relationships] | [image-5:A group of people icon representing customer segments] |
-| Key resources |  |  | Channels |  |
-| [image-6:Two water droplets icon representing key resources] |  |  | [image-7:A megaphone icon representing channels] |  |
-
-| Cost structure | Revenue streams |
-|----------------|-----------------|
-| [image-8:A dollar bill icon representing cost structure] | [image-9:A money bag icon representing revenue streams] |
+| Key partners | Key activities | Value proposition | Customer relationships | Customer segments | Channels | Cost structure | Revenue streams |
+|--------------|----------------|-------------------|------------------------|-------------------|----------|----------------|-----------------|
+| [image-0:A handshake symbolizing partnership] | [image-1:A waveform symbolizing key activities] | [image-2:A plus sign with a star symbolizing value proposition] | [image-3:A book symbolizing customer relationships] | [image-4:A group of people symbolizing customer segments] | [image-5:A megaphone symbolizing channels] | [image-6:A dollar sign symbolizing cost structure] | [image-7:A money bag symbolizing revenue streams] |

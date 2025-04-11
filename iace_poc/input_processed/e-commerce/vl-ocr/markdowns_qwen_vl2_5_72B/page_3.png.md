@@ -1,9 +1,9 @@
-# 3.1 BUSINESS MODEL CANVAS
+# 3.1 Business Model Canvas
 
-## CUSTOMER SEGMENTS (I)
+## Customer Segments (I)
 
 [image-1:Business Model Canvas with highlighted Customer Segments]
 
-### KEY QUESTIONS
+### Key Questions
 - For whom are we creating value?
 - Who are our most important customers?

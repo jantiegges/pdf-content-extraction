@@ -11,9 +11,7 @@
 | Verzinsung Verpflichtung (5 %) | 0            | 333,33      |
 | Barwert des Leistungsanteils, der der Periode zugerechnet wird | 5.714,29 | 7.000,00    |
 | **Versicherungsmathematischer Verlust** | 952,38     | 0            |
-| Verpflichtung am Ende der Periode | 6.666,67    | 14.000,00   |
+| Verpflichtung am Ende der Periode | 6.666,67 | 14.000,00   |
 
 - Der versicherungsmathematische Verlust lässt sich als „außerplanmäßige“ Erhöhung des Barwerts der leistungsorientierten Verpflichtung interpretieren.
 ```
-
-[image-1:Table showing the development of pension liabilities and actuarial loss over two years]

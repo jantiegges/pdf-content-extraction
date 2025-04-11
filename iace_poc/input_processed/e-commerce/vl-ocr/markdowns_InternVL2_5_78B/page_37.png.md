@@ -43,5 +43,5 @@
 - **Cost structure**
   - Platform management and development
 
-[image-1: Business model canvas with sections for key partners, key activities, key resources, value proposition, customer relationships, customer segments, channels, revenue streams, and cost structure.]
+[image-0: Business model canvas with key components highlighted]
 ```

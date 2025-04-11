@@ -121,7 +121,7 @@ def main(args):
         print(f"🪄 Starting VL OCR...")
 
         if "ovis" not in args.vlocr_model:
-            if "gemini" not in vl_model:
+            if "gemini" not in args.vlocr_model:
 
                 # Start model
                 vl_model = args.vlocr_model
@@ -333,16 +333,20 @@ def main(args):
             df.to_excel(excel_filename, index=False, header=True)
 
     if args.create_markdowns:
-        print("Creating markdowns")
+        print("Creating markdowns\n")
         create_markdowns_from_xlsx(folderpath=args.output_path)
 
     if args.merge_xlsx:
-        print("Merging xlsx")
+        print("Merging xlsx\n")
         merge_xlsx_outputs(folderpath=args.output_path)
 
     if args.create_markdowns_linked:
-        print("Linking markdowns with image crops")
-        postprocess_markdowns(folderpath=args.output_path)
+        print("Linking markdowns with image crops\n")
+        postprocess_markdowns(
+            folderpath=args.output_path,
+            layoutdet_savefld_ext=args.layoutdet_savefld_ext,
+            vlocr_savefld_ext=args.vlocr_savefld_ext,
+        )
 
     print("All done. Existing.")
 
@@ -441,7 +445,7 @@ if __name__ == "__main__":
     parser.add_argument("--layoutdet-imgsz", default=1024, required=False, type=int)
     parser.add_argument(
         "--layoutdet-line-width",
-        default=6,
+        default=None,
         required=False,
         type=int,
         help="Bounding box line width",
@@ -471,7 +475,7 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--layoutdet-font-size",
-        default=30,
+        default=None,
         required=False,
         type=int,
         help="Font size for bounding box labels",

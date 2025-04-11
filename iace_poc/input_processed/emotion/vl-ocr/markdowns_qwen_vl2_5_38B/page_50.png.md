@@ -7,11 +7,11 @@
 | Injektion von | Kochsalz | Adrenalin | Adrenalin | Adrenalin |
 |---------------|----------|-----------|-----------|-----------|
 | Aufklärung    | keine Info | keine Info | falsche Info | richtige Info |
-| Nebenwirkungen |          |           |           |           |
+| Nebenwirkungen |           |           |           |           |
 | Wartesituation mit | Gruppe 1 | Gruppe 3 | Gruppe 4 | Gruppe 6 |
 | euphorischem  | Gruppe 2 |           | Gruppe 5 | Gruppe 7 |
-| ärgerlichem   |          |           |           |           |
-| Schauspieler  |          |           |           |           |
+| ärgerlichem   |           |           |           |           |
+| Schauspieler  |           |           |           |           |
 
 ### Emotionserfassung:
 - „Verhalten“: Verhaltensbeobachtung

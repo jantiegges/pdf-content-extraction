@@ -9,5 +9,5 @@ Dies ist eine Menge, auf der zwei Operationen (\( + \) und \( \cdot \)) definier
 
 In den meisten Fällen werden wir als Körper die reellen Zahlen wählen (\( \mathbb{K} = \mathbb{R} \)), mitunter auch die komplexen Zahlen (\( \mathbb{K} = \mathbb{C} \)).
 
-Grundsätzlich kann man aber jeden Körper wählen (z. B. \( \mathbb{Q} \)).
+Grundsätzlich können man aber jeden Körper wählen (z. B. \( \mathbb{Q} \)).
 ```

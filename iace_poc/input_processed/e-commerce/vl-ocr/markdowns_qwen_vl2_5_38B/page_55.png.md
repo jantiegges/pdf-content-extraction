@@ -8,7 +8,21 @@
 - **WITH WHOM?** Kids and maybe their friends
 - **CONSTRAINTS?** After school, before dinner time
 
-#### Value Proposition Map
+### DATE NIGHT
+- **WHEN?** Saturday evening
+- **WHERE?** Leaving from home
+- **WITH WHOM?** Partner
+- **CONSTRAINTS?** Kids taken care of
+
+### PERSONAL RESEARCH
+- **WHEN?** Any time
+- **WHERE?** Leaving from home
+- **WITH WHOM?** Alone
+- **CONSTRAINTS?** Needs to be able to take notes
+
+---
+
+### [image-2: The Kids' Afternoon Off]
 - **Gains:**
   - Kids are happy and calm
   - 2hr = right length of time
@@ -21,13 +35,9 @@
   - Manage kids' attention
   - Not all kids are happy
 
-### DATE NIGHT
-- **WHEN?** Saturday evening
-- **WHERE?** Leaving from home
-- **WITH WHOM?** Partner
-- **CONSTRAINTS?** Kids taken care of
+---
 
-#### Value Proposition Map
+### [image-1: Date Night]
 - **Gains:**
   - Both enjoyed moment
   - Share moment of fun
@@ -38,18 +48,13 @@
   - Not able to get babysitter
   - Not intimate enough
 
-### PERSONAL RESEARCH
-- **WHEN?** Any time
-- **WHERE?** Leaving from home
-- **WITH WHOM?** Alone
-- **CONSTRAINTS?** Needs to be able to take notes
+---
 
-#### Value Proposition Map
+### [image-0: Personal Research]
 - **Gains:**
   - Visual story is easy to remember
   - Can consult Internet for more info
   - Deepen expertise
-  - Accurate story
 - **Pains:**
   - Lack of light to take notes
   - Can't control speed

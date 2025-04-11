@@ -10,4 +10,4 @@ $c_{i,j} = \sum_{k=1}^{n} a_{i,k} b_{k,j} \quad (i = 1, 2, \ldots, m \text{ und 
 
 Anmerkung: Das Produkt $C = AB$ ist nur dann erklärt, wenn $A$ so viele Spalten wie $B$ Zeilen hat. In diesem Fall übernimmt das Ergebnis $C$ die Zeilenanzahl von $A$ und die Spaltenanzahl von $B$, symbolisch:
 
-[image-0: A matrix multiplication diagram showing the dimensions of matrices A, B, and C.]
+[image-0:Matrix multiplication visualization]

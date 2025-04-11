@@ -1,15 +1,10 @@
 ```markdown
-Lineare Gleichungssysteme  
+![image-1:Symbolic progression of the algorithm for solving linear equation systems](https://via.placeholder.com/150)
+
+**Lineare Gleichungssysteme**
+
 Symbolischer Fortgang des Algorithmus
 
-![image-1:Matrix representation of a linear equation system with symbolic entries]
-
-roter Stern: Eintrag zwingend ungleich Null; schwarzer Stern: beliebiger Eintrag
-
-Oliver Ernst (Numerische Mathematik)  
-Mathematik I  
-Wintersemester 2015/16
-```
-
-image-1
+- roter Stern: Eintrag zwingend ungleich Null;
+- schwarzer Stern: beliebiger Eintrag
 ```

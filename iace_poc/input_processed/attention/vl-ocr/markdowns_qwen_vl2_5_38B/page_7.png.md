@@ -7,8 +7,16 @@
 
 ---
 
-#### [image-0: Scene with people in a room]
-[Image description: A scene depicting a room with people, including a man in a dark coat standing near a table, a woman in a white dress, and other individuals in the background. The room has furniture and decorations, such as paintings on the walls.]
+#### Image Description: [image-0: Eye-tracking data for different tasks]
 
-#### [image-1: Eye fixation patterns for different tasks]
-[Image description: A series of eye fixation patterns corresponding to different tasks. Each pattern is labeled with a number (1 to 7) and a description of the task, such as "Free examination," "Estimate material circumstances of the family," "Give the ages of the people," etc. The patterns show the distribution of eye movements across the scene for each task.]
+The image shows eye-tracking data for the same subject over 3 minutes, with different tasks and corresponding eye fixation patterns. The tasks and their corresponding fixation patterns are as follows:
+
+1. **Free examination**: The subject is allowed to freely examine the scene.
+2. **Estimate material circumstances of the family**: The subject is asked to estimate the material circumstances of the family in the scene.
+3. **Give the ages of the people**: The subject is asked to determine the ages of the people in the scene.
+4. **Surmise what the family had been doing before the arrival of the unexpected visitor**: The subject is asked to infer the activities of the family before the arrival of an unexpected visitor.
+5. **Remember the clothes worn by the people**: The subject is asked to recall the clothing worn by the people in the scene.
+6. **Remember positions of people and objects in the room**: The subject is asked to remember the positions of people and objects within the room.
+7. **Estimate how long the visitor had been away from the family**: The subject is asked to estimate the duration the visitor had been away from the family.
+
+Each task results in a distinct pattern of eye fixations, highlighting how attention is directed based on the specific task or question. The eye fixation patterns are represented as heatmaps or trajectory lines over the image, showing the areas of focus for each task.

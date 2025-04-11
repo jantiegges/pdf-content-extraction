@@ -1,4 +1,5 @@
 # Lineare Gleichungssysteme
+
 ## Lösbarkeit linearer Gleichungssysteme
 
 Zur weiteren Analyse der Lösbarkeit von LGS beleuchten wir die Lösungssuche noch unter einem weiteren Aspekt.

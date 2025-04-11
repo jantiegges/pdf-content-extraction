@@ -4,16 +4,14 @@
 
 #### Business Model Canvas
 
-| Key partners                                                                 | Key activities                                                                 | Value proposition                                                                 | Customer relationships | Customer segments |
-|------------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------------------------|-----------------------|-------------------|
-| Distribution agreements with public transport networks                        | Write & produce a daily paper                                                  | Ad space in high circulation free paper                                          | Acquisition          | Advertisers       |
-|                                                                              |                                                                              | Free city-wide commuter Paper                                                    | Retention            | Commuters         |
-|                                                                              |                                                                              |                                                                              |                     |                   |
+| Key Partners                          | Key Activities                     | Value Proposition                     | Customer Relationships | Customer Segments |
+|---------------------------------------|------------------------------------|---------------------------------------|------------------------|-------------------|
+| Distribution agreements with public transport networks | Write & produce a daily paper | Ad space in high circulation free paper | Acquisition, Retention | Advertisers, Commuters |
+|                                       |                                    | Free city-wide commuter Paper         |                        |                   |
 
-| Key resources                                                                 | Channels                                                                 | Cost structure                                                                 | Revenue streams                                                                 |
-|------------------------------------------------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------------------------------------------|
-| Brand                                                                         | Public transport, train stations, bus stops                               | Content, design & print of daily paper                                         | Free newspaper                                                                 |
-| Distribution network & logistics                                              |                                                                          | Distribution                                                                  | Fees for ad space in paper                                                    |
+| Key Resources                         | Channels                          | Cost Structure                       | Revenue Streams        |
+|---------------------------------------|------------------------------------|---------------------------------------|------------------------|
+| Brand, Distribution network & logistics | Public transport, train stations, bus stops | Content, design & print of daily paper, Distribution | Free newspaper, Fees for ad space in paper |
 
 #### Key Points
 
@@ -24,9 +22,4 @@
 - **Example: Metro (free newspaper in Stockholm)**
   - Offered for free
   - Distributed in high-traffic commuter zones and public transport networks by hand and with self-service racks
-
-#### Notes
-
-- **Assures high circulation through free offer and by focusing on distributing in high-traffic commuter zones and public transport networks.**
-- **Minimizes costs by cutting editorial team to produce a daily paper just good enough for a commute read.**
 ```

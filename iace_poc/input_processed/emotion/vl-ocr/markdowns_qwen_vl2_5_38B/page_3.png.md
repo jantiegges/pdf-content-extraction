@@ -5,10 +5,10 @@
   - aktuelle („akute“) psychische Zustände von Personen
 
 ### „akuter“ Zustand
-- **Situative Furcht**
-  [image-1: Eine Person, die erschrocken und ängstlich aussieht, während eine andere Person eine Hand erhoben hat.]
+- **Situative Furcht**  
+  [image-1: Eine Person in einer Situation der Angst oder Panik]
 
 ### allgemeine, persönliche Disposition / Eigenschaft
-- **Ängstlichkeit**
-  [image-0: Ein kleines Kind, das sich an einem Erwachsenen festhält und besorgt wirkt.]
+- **Ängstlichkeit**  
+  [image-0: Ein Kind, das an einem Bein einer Person klammert]
 ```

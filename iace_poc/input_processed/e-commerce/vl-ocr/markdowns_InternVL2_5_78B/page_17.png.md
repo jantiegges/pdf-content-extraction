@@ -1,7 +1,7 @@
 ```markdown
 ## 3.1 BUSINESS MODEL CANVAS REVENUE STREAMS (II)
 
-[image-1: Business Model Canvas showing components such as Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
+[image-1: Business Model Canvas with sections labeled Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
 
 - **Revenue Streams** building block represents the cash a company generates from each customer segment (costs must be subtracted from revenues to create earnings)
 - Each revenue stream may have different pricing mechanisms (list prices, bargaining, auctioning, market dependent, volume dependent, yield management)

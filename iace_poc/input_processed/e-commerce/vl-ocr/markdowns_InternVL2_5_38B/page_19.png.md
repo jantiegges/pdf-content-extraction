@@ -3,7 +3,7 @@
 ## REVENUE STREAMS (IV)
 
 ### FIXED PRICING
-_Predefined prices are based on static variables_
+**Predefined prices are based on static variables**
 
 - **List price**
   - Fixed prices for individual products, services, or other value propositions
@@ -18,7 +18,7 @@ _Predefined prices are based on static variables_
   - Price as a function of the quantity purchased
 
 ### DYNAMIC PRICING
-_Prices change based on market conditions_
+**Prices change based on market conditions**
 
 - **Negotiation (bargaining)**
   - Price negotiated between two or more partners depending on negotiation power and/or negotiation skills
@@ -31,8 +31,4 @@ _Prices change based on market conditions_
 
 - **Auctions**
   - Prices is determined by outcome of competitive bidding
-```
-
-[image-19:Slide showing different pricing strategies in a business model canvas]
-```markdown
 ```

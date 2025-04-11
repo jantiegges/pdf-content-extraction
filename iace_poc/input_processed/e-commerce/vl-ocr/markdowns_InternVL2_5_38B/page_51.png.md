@@ -1,7 +1,7 @@
 ```markdown
 # 3.5 VALUE PROPOSITION DESIGN PRODUCTS & SERVICES
 
-![image-1:Diagram showing types of products and services categorized as gain creators and pain relievers]
+![image-51:Diagram showing categories of products and services with icons for gain creators and pain relievers]
 
 - **PHYSICAL/TANGIBLE**
   - Goods, such as manufactured products
@@ -15,5 +15,3 @@
 - **FINANCIAL**
   - Products such as investment funds and insurances or services such as the financing of a purchase
 ```
-
-image-1:Diagram showing types of products and services categorized as gain creators and pain relievers

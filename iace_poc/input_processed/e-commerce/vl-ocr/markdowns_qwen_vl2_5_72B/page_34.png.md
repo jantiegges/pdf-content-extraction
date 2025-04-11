@@ -1,9 +1,18 @@
-# 3.2 LONG TAIL BUSINESS MODELS
+# 3.2 Long Tail Business Models
 
-## EXAMPLE: LULU.COM (II)
+## Example: Lulu.com (II)
 
-[image-1:Comparison of old and new business models for book publishing, showing the transition from traditional publishing to on-demand printing and online sales.]
+[image-0:Comparison of old and new business models for book publishing]
 
-$\text{Old model}$
+### Old Model
 
-$\text{New model}$
+- Author believes in their book's potential.
+- Publisher is skeptical and predicts poor sales.
+- Large-scale printing and distribution through traditional bookstores.
+
+### New Model
+
+- Author uses Lulu.com for self-publishing.
+- Positive reception from readers.
+- On-demand printing and direct sales.
+- Author celebrates successful sales.

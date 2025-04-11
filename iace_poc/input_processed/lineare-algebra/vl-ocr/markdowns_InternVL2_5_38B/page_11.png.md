@@ -1,7 +1,6 @@
 ```markdown
-Vektorräume
-
-Beispiele
+# Vektorräume
+## Beispiele
 
 Das (momentan) wichtigste Beispiel für einen Vektorraum ist
 
@@ -17,5 +16,3 @@ mit
 
 \((\lambda \in \mathbb{K}; a_j, b_j \in \mathbb{K})\). Addition und Skalarmultiplikation sind also komponentenweise definiert.
 ```
-
-[image-1:Slide showing the definition of a vector space and operations on vectors]

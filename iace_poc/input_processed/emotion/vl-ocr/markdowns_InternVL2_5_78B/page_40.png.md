@@ -8,5 +8,5 @@
   - alle weitere Reaktionsmuster erlernt (Konditionierung)
 - Versuche mit dem „kleinen Albert“ (Watson & Rayner, 1920)
 
-- **Kritik:** Empirische Validierung der Ergebnisse ist fragwürdig, **subjektive und kognitive** Komponenten („Bewertungen“) werden ausgeblendet und haben große Rolle bei Emotionen (subjektives Erleben)
+- **Kritik:** Empirische Validierung der Ergebnisse ist fragwürdig, **subjektive** und **kognitive** Komponenten („Bewertungen“) werden ausgeblendet und haben große Rolle bei Emotionen (subjektives Erleben)
 ```

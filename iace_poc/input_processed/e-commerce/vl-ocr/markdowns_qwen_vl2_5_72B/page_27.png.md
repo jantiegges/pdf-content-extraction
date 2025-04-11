@@ -2,7 +2,7 @@
 
 ## KEY PARTNERS (III)
 
-[image-1:Business Model Canvas with Key Partners highlighted]
+[image-0: Business Model Canvas with Key Partners highlighted]
 
 ## MOTIVATIONS FOR CREATING PARTNERSHIPS
 

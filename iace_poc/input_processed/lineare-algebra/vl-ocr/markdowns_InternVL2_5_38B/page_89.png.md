@@ -14,11 +14,3 @@ Für \( n \geq 3 \) existieren zwar auch Formeln, diese sind jedoch sperrig und 
 
 Bestätigen Sie obige Formel durch Nachrechnen.
 ```
-
-[image-1:Slide on Invertible Matrices and Calculation of the Inverse]
-```markdown
-Oliver Ernst (Numerische Mathematik)  
-Mathematik I  
-Wintersemester 2015/16  
-185 / 303
-```

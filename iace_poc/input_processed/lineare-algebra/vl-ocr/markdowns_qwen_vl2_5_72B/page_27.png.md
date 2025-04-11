@@ -1,8 +1,8 @@
 # Vektorräume
 
-## Darstellung durch eine Basis
+Darstellung durch eine Basis
 
-### Satz 3.7
+## Satz 3.7
 
 Ist $X$ eine Basis des $\mathbb{K}$-Vektorraums $V$, so lässt sich jeder Vektor $v \in V$ auf eindeutige Weise als Linearkombination der Basisvektoren darstellen.
 

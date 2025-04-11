@@ -15,5 +15,5 @@ with input sequence \(X_{1:T}\), previous elements in the target sequence \(y_{1
 - \sum_{t=1}^{N} \log p(y_t \mid y_{1:t-1}, X_{1:T})
 \]
 
-[image-1: Logo of TU Berlin]
+[image-1:Logo of TU Berlin]
 ```

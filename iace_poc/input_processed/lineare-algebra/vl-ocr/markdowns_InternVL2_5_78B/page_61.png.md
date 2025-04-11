@@ -2,7 +2,7 @@
 # Lineare Gleichungssysteme
 ## Berechnung der Lösung
 
-Zunächst erzeugen wir aus der Koeffizientenmatrix \( A \in \mathbb{K}^{m \times n} \) und der rechten Seite \( b \in \mathbb{K}^m \) die **erweiterte Koeffizientenmatrix** \([A \,|\, \vec{b}]\). Diese enthält die vollständige Information über das betrachtete LGS.
+Zunächst erzeugen wir aus der Koeffizientenmatrix \( A \in \mathbb{K}^{m \times n} \) und der rechten Seite \( b \in \mathbb{K}^m \) die **erweiterte Koeffizientenmatrix** \([A \mid \vec{b}]\). Diese enthält die vollständige Information über das betrachtete LGS.
 
 ### Satz 3.20
 

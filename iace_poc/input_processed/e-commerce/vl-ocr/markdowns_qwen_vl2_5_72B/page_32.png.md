@@ -1,20 +1,20 @@
-# 3.1 BUSINESS MODEL CANVAS
+## 3.1 BUSINESS MODEL CANVAS
 
-## EXAMPLE: APPLE IPOD/ITUNES BUSINESS CASE
+### EXAMPLE: APPLE IPOD/ITUNES BUSINESS CASE
 
 | Key partners | Key activities | Value proposition | Customer relations | Customer segments |
-| --- | --- | --- | --- | --- |
+|--------------|----------------|-------------------|--------------------|-------------------|
 | record companies | hardware design | seamless music experience | lovemark | mass market |
-| OEMs | marketing |  | switching costs |  |
-|  | Apple brand |  | retail stores |  |
-| people | iTunes software |  | Apple stores |  |
-|  | content & agreements |  | iTunes store |  |
-|  | iPod hardware |  | apple.com |  |
+| OEMs | marketing | | switching costs | |
+| people | Apple brand | | retail stores | |
+| | iTunes software | | Apple stores | |
+| | iPod hardware | | iTunes store | |
+| | content & agreements | | apple.com | |
 
 | Cost structure | Revenue streams |
-| --- | --- |
+|----------------|-----------------|
 | marketing & sales | large hardware revenues |
 | people | some music revenues |
-| manufacturing |  |
+| manufacturing | |
 
-[image-1:Business Model Canvas for Apple iPod/iTunes]
+[image-0:Business Model Canvas for Apple iPod/iTunes]

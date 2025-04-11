@@ -14,5 +14,5 @@
 #### FINANCIAL
 - Products such as investment funds and insurances or services such as the financing of a purchase
 
-![image-1: A diagram illustrating the relationship between products and services, gain creators, and pain relievers. The diagram is divided into two sections: "Gain creators" and "Pain relievers," with "Products & services" as the central element.](image-1)
+![image-0: A diagram illustrating the value proposition design for products and services. The diagram is divided into two sections: "Gain creators" and "Pain relievers." The "Gain creators" section includes icons representing physical/tangible, intangible, digital, and financial products and services. The "Pain relievers" section includes an icon representing a solution to a problem.](image-0)
 ```

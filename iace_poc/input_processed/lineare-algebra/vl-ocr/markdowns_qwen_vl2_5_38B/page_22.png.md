@@ -3,8 +3,6 @@
 
 Wir werden später effiziente Möglichkeiten kennenlernen, Informationen über lineare Unabhängigkeit zu erhalten. Wir versuchen uns trotzdem bereits hier an folgender Aufgabe:
 
----
-
 Für welche der folgenden Mengen $X_j \subset \mathbb{R}^2$ sind die Vektoren aus $X_j$ linear unabhängig? Geben Sie jeweils eine schlüssige Begründung.
 
 \[

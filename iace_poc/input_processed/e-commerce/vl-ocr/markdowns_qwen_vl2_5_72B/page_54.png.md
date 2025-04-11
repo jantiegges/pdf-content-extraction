@@ -1,23 +1,11 @@
-# 3.5 VALUE PROPOSITION DESIGN
+# 3.5 Value Proposition Design
 
-## EXAMPLE: MOVIE THEATER ALTERNATIVES
+## Example: Movie Theater Alternatives
 
-## WHAT DRIVES THE MOVIEGOER?
+### What Drives the Moviegoer?
 
-[image-1: A diagram illustrating the factors that drive moviegoers, including positive aspects like comfort, entertainment, and relaxation, and negative aspects like inconvenience, expense, and limited options.]
+[image-0: A diagram showing the motivations and pain points of moviegoers, with green and yellow sticky notes representing positive aspects and red sticky notes representing negative aspects.]
 
-## A MOVIE THEATER'S BUSINESS MODEL
+### A Movie Theater's Business Model
 
-| Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
-|--------------|----------------|-------------------|------------------------|-------------------|
-| Movie distributors | Source movies | Immersive storytelling experience | Mass market | Moviegoers |
-| Food distributors | Run facilities |                   | Channels               |                   |
-|                |                |                   | Theaters               |                   |
-|                |                |                   | Online ticketing       |                   |
-
-| Key resources | Cost structure | Revenue streams |
-|---------------|----------------|-----------------|
-| Theaters (good location) | Staff | Ticket sales |
-| Display equipment | Food & drinks | Foods & drinks |
-|                    | Movie rights |                |
-|                    | Rent         |                |
+[image-1: A business model canvas for a movie theater, with yellow sticky notes representing various components such as key partners, key activities, key resources, value proposition, customer relationships, customer segments, cost structure, and revenue streams.]

@@ -8,24 +8,22 @@ As a first step, input sequences are tokenized into a set of basic elements that
 #### Tokenization Process
 
 1. **Break words into tokens**:
-   - Input: "a visually stunning rumination on love"
-   - Tokens: `[CLS]`, `a`, `visually`, `stunning`, `run`, `##ination`, `on`, `love`, `[SEP]`
+   - Input: `"a visually stunning rumination on love"`
+   - Tokens: `[CLS] a visually stunning rumination on love [SEP]`
 
-2. **Add `[CLS]` and `[SEP]` tokens**:
-   - `[CLS]` is added at the beginning.
-   - `[SEP]` is added at the end.
+2. **Add [CLS] and [SEP] tokens**:
+   - Tokens: `[CLS] a visually stunning rumination on love [SEP]`
 
 3. **Substitute tokens with their IDs**:
-   - Token IDs: `101`, `1037`, `17453`, `14726`, `19379`, `12758`, `2006`, `2293`, `102`
+   - Token IDs: `[101, 1037, 17453, 14726, 19379, 12758, 2006, 2293, 102]`
 
-#### Input to the Model
+#### Input into the Model
 
-- Token IDs: `101`, `1037`, `17453`, `14726`, `19379`, `12758`, `2006`, `2293`, `102`
-- Tokens: `[CLS]`, `a`, `visually`, `stunning`, `run`, `##ination`, `on`, `love`, `[SEP]`
+- Token IDs: `[101, 1037, 17453, 14726, 19379, 12758, 2006, 2293, 102]`
 
 #### Note
 
 - A `[CLS]` token is added at the beginning of each sentence.
-- A `[SEP]` token is added at the end.
+- A `[SEP]` token is added at the end of the sentence.
 - The output representation of the `[CLS]` token is typically used as the input to the readout/classification layer.
 ```

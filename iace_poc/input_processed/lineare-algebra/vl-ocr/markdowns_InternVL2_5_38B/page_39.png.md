@@ -13,5 +13,3 @@ Berechnen Sie für
 
 die Produkte \( AB \) und \( BA \) und vergleichen Sie die Ergebnisse. Was können Sie aus dem Vergleich schließen?
 ```
-
-[image-1:Slide showing matrix multiplication instructions and example matrices A and B]

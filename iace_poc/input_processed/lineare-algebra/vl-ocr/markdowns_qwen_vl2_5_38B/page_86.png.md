@@ -9,7 +9,7 @@ $$
 
 Determinanten können also als Flächen- oder Volumenverzerrungsfaktor interpretiert werden:
 
-[Image-1: Eine Darstellung der Transformation eines Rechtecks durch eine lineare Abbildung $A$. Links ist ein Rechteck mit den Basisvektoren $\vec{e}_1$ und $\vec{e}_2$, das durch die Abbildung $A$ in ein Parallelogramm transformiert wird. Die Fläche des Parallelogramms ist das Originalvolumen multipliziert mit $|\det(A)|$.]
+[image-1: Ein Diagramm, das die Transformation eines Einheitsquadrats durch eine lineare Abbildung zeigt. Links ist das Einheitsquadrat mit den Basisvektoren $\vec{e}_1$ und $\vec{e}_2$, rechts ist das transformierte Parallelogramm mit den Vektoren $A\vec{e}_1$ und $A\vec{e}_2$. Die Fläche des Parallelogramms ist proportional zum Betrag der Determinante von $A$.]
 
 * in 2D ist das eine Fläche, in 3D das gewohnte Volumen
 ** "Geeignet" lässt sich im Rahmen der Maßtheorie sauber definieren. Gängige geometrische Objekte machen i. d. R. kein Problem.

@@ -13,7 +13,3 @@ Budget constraint defines a linear set of bundles the consumer can purchase with
 
 The slope of the budget constraint is \( -p_1 / p_2 \)
 ```
-
-[image-1:Slide explaining budget constraint with mathematical formulas]
-```markdown
-```

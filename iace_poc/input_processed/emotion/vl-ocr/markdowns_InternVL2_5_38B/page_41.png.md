@@ -1,16 +1,20 @@
-```markdown
-![image-1:Black and white video of a baby experiment setup showing a baby on a mat with two adults nearby.](image-1.png)
+![image-0:Jaap van der Steen YouTube Channel Logo](image-url)
 
-**Conditioning a Rat Phobia in "Little Albert"**  
+# Conditioning a Rat Phobia in "Little Albert"
 (Watson & Rayner, 1920)
 
-**Baby Albert Experiments**  
+---
+
+**Baby Albert Experiments**
+
 1,190,887 Aufrufe • 12.12.2011
+
+- MAG ICH
+- MAG ICH NICHT
+- TEILEN
+- SPEICHERN
 
 Jaap van der Steen  
 276 Abonnenten
 
-[MAG ICH] [MAG ICH NICHT] [TEILEN] [SPEICHERN] [ABONNIEREN]
-```
-
-image-1:Black and white video of a baby experiment setup showing a baby on a mat with two adults nearby.
+[ABONNIEREN](button-url)

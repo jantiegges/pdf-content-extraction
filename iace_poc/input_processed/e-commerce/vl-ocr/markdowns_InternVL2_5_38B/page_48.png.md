@@ -2,7 +2,7 @@
 # 3.5 VALUE PROPOSITION DESIGN
 ## CUSTOMER JOBS (II)
 
-![image-1:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs]
+![image-0:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs]
 
 ### SUPPORTING JOBS
 - Customers perform supporting jobs in the context of purchasing and consuming value either as consumers or as professionals
@@ -14,7 +14,5 @@
       - Examples: posting product reviews, participating in the design of a new product or service
   - **TRANSFERER OF VALUE**
     - Related to the end of a value proposition's life cycle
-      - Examples: canceling a subscription, disposing of a product,...
+      - Examples: canceling a subscription, disposing of a product, ...
 ```
-
-image-1:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs.

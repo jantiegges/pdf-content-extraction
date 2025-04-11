@@ -14,13 +14,13 @@
 
 ### Diagram
 
-[Image-1: Value Proposition Design Ingredients Diagram]
+[Image-0: Value Proposition Design Ingredients]
 
 - **Gain creators**: Represented by icons such as a light bulb and a bar graph.
 - **Products & services**: Represented by icons such as a gift box.
-- **Pain relievers**: Represented by an icon such as a lock.
-- **Gains**: Represented by a smiling face.
-- **Customer jobs**: Represented by a head with a thought bubble.
+- **Pain relievers**: Represented by an icon such as a pill.
+- **Gains**: Represented by a smiling face and a list icon.
+- **Customer jobs**: Represented by a head icon.
 - **Pains**: Represented by a frowning face.
 
 **List of products and services** a value proposition is built around.

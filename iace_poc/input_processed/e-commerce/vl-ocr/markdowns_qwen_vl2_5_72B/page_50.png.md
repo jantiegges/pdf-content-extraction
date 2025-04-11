@@ -1,6 +1,6 @@
 # 3.5 VALUE PROPOSITION DESIGN GAINS
 
-[image-1:Pie chart illustrating the relationship between Gains, Pains, and Customer Jobs]
+![image-0:A pie chart showing the relationship between Gains, Pains, and Customer Jobs]
 
 ## REQUIRED GAINS
 - Gains without which a solution would not work

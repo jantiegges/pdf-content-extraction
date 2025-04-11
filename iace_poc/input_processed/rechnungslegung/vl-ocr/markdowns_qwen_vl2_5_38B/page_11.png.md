@@ -5,8 +5,8 @@ Der Barwert der Pensionsverpflichtung zum 65. Lebensjahr eines Arbeitnehmers bet
 
 | Dienstjahr (Alter) | 1 (64)         | 2 (65)         |
 |--------------------|----------------|----------------|
-| Planvermögen zu Beginn der Periode | 0              | 5.714,29       |
-| Wertzuwachs (5 %)  | 0              | 285,71         |
-| Zuführung am Ende der Periode | 5.714,29       | 6.000,00       |
-| Planvermögen am Ende der Periode | 5.714,29       | 12.000,00      |
+| Planvermögen zu Beginn der Periode | 0              | 5.714,29      |
+| Wertzuwachs (5 %)   | 0              | 285,71         |
+| Zuführung am Ende der Periode | 5.714,29      | 6.000,00      |
+| Planvermögen am Ende der Periode | 5.714,29      | 12.000,00     |
 ```

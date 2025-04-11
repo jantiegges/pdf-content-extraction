@@ -8,8 +8,5 @@ Professur Numerische Mathematik
 
 Wintersemester 2015/16
 
-![image-1: QR Code]()
-
-**Mathematik!**  
-**TU Chemnitz**
+![QR Code and Text](image-1: QR Code and text "Mathematik! TU Chemnitz")
 ```

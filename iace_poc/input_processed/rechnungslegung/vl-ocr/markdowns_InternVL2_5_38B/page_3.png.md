@@ -11,5 +11,3 @@
 - Rentenzahlung übernimmt Unternehmen
 - Anlagerrisiko trägt Unternehmen (u.U. Risikoausschüttung durch Rückdeckungsvorsicherung)
 ```
-
-No images described.

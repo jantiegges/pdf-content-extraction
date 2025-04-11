@@ -1,5 +1,3 @@
-[image-1:Graph showing producer surplus in a supply and demand model]
+[image-1:Graph showing the supply curve S(p) and the area of producer surplus]
 
-The graph illustrates the concept of producer surplus in a supply and demand model. The vertical axis represents the price (P), and the horizontal axis represents the quantity (Q). The supply curve is labeled as S(p) and is upward sloping. The equilibrium price and quantity are marked as P* and Q*, respectively. The area labeled "Producer surplus" is the triangular region below the equilibrium price and above the supply curve, indicating the surplus gained by producers.
-
-image-1
+The graph illustrates the supply curve \( S(p) \) and the area of producer surplus. The producer surplus is represented by the shaded green triangle below the supply curve and above the price level \( p^* \), up to the quantity \( Q^* \). The vertical axis represents the price \( P \), and the horizontal axis represents the quantity \( Q \). The equilibrium price and quantity are denoted by \( p^* \) and \( Q^* \), respectively. The producer surplus is the area of the triangle formed by the origin, the point \( (Q^*, p^*) \), and the intersection of the supply curve with the price axis. This area represents the benefit producers receive from selling at the market price \( p^* \) rather than their minimum acceptable price.

@@ -7,7 +7,5 @@
 
 **Lerneinheit 34:** Systematisierung von Pensionsplänen
 
-Literatur: Pellen, Fülbiere, Gassen und Sellhorn, Internationale Rechnungslegung, Kapitel 14
+Literatur: Pellen, Fülber, Gassen und Sellhorn, Internationale Rechnungslegung, Kapitel 14
 ```
-
-image-1:Logo of Humboldt-Universität zu Berlin

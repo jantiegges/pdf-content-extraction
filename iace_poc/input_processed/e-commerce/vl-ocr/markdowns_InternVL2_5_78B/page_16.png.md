@@ -1,7 +1,8 @@
 ```markdown
-## 3.1 BUSINESS MODEL CANVAS REVENUE STREAMS (I)
+## 3.1 BUSINESS MODEL CANVAS
+### REVENUE STREAMS (I)
 
-[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, and Revenue streams]
+[image-0: Business Model Canvas with sections labeled Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
 
 ### KEY QUESTIONS
 - For what value are our customers really willing to pay?

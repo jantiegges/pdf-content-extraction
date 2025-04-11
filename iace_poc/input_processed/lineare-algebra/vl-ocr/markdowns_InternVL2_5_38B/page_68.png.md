@@ -13,8 +13,4 @@ Sie erhalten deswiteren natürlich auch den Rang der Koeffizientenmatrix. Es gil
 Somit steht uns mit dem Gauß-Verfahren auch ein effizientes Verfahren zur Rangbestimmung von Matrizen zur Verfügung.
 
 > Geben Sie die Ränge der Koeffizientenmatrizen aus den Beispielen von S. 163 an.
-
-[image-1:Slide with instructions to determine the rank of coefficient matrices from examples on page 163]
 ```
-
-image-1:Slide with instructions to determine the rank of coefficient matrices from examples on page 163

@@ -3,20 +3,23 @@
 
 ![image-0: Diagramm zur Darstellung der Konzepte der bilanziellen Abbildung](image-0.png)
 
-Das Diagramm zeigt die verschiedenen Konzepte der bilanziellen Abbildung und ihre Darstellung in einem Bruttoausweis und einem Nettoausweis. Die Hauptkomponenten sind:
+Das Diagramm zeigt die verschiedenen Konzepte der bilanziellen Abbildung und wie der Sachverhalt (DBO) in unterschiedlichen Ausweisen dargestellt werden kann. Die folgenden Abschnitte beschreiben die dargestellten Elemente:
 
-1. **Sachverhalt**:
-   - **DBO (Debitorenbilanzordnung)**: Der rote Bereich repräsentiert den Sachverhalt, der in der Bilanz abgebildet wird.
-   - **Planvermögen**: Der orange Bereich darunter stellt das Planvermögen dar.
-   - **Unterdeckung**: Der gelbe Bereich rechts von "Planvermögen" zeigt die Unterdeckung.
+## Sachverhalt
 
-2. **Mögliche bilanzielle Abbildungen**:
-   - **Bruttoausweis**:
-     - **Aktiva**: Enthält das Planvermögen und die Unterdeckung.
-     - **Passiva**: Enthält den DBO.
-   - **Nettoausweis**:
-     - **Aktiva**: Enthält das Planvermögen.
-     - **Passiva**: Enthält den DBO und die Unterdeckung.
+- **DBO (Debitoren- und Kreditorenbilanz)**: Der Sachverhalt, der in den verschiedenen Ausweisen dargestellt wird.
+- **Planvermögen**: Der Wert des Planvermögens, das im Sachverhalt enthalten ist.
+- **Unterdeckung**: Der Unterschied zwischen dem Planvermögen und dem tatsächlichen Wert, der als Unterdeckung bezeichnet wird.
 
-Dieses Diagramm verdeutlicht die unterschiedlichen Ansätze bei der Darstellung von Aktiva und Passiva in der Bilanz, wobei der Bruttoausweis und der Nettoausweis unterschiedliche Methoden zur Abbildung der Unterdeckung verwenden.
+## Mögliche bilanzielle Abbildungen
+
+### Bruttoausweis
+
+- **Aktiva**: Enthält das Planvermögen und die Unterdeckung.
+- **Passiva**: Enthält den DBO.
+
+### Nettoausweis
+
+- **Aktiva**: Enthält das Planvermögen.
+- **Passiva**: Enthält den DBO und die Unterdeckung.
 ```

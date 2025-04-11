@@ -8,22 +8,21 @@ The graph shows the following:
   - The horizontal axis represents quantity (Q).
 
 - **Curves:**
-  - **Supply Curve (S(p)):** A upward-sloping line, indicating that as price increases, the quantity supplied increases.
-  - **Demand Curve (D(p)):** A downward-sloping line, indicating that as price increases, the quantity demanded decreases.
+  - **Supply Curve (S(p)):** A upward-sloping line, indicating the relationship between price and quantity supplied.
+  - **Demand Curve (D(p)):** A downward-sloping line, indicating the relationship between price and quantity demanded.
 
 - **Market Equilibrium:**
   - The point where the supply and demand curves intersect is labeled as the "Market equilibrium."
-  - This point is marked with a red dot and a dashed line extending to the axes.
+  - The equilibrium price is denoted as \( P^* \).
+  - The equilibrium quantity is denoted as \( Q^* \).
 
-- **Consumer Surplus:**
-  - The area above the equilibrium price and below the demand curve, shaded in white, represents the consumer surplus.
-
-- **Producer Surplus:**
-  - The area below the equilibrium price and above the supply curve, shaded in green, represents the producer surplus.
+- **Surpluses:**
+  - **Consumer Surplus:** The area above the equilibrium price \( P^* \) and below the demand curve, representing the benefit consumers receive from paying less than what they are willing to pay.
+  - **Producer Surplus:** The area below the equilibrium price \( P^* \) and above the supply curve, representing the benefit producers receive from selling at a price higher than their minimum acceptable price.
 
 - **Key Points:**
-  - The equilibrium price is labeled as \( P^* \).
-  - The equilibrium quantity is labeled as \( Q^* \).
+  - The equilibrium price \( P^* \) and quantity \( Q^* \) are marked on the graph.
+  - The producer surplus is shaded in green.
 
-This graph visually represents the concept of market equilibrium and the associated consumer and producer surpluses.
+This graph illustrates the concept of market equilibrium and the associated consumer and producer surpluses.
 ```

@@ -1,6 +1,5 @@
 ```markdown
 # Matrizen und lineare Abbildungen
-
 ## Rechenregeln für Matrizen
 
 Naheliegendweise enthält die Nullmatrix \( O \in \mathbb{K}^{m \times n} \) als Einträge nur Nullen, d. h.

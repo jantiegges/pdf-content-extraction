@@ -14,7 +14,7 @@
   - Reducing costs by channeling transactions through the platform
 
 #### Business Model Canvas:
-- **Key Partners:** [image-1: Key partners]
+- **Key Partners:** [image-0: Key partners]
 - **Key Activities:**
   - Platform management
   - Service provisioning
@@ -25,12 +25,12 @@
   - Value proposition #1
   - Value proposition #2
   - Value proposition #3
-- **Customer Relationships:** [image-2: Customer relationships]
+- **Customer Relationships:** [image-0: Customer relationships]
+- **Channels:** [image-0: Channels]
 - **Customer Segments:**
   - Customer segment #1
   - Customer segment #2
   - Customer segment #3
-- **Channels:** [image-3: Channels]
 - **Cost Structure:**
   - Platform management and development
 - **Revenue Streams:**

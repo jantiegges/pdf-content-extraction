@@ -32,5 +32,5 @@
 5. **After sales**
    - How do we provide post-purchase customer support?
 
-[image-12: Business Model Canvas Channels diagram]
+[image-0: Business Model Canvas Channels diagram]
 ```

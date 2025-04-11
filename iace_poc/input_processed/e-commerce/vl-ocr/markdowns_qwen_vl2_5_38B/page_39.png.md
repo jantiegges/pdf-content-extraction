@@ -1,12 +1,9 @@
-```markdown
 ## 3.4 FREE BUSINESS MODELS
-### THREE FLAVOURS OF FREMIUM
+### THREE FLAVOURS OF FREEMIUM
 
-[Image-1: NY Times website with a red banner promoting a free offer.]
-
-[Image-2: Microsoft website promoting Skype with a free offer.]
-
-[Image-3: WELT website promoting a free offer with a premium package.]
+![image-0: NY Times website with a red banner promoting a free offer](image-0.png)
+![image-1: Microsoft website promoting Skype with a free offer](image-1.png)
+![image-2: WELT website promoting a free offer with a premium package](image-2.png)
 
 - In the FREE business model, at least one substantial customer segment is able to continuously benefit from a free-of-charge offer.
 - Non-paying customers are financed by another part of the business model or by another customer segment.
@@ -17,4 +14,3 @@
 1. **FREE offer based on multi-sided platforms (advertising)**
 2. **FREE basic services with optional premium services (freemium model)**
 3. **Bait & Hook model**, whereby a free or inexpensive initial offer lures customers in repeat purchases.
-```

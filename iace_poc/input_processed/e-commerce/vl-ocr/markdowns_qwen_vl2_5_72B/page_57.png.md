@@ -1,14 +1,14 @@
-[image-1:Online store on a smartphone with various icons]
+[image-2:Online store on a smartphone with a red and white striped awning, 24/7 availability, payment options, and delivery icons]
 
-$\text { VORLESUNG }$
+$\text{VORLESUNG}$
 
-Prof. Dr. Axel Küpper
+$\text{Prof. Dr. Axel K\"upper}$
 
 TU Berlin | T-Labs | Fachgebiet Service-centric Networking
 
 Ernst-Reuter-Platz 7 | 10587 Berlin | Germany
 
-$\text { axel.kuepper@tu-berlin.de }$
+axel.kuepper@tu-berlin.de
 
 https://www.linkedin.com/in/axelkuepper/
 

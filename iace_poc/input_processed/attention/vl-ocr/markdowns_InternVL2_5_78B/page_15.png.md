@@ -12,6 +12,4 @@ We can further introduce multiple attention heads that each use different projec
 The outputs \( y_i^r \) of different heads are then concatenated and projected to lower dimensionality using matrix \( W_y \):
 
 \[ y_i = W_y \text{concat} \left[ y_i^1, \ldots, y_i^R \right] \]
-
-[image-1: Logo of TU Berlin]
 ```

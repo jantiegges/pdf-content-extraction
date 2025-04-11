@@ -3,13 +3,13 @@
 #### Linear Attention
 The softmax results in quadratic complexity ($\rightarrow Q^T K$). We can rewrite the self-attention using an arbitrary similarity score computed using kernel functions $\phi$:
 
-$$
+\[
 y_i = \text{softmax}\left(\frac{q_i^T k_j}{\sqrt{D}}\right) v_i
-$$
+\]
 
-$$
+\[
 = \frac{\phi(q_i)^T \sum_j^N \phi(k_j) v_j^T}{\phi(q_i)^T \sum_j^N \phi(k_j)}
-$$
+\]
 
 This allows autoregressive Transformer inference with linear complexity and constant memory [3].
 

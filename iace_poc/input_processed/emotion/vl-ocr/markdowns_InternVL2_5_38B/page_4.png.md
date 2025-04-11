@@ -5,9 +5,7 @@
   - aktuelle psychische Zustände von Personen
   - haben eine bestimmte Qualität, Intensität und Dauer
 
-- [image-3:Qualität]: Bilder von Babys mit verschiedenen Gesichtsausdrücken
-- [image-1:Intensität]: Zeichnungen von Figuren mit unterschiedlichen Intensitäten
-- [image-2:Dauer]: Diagramm mit zwei Bereichen: Emotion und Stimulus
-
+[image-2:Six black and white images of babies showing different emotions]
+[image-0:Two drawings of stick figures with varying levels of intensity]
+[image-1:A pie chart labeled "Emotion" and "Stimmung" indicating duration]
 ```
-image-3:Qualität, image-1:Intensität, image-2:Dauer

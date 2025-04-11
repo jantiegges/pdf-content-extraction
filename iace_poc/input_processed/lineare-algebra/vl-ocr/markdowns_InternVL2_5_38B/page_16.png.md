@@ -15,7 +15,3 @@ Für die in Definition 3.3 genannten Punkte verwendet man auch zusammenfassend d
 
 Natürlich ist \( U \) damit selbst wieder ein Vektorraum; daher verwendet man auch die Bezeichnung Untervektorraum.
 ```
-
-[image-1:Slide on vector spaces and subspaces]
-```markdown
-```

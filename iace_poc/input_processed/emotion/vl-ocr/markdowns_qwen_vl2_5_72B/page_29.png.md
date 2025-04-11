@@ -9,6 +9,6 @@ diskreter vs. dimensionaler Ansatz
   - angeborene neuronale Entsprechung (hardwired) (Gray, 1982)
   - psychophysiologische Grundmuster (Kreibig, Plutchik)
 
-[image-0: Six facial expressions showing different emotions]
+[image-0:Six individuals displaying different facial expressions]
 
-[image-1: A smiling baby]
+[image-1:A child smiling]

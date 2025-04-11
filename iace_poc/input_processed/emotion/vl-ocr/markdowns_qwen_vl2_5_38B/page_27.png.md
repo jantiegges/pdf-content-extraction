@@ -3,11 +3,16 @@
 
 ## Teil 1
 
-![image-1: Various masks with different facial expressions](image-1.png)
+[Image-0: Various facial expressions depicted through stylized masks]
 
 ### Exploring Facial Expressions with Paul Ekman
-- **Aufrufe:** 50.398
-- **Datum:** 04.06.2014
+- **Views:** 50,398
+- **Date:** 04.06.2014
 - **Likes:** 236
-- **Kanal:** Technovation (11.900 Abonnenten)
+- **Dislikes:** MAG ICH NICHT
+- **Share:** TEILEN
+- **Save:** SPEICHERN
+- **Subscribe:** ABONNIEREN
+
+**Channel:** Technovation (11,900 subscribers)
 ```

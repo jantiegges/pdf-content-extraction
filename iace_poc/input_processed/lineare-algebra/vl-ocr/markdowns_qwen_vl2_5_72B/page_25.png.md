@@ -7,6 +7,6 @@ Ein Vektorraum $V$ hat i.Allg. viele verschiedenen Basen, die aber alle dieselbe
 $\textbf{Schreibweise:}$ $\dim(V)$.
 
 - Für $V = \mathbb{R}^2$ gilt $\dim(V) = 2$, denn $\left\{ \begin{bmatrix} 1 \\ 0 \end{bmatrix}, \begin{bmatrix} 0 \\ 1 \end{bmatrix} \right\}$ ist eine Basis des $\mathbb{R}^2$.
-- Für den Vektorraum $V_p$ der Polynome gilt $\dim(V_p) = \infty$. Eine Basis ist zum Beispiel gegeben durch $\{1, x, x^2, x^3, \dots\}$. (Warum?)
+- Für den Vektorraum $V_p$ der Polynome gilt $\dim(V_p) = \infty$. Eine Basis ist zum Beispiel gegeben durch $\{1, x, x^2, x^3, \ldots\}$. (Warum?)
 
 Wir befassen uns hier (fast) nur mit endlich-dimensionalen Vektorräumen $V$ (d. h. $\dim(V) = n < \infty$).

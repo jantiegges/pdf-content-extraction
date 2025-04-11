@@ -11,7 +11,3 @@ Government intervention may be particularly desirable if the assumptions of the 
 
 Second part of class considers such market failure situations
 ```
-
-[image-1:Slide showing the 1st Welfare Theorem and its implications]
-```markdown
-```

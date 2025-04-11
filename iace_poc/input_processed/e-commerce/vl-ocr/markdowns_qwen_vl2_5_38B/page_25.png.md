@@ -4,13 +4,13 @@
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1:A handshake icon] | [image-2:A heartbeat icon] | [image-3:A plus sign with a star] | [image-4:A book icon] | [image-5:A group of people icon] |
+| [image-0:A handshake icon] | [image-1:A heartbeat-like icon] | [image-2:A plus sign with a star] | [image-3:A book icon] | [image-4:A group of people icon] |
 | Key resources |  |  | Channels |  |
-| [image-6:Two hands holding water droplets] |  |  | [image-7:A megaphone icon] |  |
+| [image-5:Two hands holding water droplets] |  |  | [image-6:A megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-8:A dollar sign on a piece of paper] | [image-9:A money bag icon] |
+| [image-7:A dollar bill icon] | [image-8:A money bag icon] |
 
 ### KEY QUESTIONS
 - What are our key partners?

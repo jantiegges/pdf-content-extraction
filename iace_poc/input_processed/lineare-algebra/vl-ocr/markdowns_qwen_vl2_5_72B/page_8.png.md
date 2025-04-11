@@ -1,6 +1,6 @@
 # Vektorräume
 
-## Wahl eines Zahlkörpers
+Wahl eines Zahlkörpers
 
 Um die algebraische Struktur des Vektorraums und damit den Vektorbegriff mathematisch exakt zu fassen, benötigen wir zunächst einen Körper $\mathbb{K}$.
 

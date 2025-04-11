@@ -1,12 +1,12 @@
-# 3.3 MULTI-SIDED BUSINESS MODELS
+# 3.3 Multi-Sided Business Models
 
-## GENERAL PATTERN
+## General Pattern
 
 - Key resource required for this business model is the platform
 - Three key activities focus on development and operation of platform
 - Main costs incurred under this platform relate to maintaining and developing the platform
 
-[image-1:Multi-sided business model general pattern]
+[image-0:Multi-sided business model general pattern]
 
 - Value proposition usually creates value in three main areas:
   - Attracting customer segments

@@ -4,3 +4,5 @@
 
 - **Indifference curve, IC1 (U = U1)**
 - **IC2 (U = U2)**
+
+The graph illustrates the trade-offs between the quantity of CDs (Qc) and the quantity of movies (Qm) that provide the same level of utility (U).

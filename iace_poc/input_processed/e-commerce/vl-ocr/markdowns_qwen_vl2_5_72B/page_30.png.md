@@ -2,7 +2,7 @@
 
 ## COST STRUCTURE (II)
 
-[image-1:Business Model Canvas]
+[image-0:Business Model Canvas]
 
 ### COST-DRIVEN
 - Cost driven business models focus on minimizing costs whenever possible

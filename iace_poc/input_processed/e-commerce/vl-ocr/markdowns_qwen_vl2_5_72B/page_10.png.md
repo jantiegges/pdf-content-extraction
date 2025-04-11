@@ -2,7 +2,7 @@
 
 ## CHANNELS (I)
 
-[image-1:Business Model Canvas with highlighted Channels section]
+[image-1: Business Model Canvas with highlighted Channels section]
 
 ### KEY QUESTIONS
 - Through which channels do our customer segments want to be reached?

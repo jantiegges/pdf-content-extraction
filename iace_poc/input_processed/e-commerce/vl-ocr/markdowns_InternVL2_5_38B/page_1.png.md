@@ -1,13 +1,13 @@
 ```markdown
-![image-1:Illustration of a smartphone displaying an online store with icons for messaging, credit card, Wi-Fi, delivery, and globe. The phone screen shows a red "SHOP NOW" button and a striped awning.](image-1.png)
+![image-0:Illustration of an online store on a smartphone with icons for 24-hour service, Wi-Fi, chat, credit card, shopping cart, delivery truck, and globe.](image-url)
+```
 
-# ELECTRONIC COMMERCE 2023
+ELECTRONIC COMMERCE
 
-## CHAPTER 3: BUSINESS MODEL CANVAS
+CHAPTER 3: BUSINESS MODEL CANVAS
 
 PROF. DR. AXEL KUPPER  
 SERVICE-CENTRIC NETWORKING  
 TU BERLIN & T-LABS
+```markdown
 ```
-
-image-1

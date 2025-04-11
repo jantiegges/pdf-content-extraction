@@ -5,11 +5,9 @@ Individual A earns $30,000 per year, by working in two different jobs, 60 hours 
 
 Individual B also earns the same amount, $30,000 per year, by working part-time for 20 hours per week at $30/hour. She also pays $6,000 in taxes and hence nets out $24,000. She has a good wage rate per hour, but she prefers working less and earning less to enjoy other, non-work activities.
 
-- [ ] Individual A is most deserving of the $1,000 tax break
-- [ ] Individual B is most deserving of the $1,000 tax break
-- [ ] Both individuals are exactly equally deserving of the $1,000 tax break
+- Individual A is most deserving of the $1,000 tax break
+- Individual B is most deserving of the $1,000 tax break
+- Both individuals are exactly equally deserving of the $1,000 tax break
 
-[image-1:Survey question about tax breaks for individuals]
+[image-1:Survey question on tax break deservingness]
 ```
-
-image-1:Survey question about tax breaks for individuals

@@ -2,10 +2,10 @@
 
 ## TEIL I
 
-![image-1: Various masks and facial expressions]
+![image-0:A collection of various masks with different facial expressions]
 
 Exploring Facial Expressions with Paul Ekman
 
-253.98 Aufrufe - 04.06.2014
+236 MAG ICH NICHT TEILEN SPEICHERN
 
-$\begin{aligned}& \text { 236 } \\& \text { MAG ICH NICHT } \\& \text { TEILEN } \\& \text { SPEICHERN }\end{aligned}$
+ABONNIEREN

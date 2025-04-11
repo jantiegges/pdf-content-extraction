@@ -10,7 +10,3 @@ Indifference curves have two essential properties, both of which follow naturall
 1. Consumers prefer higher indifference curves.
 2. Indifference curves are always downward sloping.
 ```
-
-[image-4:Slide explaining preferences and indifference curves]
-```markdown
-```

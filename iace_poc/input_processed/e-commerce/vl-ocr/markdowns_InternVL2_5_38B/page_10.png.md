@@ -11,10 +11,4 @@
 - Which ones work best?
 - Which ones are most cost-efficient?
 - How are we integrating them with customer routines?
-
----
-
-ELECTRONIC COMMERCE | 2023 | CHAPTER 3
 ```
-
-image-10:Business Model Canvas with highlighted Channels section

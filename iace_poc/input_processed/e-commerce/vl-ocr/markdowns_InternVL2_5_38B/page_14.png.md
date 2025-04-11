@@ -10,7 +10,5 @@
   - Boosting sales (reselling)
 - Relationships established by a company’s business model deeply influence the overall customer experience
 
-[image-14:Business Model Canvas highlighting Customer Relationships]
+[image-14:Business Model Canvas with highlighted Customer Relationships block]
 ```
-
-image-14:Business Model Canvas highlighting Customer Relationships

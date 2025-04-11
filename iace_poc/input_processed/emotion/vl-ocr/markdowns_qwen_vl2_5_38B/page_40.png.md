@@ -5,7 +5,7 @@ behavioristische Emotionstheorie
 - **Emotionen ohne subjektive Komponente**
 - **erlernte / ererbte Reaktionsmuster** (Watson, 1913)
   - Furcht, Wut und Liebe als angeboren
-  - alle weiteren Reaktionsmuster erlernt (Konditionierung)
+  - alle weitere Reaktionsmuster erlernt (Konditionierung)
 - **Versuche mit dem „kleinen Albert“** (Watson & Rayner, 1920)
 - **Kritik:**
   - Empirische Validierung der Ergebnisse ist fragwürdig

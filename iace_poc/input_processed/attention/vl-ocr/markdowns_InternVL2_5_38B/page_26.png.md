@@ -14,5 +14,3 @@ Can positions of the sequence be processed in parallel?
 - CNNs can be parallelized but are not designed to store information.
 - Transformers can be parallelized in parts (the encoder and self-attention, the decoder only during training) and are able to memorize.
 ```
-
-[image-1:Berlin logo]

@@ -22,11 +22,11 @@
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Hand holding plus signs icon] | [image-4: Book icon] | [image-5: People icon] |
+| [image-0: Handshake icon] | [image-1: Waveform icon] | [image-2: Hand holding plus signs icon] | [image-3: Book icon] | [image-4: People icon] |
 | Key resources |  |  | Channels |  |
-| [image-6: Hands holding water droplets icon] |  |  | [image-7: Megaphone icon] |  |
+| [image-5: Hands holding water droplets icon] |  |  | [image-6: Megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-8: Coupon icon] | [image-9: Money bag icon] |
+| [image-7: Coupon icon] | [image-8: Money bag icon] |
 ```

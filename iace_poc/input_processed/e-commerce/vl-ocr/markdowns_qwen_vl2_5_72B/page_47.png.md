@@ -2,7 +2,7 @@
 
 ## Customer Jobs (I)
 
-![image-1: A diagram illustrating customer jobs with sections for Gains, Pains, and Customer jobs]
+![image-0:A diagram illustrating customer jobs with sections for gains, pains, and customer jobs.]
 
 ### Functional Jobs
 - When customers try to perform or complete a specific task or solve a specific problem

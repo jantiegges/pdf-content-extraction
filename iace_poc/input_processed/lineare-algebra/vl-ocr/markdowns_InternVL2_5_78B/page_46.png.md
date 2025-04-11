@@ -5,7 +5,7 @@
 
 Auf Seite 140 hatten wir bereitet bestätigt, dass Abbildungen der Form
 \[ 
-A: \mathbb{K}^n \to \mathbb{K}^m, \quad \vec{x} \mapsto \vec{y} = A\vec{x},
+A: \mathbb{K}^n \to \mathbb{K}^m, \quad \vec{x} \mapsto \vec{y} = A\vec{x}, 
 \]
 linear sind.
 

@@ -8,14 +8,14 @@ Allerdings führt man die Umformungen noch weiter und erzeugt schließlich eine 
 \[
 \tilde{A} = [I_r \ R] =
 \begin{bmatrix}
-1 & 0 & \dots & 0 & * & \dots & * \\
-0 & 1 & \dots & 0 & * & \dots & * \\
+1 & 0 & \ldots & 0 & * & \ldots & * \\
+0 & 1 & \ldots & 0 & * & \ldots & * \\
 \vdots & \vdots & \ddots & \vdots & \vdots & \ddots & \vdots \\
-0 & 0 & \dots & 1 & * & \dots & *
+0 & 0 & \ldots & 1 & * & \ldots & *
 \end{bmatrix}.
 \tag{3.4}
 \]
 
-Dabei ist $ I_r $ die $ r $-dimensionale Einheitsmatrix und $ R \in \mathbb{K}^{r \times (n-r)} $ eine beliebige Restmatrix, die auch entfallen kann.
+Dabei ist $ I_r $, die $ r $-dimensionale Einheitsmatrix, und $ R \in \mathbb{K}^{r \times (n-r)} $ eine beliebige Restmatrix, die auch entfallen kann.
 
 Wir wollen hier nur den Fall betrachten, dass $ A \vec{x} = \vec{b} $ eindeutig lösbar ist ($ r = n $). Das Gleichungssystem wird dann in ein äquivalentes System $ I_n \vec{x} = \tilde{\vec{b}} $ überführt, dessen Lösung $ \vec{x} = \tilde{\vec{b}} $ direkt abgelesen werden kann.

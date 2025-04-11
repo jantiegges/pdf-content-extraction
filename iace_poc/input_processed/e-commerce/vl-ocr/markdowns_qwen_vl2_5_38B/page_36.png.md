@@ -6,10 +6,10 @@
 
 | Key partners                     | Key activities                     | Value proposition                     | Customer relationships                | Customer segments                     |
 |-----------------------------------|-------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| Platform development              | Platform development               | Self-publishing services              | Communities of interest               | Niche authors                         |
-| Logistics                         | Logistics                          | Marketplace for niche content         | Online profile                        | Niche audiences                       |
-| Key resources                     | Print-on-demand infrastructure     |                                        | Channels                               |                                        |
-| Platform                          |                                   |                                        | lulu.com                              |                                        |
+| Platform development              | Self-publishing services           | Communities of interest               | Niche authors                         |
+| Logistics                         | Marketplace for niche content      | Online profile                       | Niche audiences                       |
+| Platform                         |                                    | Channels                              |                                        |
+| Print-on-demand infrastructure    |                                    | lulu.com                             |                                        |
 
 | Cost structure                    | Revenue streams                    |
 |-----------------------------------|-------------------------------------|

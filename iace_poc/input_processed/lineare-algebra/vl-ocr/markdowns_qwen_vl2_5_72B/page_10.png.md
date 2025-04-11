@@ -1,4 +1,4 @@
-$\bullet+: V \times V \rightarrow V$ bedeutet, dass die Addition je zwei Vektoren $a$ und $b$ einen Vektor $a+b$ zuordnet
+$\bullet+\colon V \times V \rightarrow V$ bedeutet, dass die Addition je zwei Vektoren $a$ und $b$ einen Vektor $a+b$ zuordnet
 
 $\bullet \cdot: \mathbb{K} \times V \rightarrow V$ bedeutet, dass die Skalarmultiplikation je einer Zahl $\lambda$ und einem Vektor $a$ einen Vektor $\lambda \cdot a$ zuordnet.
 

@@ -1,7 +1,7 @@
 ```markdown
 ## 3.1 BUSINESS MODEL CANVAS COST STRUCTURE (II)
 
-[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, and Revenue streams]
+[image-1: Business Model Canvas with sections labeled Key Partners, Key Activities, Key Resources, Value Proposition, Channels, Customer Relationships, Customer Segments, Cost Structure, and Revenue Streams]
 
 ### COST-DRIVEN
 - Cost driven business models focus on minimizing costs whenever possible

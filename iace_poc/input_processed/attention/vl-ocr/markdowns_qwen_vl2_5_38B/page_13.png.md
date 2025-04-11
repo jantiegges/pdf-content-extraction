@@ -12,13 +12,11 @@ $$
 w_{ij} = x_i^T x_j \quad \text{with softmax normalization} \quad W_{ij} = \frac{\exp w_{ij}}{\sum_{j} \exp w_{ij}}
 $$
 
-So far, we have not introduced any learnable parameters. Further, note that every $x_i$ fulfills three different roles in this. Every $x_i$ is...
+So far, we have not introduced any learnable parameters. Further, note that every $x_i$ fulfills three different roles in this. Every $x_i$ is:
 
 - **compared to all other data features to compute its own weights to later compute output $y_i$, e.g., in the above dot-product $w_{i1} = x_i^T x_1$.**
   - → **query**
-
 - **compared to all other data features to compute weights to compute their output, e.g., $w_{1i} = x_1^T x_i$.**
   - → **key**
-
 - **used as a feature to compute the actual output $y_i$, e.g., via the contribution of $W_{i1} x_1$ for $y_1$.**
   - → **value**

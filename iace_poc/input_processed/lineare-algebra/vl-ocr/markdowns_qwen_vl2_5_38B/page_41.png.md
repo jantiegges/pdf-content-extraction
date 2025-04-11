@@ -1,4 +1,7 @@
-### Satz 3.12
+### Matrizen und lineare Abbildungen
+#### Rechenregeln für die Matrizenmultiplikation
+
+**Satz 3.12**
 
 Im Zusammenhang mit der Matrizenmultiplikation gelten folgende Rechenregeln:
 

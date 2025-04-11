@@ -24,5 +24,4 @@
 6. **D. Patterson, J. Gonzalez, Q. Le, C. Liang, L.-M. Munguia, D. Rothchild, D. So, M. Teixer, and J. Dean.**  
    Carbon emissions and large neural network training, 2021.
 
-7. **H. Peng, N. Pappas, D. Yogatama, R. Schwartz, N. A. Smith, and L. Kong.**  
-   Random feature attention
+7. **H. Peng, N. Pappas, D. Yogatama, R. Schwartz, N. A

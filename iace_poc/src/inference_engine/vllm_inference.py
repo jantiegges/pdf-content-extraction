@@ -3,7 +3,7 @@ from transformers import AutoTokenizer
 from vllm import EngineArgs
 from vllm.lora.request import LoRARequest
 
-model_folderpath = "models"
+model_folderpath = "../models"
 
 
 class ModelRequestData(NamedTuple):

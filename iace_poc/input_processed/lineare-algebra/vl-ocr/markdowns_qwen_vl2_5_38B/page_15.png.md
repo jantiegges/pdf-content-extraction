@@ -1,5 +1,5 @@
-### Vektorräume
-#### Rechenregeln
+## Vektorräume
+### Rechenregeln
 
 In Vektorräumen gelten weiterhin folgende Rechenregeln:
 

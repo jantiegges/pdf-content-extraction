@@ -1,26 +1,22 @@
 ```markdown
 # Was ist eine Emotion?
-## Der Verhaltenssaspekt – Zwei Teilaspekte
+## Der Verhaltensaspekt – Zwei Teilaspekte
 
-### Ausdruckssaspekt
-- betrifft *unwillkürliches*, *expressives Ausdrucksverhalten*, insbesondere:
+### Ausdruckaspekt
+- betrifft **unwillkürliche**, **expressive** Ausdrucksverhalten, insbesondere:
   - Gesichtsausdruck (Mimik)
   - Körperhaltung
   - unwillkürliche Bewegungen
   - Modulation der Stimme
 
-[image-1:Four black and white images of babies showing different facial expressions]
+[image-1:Black and white images of babies showing different facial expressions]
 
 ### Handlungsaspekt
-- betrifft *willkürliche*, *instrumentelle Handlungen*, wie z.B.:
+- betrifft **willkürliche**, **instrumentelle** Handlungen, wie z.B.:
   - Angriffsreaktionen
   - Fluchtverhalten
   - Vermeidungshandlungen...
   - und natürlich auch Sprache
 
-[image-0:Two people in a heated conversation]
-```
-
-image-1, image-0
-```markdown
+[image-0:Two people engaged in a heated conversation]
 ```

@@ -2,7 +2,7 @@
 
 ## KEY PARTNERS (I)
 
-![image-1:Business Model Canvas with key partners highlighted]
+![image-0: Business Model Canvas with highlighted sections for key partners, key activities, key resources, value proposition, customer relationships, customer segments, channels, cost structure, and revenue streams]
 
 ### KEY QUESTIONS
 - What are our key partners?

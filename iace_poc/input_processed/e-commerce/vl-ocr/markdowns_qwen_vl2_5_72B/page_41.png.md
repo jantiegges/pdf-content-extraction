@@ -1,8 +1,8 @@
-# 3.4 FREE BUSINESS MODELS
+## 3.4 FREE BUSINESS MODELS
 
-## ADVERTISING (II)
+### ADVERTISING (II)
 
-[image-1:Business model canvas for a free newspaper]
+[image-0:Business model canvas for a free newspaper]
 
 - Advertising is a well-established revenue source that enables free offers
 - FREE based on advertising is a particular form of multi-sided platform pattern

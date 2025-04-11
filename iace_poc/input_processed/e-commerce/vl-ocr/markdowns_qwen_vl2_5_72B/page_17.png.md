@@ -1,8 +1,8 @@
-# 3.1 BUSINESS MODEL CANVAS
+## 3.1 BUSINESS MODEL CANVAS
 
-## REVENUE STREAMS (II)
+### REVENUE STREAMS (II)
 
-[image-1:Business Model Canvas with highlighted Revenue Streams section]
+[image-0:Business Model Canvas]
 
 - Revenue Streams building block represents the cash a company generates from each customer segment (costs must be subtracted from revenues to create earnings)
 - Each revenue stream may have different pricing mechanisms (list prices, bargaining, auctioning, market dependent, volume dependent, yield management)

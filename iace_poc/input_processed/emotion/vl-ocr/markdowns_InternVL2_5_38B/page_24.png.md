@@ -9,5 +9,3 @@
 
 - Aber auch eine vollständige Kontrolle der Mimik gelingt nicht immer, so dass Emotionen, die der dargestellten Emotion **zur widerrlaufen „durchscheinen“** können
 ```
-
-[image-1:Logo of TU Berlin with text "PFI WiSe21/22 TEIL I"]

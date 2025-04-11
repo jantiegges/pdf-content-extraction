@@ -1,20 +1,19 @@
 ```markdown
 # Emotionsmessung
 
-- Standardisierte, kontrollierte Messung von Emotionen ist auf verschiedenen Ebenen möglich
+- Standardisierte, kontrollierte Messung von Emotionen ist auf **verschiedenen Ebenen möglich**
 
 [image-0: Diagram illustrating levels of emotion measurement]
 
-- **Erlebensaspekt**
-  - Erleben
+- **Ebenen von Emotionen (Reaktionstriaas)**
+  - **Erlebensaspekt**
+    - Erleben
     - subjektiv / kognitiv
-  - Bewertung
-
-- **Reaktionstria (Ebenen von Emotionen)**
-  - physiologischer Aspekt
+    - Bewertung
+  - **physiologischer Aspekt**
     - ZNS
     - ANS
-  - Verhaltensaspekt
+  - **Verhaltensaspekt**
     - Ausdruck (expressiv)
     - Handlungen (instrumentell)
 ```

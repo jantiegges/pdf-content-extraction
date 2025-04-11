@@ -2,7 +2,7 @@
 
 ## CUSTOMER SEGMENTS (III)
 
-[image-1:Business Model Canvas with highlighted Customer Segments]
+![image-0: Business Model Canvas with highlighted Customer Segments]
 
 ### MASS MARKET
 - Does not distinguish between different customer segments

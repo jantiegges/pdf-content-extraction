@@ -1,12 +1,11 @@
-# 3.4 FREE BUSINESS MODELS
+## 3.4 Free Business Models
 
-## ADVERTISING (I)
+### Advertising (I)
 
 - Main costs relate to developing and maintaining the platform
 - Traffic generation and retention costs may also arise
 
-[image-1:Business model canvas for advertising-based free business model]
+[image-0:Business model canvas for advertising-based free business model]
 
-- With the right product or service and high traffic the platform becomes interesting to advertisers, which allows charging fees to subsidize free products and services
-
-Free products or services generate high platform traffic and increase attractiveness to advertisers
+- With the right product or service and high traffic, the platform becomes interesting to advertisers, which allows charging fees to subsidize free products and services
+- Free products or services generate high platform traffic and increase attractiveness to advertisers

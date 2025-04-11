@@ -1,7 +1,13 @@
-![image-1:Graph showing market equilibrium with supply and demand curves, consumer surplus, and producer surplus. The supply curve is labeled S(p), the demand curve is labeled D(p), the equilibrium price is marked as P*, and the equilibrium quantity is marked as Q*. The consumer surplus is the area above the equilibrium price and below the demand curve, while the producer surplus is the area below the equilibrium price and above the supply curve.]
+![image-1:Graph showing market equilibrium with consumer and producer surplus]
 
-- **Market Equilibrium**: The point where the supply curve \( S(p) \) and the demand curve \( D(p) \) intersect.
-- **Consumer Surplus**: The area above the equilibrium price \( P^* \) and below the demand curve \( D(p) \).
-- **Producer Surplus**: The area below the equilibrium price \( P^* \) and above the supply curve \( S(p) \).
+- **P**: Price
+- **Q**: Quantity
+- **P***: Equilibrium price
+- **Q***: Equilibrium quantity
+- **D(p)**: Demand curve
+- **S(p)**: Supply curve
 
-[image-1:Graph showing market equilibrium with supply and demand curves, consumer surplus, and producer surplus.]
+- **Consumer surplus**: The area above the equilibrium price and below the demand curve.
+- **Producer surplus**: The area below the equilibrium price and above the supply curve.
+
+- **Market equilibrium**: The point where the supply and demand curves intersect, indicating the equilibrium price and quantity.

@@ -9,4 +9,4 @@ Warum aber erschrecken wir vor dem gleichen Reiz (Bär) in einer Situation (frei
 
 [image-1: Spectacled bear eating watermelon in a zoo enclosure]
 
-Auch höherer kognitive Bewertungen spielen eine Rolle bei der Emotionsgenese.
+Auch höherer kognitiver Bewertungen spielen eine Rolle bei der Emotionsgenesis.

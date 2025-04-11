@@ -1,5 +1,7 @@
-## Wie entstehen Emotionen?
-### Kognitive Bewertungstheorien
+# Wie entstehen Emotionen?
+## Kognitive Bewertungstheorien
+
+### TEIL 1
 
 - **Experiment von Schachter und Singer zur kognitiven Bewertung emotionaler Erregung**
 

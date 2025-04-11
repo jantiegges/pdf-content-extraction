@@ -45,5 +45,3 @@
   - Offered for free
   - Distributed in high-traffic commuter zones and public transport networks by hand and with self-service racks
 ```
-
-image-1:Business Model Canvas for Free Newspaper

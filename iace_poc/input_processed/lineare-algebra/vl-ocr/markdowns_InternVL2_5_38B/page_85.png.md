@@ -25,7 +25,3 @@ A = \begin{bmatrix}
 
 und beliebigem \(\vec{b} \in \mathbb{R}^3\) eine eindeutige Lösung besitzt
 ```
-
-[image-1:Slide on determinants and rank in linear algebra]
-```markdown
-```

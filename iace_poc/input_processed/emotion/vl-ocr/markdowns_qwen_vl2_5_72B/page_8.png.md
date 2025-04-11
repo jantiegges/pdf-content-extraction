@@ -23,11 +23,3 @@ Aspekt
 Vehaltens-
 
 aspekt
-
-Ausdruck
-
-(expressiv)
-
-Handlungen
-
-(instrumentell)

@@ -1,53 +1,56 @@
 ```markdown
-## 3.5 VALUE PROPOSITION DESIGN
-### SAME CUSTOMER, DIFFERENT SOLUTIONS
+# 3.5 VALUE PROPOSITION DESIGN
+## SAME CUSTOMER, DIFFERENT SOLUTIONS
 
-#### [image-1: Value Proposition Design Diagrams]
-The slide presents four different value proposition designs for the same customer, each offering a unique solution:
+### [image-1: Value Proposition Design Diagrams]
 
-1. **Dinner in Town**
-   - **Ideal for conversation**
-   - **Intimate setting**
-   - **Dinner in town**
-   - **Ideal for conversation**
+The slide illustrates different value propositions for the same customer, showcasing various solutions tailored to meet different needs. The diagrams are divided into four sections, each representing a different scenario:
 
-2. **Movies on Big Screen**
-   - **Movie website**
-   - **Big screen & surround sound**
-   - **Movies on big screen**
-   - **Advanced online booking**
-   - **Duo seats**
+#### 1. **Dinner in Town**
+- **Ideal for conversation**
+- **Intimate setting**
+- **Dinner in town**
 
-3. **Movie Home Rentals**
-   - **Home comfort**
-   - **Largest library**
-   - **Control of experience**
-   - **Instant access**
-   - **Movie home rentals**
+#### 2. **Movies on Big Screen**
+- **Movie website**
+- **Big screen & surround sound**
+- **Movies on big screen**
+- **Advanced online booking**
+- **Duo seats**
 
-4. **Spa for Couples**
-   - **Spa for couples**
-   - **Stress relief**
-   - **Choose time to go**
-   - **Ideal for conversation**
+#### 3. **Movie Home Rentals**
+- **Home comfort**
+- **Largest library**
+- **Control of experience**
+- **Movie home rentals**
+- **Instant access**
 
-5. **Online Visual Art Exhibit**
-   - **Home comfort**
-   - **Intellectually stimulating**
-   - **Instant access**
-   - **No babysitter needed**
-   - **Online visual art exhibit**
+#### 4. **Spa for Couples**
+- **Ideal for conversation**
+- **Spa for couples**
+- **Stress relief**
+- **Choose time to go**
 
-#### [image-2: Customer Needs and Pain Points]
-- **Pain Points:**
-  - Waiting in line
-  - Not able to get babysitter
-  - Not intimate enough
-  - Boring
+#### 5. **Online Visual Art Exhibit**
+- **Home comfort**
+- **Intellectually stimulating**
+- **Online visual art exhibit**
+- **Instant access**
+- **No babysitter needed**
 
-- **Gains:**
+### [image-0: Customer Needs and Pain Points]
+
+The final diagram on the right highlights the customer's needs and pain points:
+
+- **Needs:**
   - Leads to great conversation
   - Both enjoyed moment
   - Share moment of fun
   - Connect with each other
+
+- **Pain Points:**
+  - Waiting in line
+  - Frustrating
+  - Not able to get babysitter
+  - Not intimate enough
 ```

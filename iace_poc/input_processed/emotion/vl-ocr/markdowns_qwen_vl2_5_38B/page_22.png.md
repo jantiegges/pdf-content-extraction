@@ -6,8 +6,6 @@
 
 ### Beispiel Furcht:
 - weit geöffnete Augen / Pupillen → weites Sichtfeld zur Erkennung unerwarteter Reize
-- Aktivitätssteigerung ANS:
-  → ermöglicht schnelle Flucht- bzw. Kampfreaktion
-- kommunikative Funktion
-  → warnt andere „Artgenossen“ vor potentieller Bedrohung
+- Aktivitätssteigerung ANS: → ermöglicht schnelle Flucht- bzw. Kampfreaktion
+- kommunikative Funktion → warnt andere „Artgenossen“ vor potentieller Bedrohung
 - insbesondere bei negativen Emotionen gut erforscht

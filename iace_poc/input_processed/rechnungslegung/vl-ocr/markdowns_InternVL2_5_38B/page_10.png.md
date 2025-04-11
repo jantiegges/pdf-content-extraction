@@ -9,5 +9,3 @@
 
 - Die Bewertung des Planvermögens erfolgt zum beiliegenden Zeitwert (IFRS 13).
 ```
-
-[image-1:Slide on external financing through plan assets]

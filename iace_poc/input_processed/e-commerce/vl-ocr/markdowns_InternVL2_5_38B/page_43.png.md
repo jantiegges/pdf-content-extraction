@@ -11,20 +11,14 @@
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|-------------------------|--------------------|
-|              | Product and/or service delivery | "HOOK*" product or service | Lock-in | Identified customer segment |
-|              |                |                   |                         | Customers are attracted by the instant gratification of a cheap or free initial product or service |
+|              | Product and/or service delivery | "HOOK" product or service | Lock-in | Identified customer segment |
+|              |                |                   |                         |                    |
+| Key resources | Cost structure | Revenue streams | Channels |                  |
+| Patents, Brand | Production and service, Subsidizing of "BAIT" product | Repeat purchases of "HOOK" product or service |                |                  |
+|              |                | X purchase on "BAIT" |                |                  |
 
-| Key resources | Channels | Revenue streams |
-|---------------|----------|------------------|
-| Patents       |          | Repeat purchases of "HOOK" product or service |
-| Brand         |          | X purchase on "BAIT" |
-| Production and service |          | Subsidizing of "BAIT" product |
-
+- Customers are attracted by the instant gratification of a cheap or free initial product or service
 - The initial one-time purchase generates little or no revenue, but is made up for repeat follow-up purchases of high-margin products or services
 
-[image-43:Business Model Canvas for Bait & Hook Model]
-```
-
-image-43:Business Model Canvas for Bait & Hook Model
-```markdown
+[image-0:Business Model Canvas for Bait & Hook Model]
 ```

@@ -14,5 +14,5 @@
 - Fulfill a desire customers dream about
 - Produce positive outcomes matching a customer's success and failure criteria
 
-[image-1: Diagram showing "Gain creators" and "Pain relievers" with icons representing products and services]
+[image-0: Diagram showing "Gain creators" and "Pain relievers" with icons representing products and services]
 ```

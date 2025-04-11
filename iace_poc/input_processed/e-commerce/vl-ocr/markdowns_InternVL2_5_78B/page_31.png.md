@@ -2,7 +2,7 @@
 ## 3.1 BUSINESS MODEL CANVAS
 ### COST STRUCTURE (III)
 
-[image-1: Business Model Canvas showing components such as Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams]
+[image-1: Business Model Canvas showing components such as Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams.]
 
 #### FIXED COSTS
 - Costs that remain the same despite the volume of goods and services produced

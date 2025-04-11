@@ -3,21 +3,7 @@
 
 ## SAME CUSTOMER, DIFFERENT SOLUTIONS
 
-[image-1: Four quadrants with sticky notes describing different value propositions for a customer. The quadrants include:
-- Dinner in town: ideal for conversation, intimate setting.
-- Movies on big screen: movie website, big screen & surround sound, advanced online booking, duo seats.
-- Spa for couples: ideal for conversation, stress relief, choose time to go.
-- Movie home rentals: home comfort, largest library, control of experience, instant access.
-- Online visual art exhibit: home comfort, intellectually stimulating, instant access, no babysitter needed.
-]
+[image-1: Diagram showing four value propositions for a customer, each with different solutions such as dinner in town, movies on a big screen, spa for couples, and online visual art exhibit. Each solution includes benefits like "ideal for conversation," "advanced online booking," "stress relief," and "instant access."]
 
-[image-2: Circular diagram with a silhouette of a head. The diagram includes:
-- Both enjoyed moment
-- Leads to great conversation
-- Share a moment of fun
-- Connect with each other
-- Waiting in line (Pain)
-- Not able to get babysitter (Pain)
-- Not intimate enough (Pain)
-]
+[image-0: Circular diagram with a silhouette of a head, illustrating customer thoughts. Positive aspects include "leads to great conversation," "both enjoyed moment," and "share a moment of fun." Negative aspects include "waiting in line," "not able to get babysitter," and "not intimate enough."]
 ```

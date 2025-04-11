@@ -7,5 +7,5 @@
 **Felix Kretschmer**  
 **31.01.2022**
 
-[image-1: TU Berlin logo with "WiSe 21/22" text]
+![image-1: TU Berlin logo with "WiSe 21/22" text](image-1.png)
 ```

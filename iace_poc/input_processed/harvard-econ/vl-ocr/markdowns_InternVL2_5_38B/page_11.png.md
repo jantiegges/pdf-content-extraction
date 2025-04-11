@@ -9,7 +9,7 @@ Individual maximizes utility subject to budget constraint:
 
 **Solution:**
 
-\[
+\[ 
 MRS_{1,2} = \frac{p_1}{p_2}
 \]
 
@@ -23,9 +23,5 @@ The first order condition (FOC) is:
 \frac{\partial u}{\partial X_1} - \frac{p_1}{p_2} \cdot \frac{\partial u}{\partial X_2} = 0
 \]
 
-At the optimal choice, the individual is indifferent between buying 1 extra unit of good 1 for \$ \( p_1 \) and buying \( p_1 / p_2 \) extra units of good 2 (also for \$ \( p_1 \))
-```
-
-[image-11:Slide showing the concept of utility maximization with budget constraints and the mathematical derivation of the marginal rate of substitution (MRS).]
-```markdown
+At the optimal choice, the individual is indifferent between buying 1 extra unit of good 1 for $ \( p_1 \) and buying \( p_1 / p_2 \) extra units of good 2 (also for $ \( p_1 \))
 ```

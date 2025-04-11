@@ -16,5 +16,3 @@ Diese Aufgabe ist gleichbedeutend mit der Lösung der Matrixgleichung
 
 wobei \( X \in \mathbb{R}^{n \times \ell} \) gesucht ist, und \( B \in \mathbb{R}^{n \times \ell} \) als Spalten gerade die rechten Seiten \(\vec{b}_i\) enthält.
 ```
-
-[image-1:Slide on Linear Equation Systems comparing Gauss and Gauss-Jordan methods]

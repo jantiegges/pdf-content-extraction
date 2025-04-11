@@ -7,4 +7,4 @@ Man beschreibt sie durch **Vektoren**. Wirken die Kräfte in einer Ebene, verwen
 
 Man kann Kräfte (Vektoren) mit einer Zahl $\lambda$ multiplizieren: dabei wird die Richtung beibehalten oder (bei negativem $\lambda$) umgekehrt und der Betrag mit $|\lambda|$ multipliziert.
 
-[Image-1: Darstellung von Kräften in einer Ebene mit verschiedenen Vektoren: $\vec{F}$, $2\vec{F}$, und $-\vec{F}$.]
+[Image-1: Darstellung von Kräften als Vektoren in einer Ebene. Drei unterschiedliche Kräfte sind dargestellt: $\vec{F}$, $2\vec{F}$ und $-\vec{F}$. Jede Kraft ist durch einen Pfeil mit entsprechender Länge und Richtung visualisiert.]

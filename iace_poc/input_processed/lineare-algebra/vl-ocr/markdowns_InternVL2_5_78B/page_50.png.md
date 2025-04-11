@@ -8,7 +8,7 @@
 Für \( A \in \mathbb{K}^{m \times n} \) gilt
 
 \[
-\text{rang}(A) = \dim \mathcal{R}(A) = \dim \mathcal{R}\left(A^T\right).
+\text{rang}(A) = \dim \mathcal{R}(A) = \dim \mathcal{R}(A^T).
 \]
 
 Die maximale Anzahl linear unabhängiger Spalten von \( A \) ist also gleich der maximalen Anzahl linear unabhängiger Zeilen, und beide stimmen mit dem Rang von \( A \) überein.

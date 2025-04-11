@@ -1,23 +1,19 @@
 ```markdown
-3.2 LONG TAIL BUSINESS MODELS  
-EXAMPLE: LULU.COM (II)
+# 3.2 LONG TAIL BUSINESS MODELS
+## EXAMPLE: LULU.COM (II)
 
-![image-1:Old model and New model comparison]
+![image-0:Comparison of old and new business models for book publishing and sales]
 
-Old model:
-- A person at a desk thinking, "This is the next bestseller!"
-- A person walking away from a desk labeled "PUBLISHER" with a thought bubble, "This will never sell."
-- A large printing machine with stacks of books.
-- A book store with a sign "BOOK STORE."
+- **Old model**
+  - An author writes a book and believes it will be a bestseller.
+  - The publisher doubts the book's success.
+  - Books are printed in large quantities using a printing machine.
+  - Books are sold in a traditional book store.
 
-New model:
-- A person at a desk with a thought bubble, "Cool Book!"
-- A person at a computer with a magnet labeled "LULU.COM" attracting books.
-- A printing machine with a thought bubble, "PRINT ON DEMAND."
-- A delivery person handing a box to a person.
-- A person celebrating with a thought bubble, "YEAH!! SOLD 50 BOOKS!"
-
-ELECTRONIC COMMERCE | 2023 | CHAPTER 3
+- **New model**
+  - An author writes a book and uploads it to Lulu.com.
+  - A reader finds the book and thinks it's cool.
+  - The book is printed on demand.
+  - The book is delivered directly to the reader.
+  - The author celebrates selling 50 books.
 ```
-
-image-1:Old model and New model comparison comparison

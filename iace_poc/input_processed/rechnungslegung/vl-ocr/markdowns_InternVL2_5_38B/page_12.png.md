@@ -11,6 +11,3 @@
 - Dienstzeitaufwand und Nettozinsaufwand sind GuV-wirksam zu erfassen.
   Neubewertungen werden hingegen GuV-neutral im sonstigen Ergebnis erfasst.
 ```
-
-[image-1:Ermittlung der im Gesamtergebnis zu erfassenden Beträge]
-```

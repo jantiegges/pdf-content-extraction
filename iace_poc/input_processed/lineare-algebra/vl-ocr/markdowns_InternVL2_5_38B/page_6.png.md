@@ -9,7 +9,5 @@ Man beschreibt sie durch **Vektoren**. Wirkten die Kräfte in einer Ebene, verwe
 
 Man kann Kräfte (Vektoren) mit einer Zahl \(\lambda\) multiplizieren: dabei wird die Richtung beibehalten oder (bei negativem \(\lambda\)) umgekehrt und der Betrag mit \(|\lambda|\) multipliziert.
 
-[image-1:Illustration showing a force F acting on a block, a force 2F acting on a block, and a force -F acting on a block.]
+[image-0:Illustration showing a box on a surface with forces labeled \(F\), \(2F\), and \(-F\).]
 ```
-
-image-1

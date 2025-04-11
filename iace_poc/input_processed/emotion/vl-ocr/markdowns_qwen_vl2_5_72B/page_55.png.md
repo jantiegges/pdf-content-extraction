@@ -1,8 +1,8 @@
-Aktueller Forschungsstand
+## Aktueller Forschungsstand
 
 - Entstehen einer Emotion durch eine Vielzahl von Faktoren
 
-[image-0:A flowchart illustrating the process of emotion generation through various factors such as triggering event, emotional expression, cognitive evaluation, emotional belief, and autonomic arousal.]
+[image-0:Flowchart showing the process of emotion generation through various factors such as triggering event, emotional expression, cognitive evaluation, and autonomic arousal.]
 
 - Vielzahl von Theorien und Modellen erklären das Entstehen von Emotionen
 - Uneinigkeit darüber, was eine Emotion eigentlich ist

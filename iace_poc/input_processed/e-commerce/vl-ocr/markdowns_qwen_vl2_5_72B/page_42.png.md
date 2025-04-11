@@ -2,7 +2,7 @@
 
 ### FREEMIUM (II)
 
-[image-1:Pie chart showing that 90% of Skype users consume free services]
+[image-0:Pie chart showing 90% of Skype users consume free services]
 
 - "Freemium" stands for business models, mainly Web-based, that blend free basic services with paid premium services
 - Characterized by a large user base benefiting from a free, no-strings attached offer

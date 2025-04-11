@@ -12,10 +12,3 @@ Im Zusammenhang mit der Matrizenmultiplikation gelten folgende Rechenregeln:
 - \(\lambda(AB) = (\lambda A)B = A(\lambda B)\) für alle \(\lambda \in \mathbb{K}, A \in \mathbb{K}^{m \times n}, B \in \mathbb{K}^{n \times p}\),
 - \((AB)^T = B^T A^T\) und \((AB)^H = B^H A^H\) für alle \(A \in \mathbb{K}^{m \times n}, B \in \mathbb{K}^{n \times p}\),
 ```
-
-[image-1:Slide showing matrix multiplication rules]
-```markdown
-Mathematik I
-Wintersemester 2015/16
-137 / 303
-```

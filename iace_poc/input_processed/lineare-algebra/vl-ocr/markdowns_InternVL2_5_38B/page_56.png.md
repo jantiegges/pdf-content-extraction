@@ -11,8 +11,4 @@ Machen Sie sich dies anhand des relativ trivialen Gleichungssystems
 graphisch klar. Verwenden Sie im Ansatz (3.3) aus Satz 3.18 auch verschiedene \(\vec{x}_0\).
 
 Verifizieren Sie die Beziehung (3.3).
-
-[image-1:Slide on linear equation systems]
 ```
-
-image-1:Slide on linear equation systems

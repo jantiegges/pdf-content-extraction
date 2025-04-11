@@ -1,5 +1,6 @@
 ```markdown
 # Determinanten
+
 ## Regel von Sarrus*
 
 Im Fall \( n = 3 \) verwendet man zur Berechnung einer Determinante gerne folgendes Schema:

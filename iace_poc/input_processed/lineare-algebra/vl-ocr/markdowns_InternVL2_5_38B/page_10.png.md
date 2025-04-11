@@ -10,7 +10,3 @@ Dies entspricht genau dem Charakter der am Beispiel physikalischer Kräfte disku
 
 Auch wenn sich die Menge \( V \) und die algebraische Struktur \( \mathcal{V} := (V; +, \cdot) \) prinzipiell unterscheiden, verwendete man statt des umständlichen \( (V; +, \cdot) \) fast immer nur \( V \) als Bezeichnung des Vektorraums.
 ```
-
-[image-1:Slide on Vector Spaces]
-```markdown
-```

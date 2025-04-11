@@ -8,7 +8,7 @@
 | Summe Δ Aktiva | -4.285,71    | -13.957,14   |
 | **Δ Passiva**  |              |              |
 | EK-Effekt G+V (kumuliert) | -5.714,29    | -12.833,33  |
-| EK-Effekt OCI (kumuliert) | -952,38      | -1123,81    |
+| EK-Effekt OCI (kumuliert) | -952,38      | -1.123,81   |
 | Pensionsrückstellungen | 2.380,95     | 0,00        |
 | Summe Δ Passiva | -4.285,71    | -13.957,14   |
 ```

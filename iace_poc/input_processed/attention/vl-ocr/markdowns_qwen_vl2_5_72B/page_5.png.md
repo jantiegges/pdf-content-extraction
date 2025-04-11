@@ -2,6 +2,6 @@
 
 ## Pop-Out Effect
 
-![image-1:A grid of red lines with a single green line that stands out due to its color difference.]
+![image-0:A grid of red horizontal lines with one green horizontal line that stands out due to its different color.]
 
 Time to find target is independent of display size, i.e., the number of items (involuntary, bottom-up)

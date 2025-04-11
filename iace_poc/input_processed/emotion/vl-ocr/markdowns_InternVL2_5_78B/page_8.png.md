@@ -2,18 +2,18 @@
 # Was ist eine Emotion?
 ## Ebenen der Emotion und die Reaktionstrias
 
-[image-1: Physiologischer Aspekt der Emotionen]
+[image-0: Diagram illustrating the levels of emotions and their reaction patterns]
 
-- **ZNS** (zentrales Nervensystem)
-- **ANS** (autonomes Nervensystem)
+### Ebenen der Emotionen (Reaktionstrias)
 
-- **Bewertung** (Erlebensaspekt subjektiv / kognitiv)
-- **Erleben**
+- **Bewertung**
+  - Erlebensaspekt subjektiv / kognitiv
 
-- **Ausdruck (expressiv)**
-- **Handlungen (instrumentell)**
+- **physiologischer Aspekt**
+  - ZNS
+  - ANS
 
-### EBENEN DER EMOTIONEN (Reaktionstrias)
+- **Verhaltensaspekt**
+  - Ausdruck (expressiv)
+  - Handlungen (instrumentell)
 ```
-
-Note: The blue bounding-box marked as "1" corresponds to the physiological aspect of emotions, including the ZNS and ANS.

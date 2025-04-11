@@ -1,4 +1,5 @@
-# Inhalt
+$\text { Inhalt }$
 
-1. Grundlagen
-2. Lineare Algebra
+1 Grundlagen
+
+2 Lineare Algebra

@@ -2,20 +2,20 @@
 # Outline
 
 ## Motivation
-- Cognitive motivation/inspiration
-- Machine-based attention
-- Weighting of features/channels (CNNs, RNNs)
-- Sequential modeling - Log-Likelihood (language, molecules)
+- cognitive motivation/inspiration
+- machine-based attention
+- weighting of features/channels (CNNs, RNNs)
+- sequential modeling - Log-Likelihood (language, molecules)
 
 ## Introduction Attention Mechanisms
-- Linear combination/coefficients
-- Simple non-linear combinations
-- Encoder-decoder dot products
+- linear combination/coefficients
+- simple non-linear combinations
+- encoder-decoder dot products
 
 ## Basic Transformer
 - QKV mechanism
-- Self-attention
-- Cross-attention, multi-modality
+- self-attention
+- cross-attention, multi-modality
 
 ## Transformer Variants
 - Language Transformers

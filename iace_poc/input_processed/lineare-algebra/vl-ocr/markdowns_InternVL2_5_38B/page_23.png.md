@@ -16,8 +16,3 @@ Ein Erzeugendensystem \( X \) von \( V \), das aus linear unabhängigen Vektoren
 
 oder kurz, dass \( V = \text{span}(X) \) gilt.
 ```
-
-[image-1:Slide showing the definition of generating systems and bases in vector spaces]
-```markdown
-image-1
-```

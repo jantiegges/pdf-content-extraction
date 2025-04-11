@@ -1,7 +1,8 @@
-## Was ist eine Emotion?
-### Der physiologische Aspekt
+```markdown
+# Was ist eine Emotion?
+## Der physiologische Aspekt
 
-- **körperlisch-physiologischen Veränderungen z.B.**
+- **körperlich-physiologischen Veränderungen z.B.**
   - Hormonsekretion,
   - Muskeltonusveränderungen,
   - Veränderungen der Gefäßweite, etc.)
@@ -12,4 +13,5 @@
   - Veränderung der Atmung
   - Veränderung der elektrodermalen Aktivität / Schwitzen der Hände ...
 
-![image-1: Diagramm der Hirnstrukturen und physiologischer Reaktionen auf Emotionen]
+![image-0: Diagramm des menschlichen Gehirns mit markierten Regionen wie Amygdala, Thalamus, visueller Kortex, oberer Parietalkortex, Cingulum, Ventromedialer Frontalkortex sowie visuelle Darstellung von Herzfrequenz, Blutdruck und Muskelkontraktionen.](image-0.png)
+```

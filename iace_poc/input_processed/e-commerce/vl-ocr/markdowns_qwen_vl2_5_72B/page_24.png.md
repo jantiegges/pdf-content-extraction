@@ -2,7 +2,7 @@
 
 ### KEY ACTIVITIES (II)
 
-[image-1: Business Model Canvas with Key Activities highlighted]
+[image-1: Business Model Canvas with highlighted Key Activities section]
 
 - **Key Activities** building block describes the most important things a company must do to make its business model work successfully
 - Required to create and offer a value proposition, reach markets, maintain customer relationships, and earn revenues (like key resources)

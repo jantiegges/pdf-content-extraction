@@ -1,19 +1,19 @@
 ```markdown
 # FACS (Paul Ekman)
 
-## PFI WiSe21/22 TEIL 1
+## TEIL 1
 
-### [image-0: Two black-and-white images of a man's face, side by side]
+### [image-0: Two side-by-side images of a man's face]
 
 **Dr. Ekman Explains FACS**
 
-- **Views:** 31,058
-- **Date:** 22.06.2018
-- **Likes:** 102
-- **Dislikes:** MAG ICH NICHT
-- **Share:** TEILE
-- **Save:** SPEICHERN
-- **Channel:** Paul Ekman Group
-- **Subscribers:** 25,900
-- **Subscribe:** ABONNIEREN
+- **Nicht gelistet**
+- **31,058 Aufrufe** • 22.06.2018
+- **102** MAG ICH NICHT
+- TEILEN
+- SPEICHERN
+- ABONNIEREN
+
+**Paul Ekman Group**
+- 25,900 Abonnenten
 ```

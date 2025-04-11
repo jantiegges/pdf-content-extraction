@@ -14,5 +14,3 @@ diskreter vs. dimensionaler Ansatz
 [image-0:Six individuals displaying different facial expressions]
 [image-1:A black and white image of a smiling child]
 ```
-
-image-0, image-1

@@ -35,5 +35,5 @@
 - some music revenues
 ```
 
-[image-1: Business Model Canvas for Apple iPod/iTunes Business Case]
+[image-0: Business Model Canvas for Apple iPod/iTunes Business Case]
 ```

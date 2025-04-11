@@ -12,7 +12,5 @@ diskreter vs. dimensionaler Ansatz
 - häufig zu **starke Vereinfachung** durch wenige Dimensionen
 - starke **Beschränkung** auf **psychophysiologische** Auswertung
 - schlechte **Verbalisierbarkeit** von Emotionen
-- keine überzeugende Erklärung von Ausdrucksverhalten
+- keine überzeugende Erklärung von **Ausdrucksverhalten**
 ```
-
-[image-1:Logo of TU Berlin with text "PFI WiSe21/22 TEIL I"]

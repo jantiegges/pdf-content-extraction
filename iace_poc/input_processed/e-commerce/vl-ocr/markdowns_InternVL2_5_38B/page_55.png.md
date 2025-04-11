@@ -8,7 +8,7 @@
 - **WITH WHOM?** Kids and maybe their friends
 - **CONSTRAINTS?** After school, before dinner time
 
-![image-1:Value Proposition Design for Kids' Afternoon Off](image-1.png)
+![image-2:Value Proposition Design for Kids' Afternoon Off](image-2:Value Proposition Design for Kids' Afternoon Off)
 
 ### DATE NIGHT
 - **WHEN?** Saturday evening
@@ -16,7 +16,7 @@
 - **WITH WHOM?** Partner
 - **CONSTRAINTS?** Kids taken care of
 
-![image-2:Value Proposition Design for Date Night](image-2.png)
+![image-1:Value Proposition Design for Date Night](image-1:Value Proposition Design for Date Night)
 
 ### PERSONAL RESEARCH
 - **WHEN?** Any time
@@ -24,9 +24,5 @@
 - **WITH WHOM?** Alone
 - **CONSTRAINTS?** Needs to be able to take notes
 
-![image-3:Value Proposition Design for Personal Research](image-3.png)
-```
-
-image-1, image-2, image-3
-```markdown
+![image-0:Value Proposition Design for Personal Research](image-0:Value Proposition Design for Personal Research)
 ```

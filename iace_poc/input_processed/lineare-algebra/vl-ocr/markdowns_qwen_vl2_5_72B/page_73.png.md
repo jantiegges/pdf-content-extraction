@@ -6,12 +6,12 @@ Ob man ein LGS mittels Gauß- oder Gauß-Jordan-Verfahren löst, ist letztlich G
 
 Beim Gauß-Jordan-Verfahren spart man das Rückwärteinsetzen, muss aber eine höhere Anzahl elementarer Umformungen in Kauf nehmen.
 
-Besonders vorteilhaft ist Gauß-Jordan jedoch dann, wenn es um die Lösung mehrerer LGS mit gleicher Koeffizientenmatrix $A \in \mathbb{R}^{n \times n}$, $\operatorname{rang}(A)=n$, und verschiedenen rechten Seiten geht:
+Besonders vorteilhaft ist Gauß-Jordan jedoch dann, wenn es um die Lösung mehrerer LGS mit gleicher Koeffizientenmatrix $A \in \mathbb{R}^{n \times n}$, $\operatorname{rang}(A) = n$, und verschiedenen rechten Seiten geht:
 
-$A \vec{x}=\vec{b}_{1}, \quad A \vec{x}=\vec{b}_{2}, \quad \ldots, \quad A \vec{x}=\vec{b}_{\ell}$
+$A \vec{x} = \vec{b}_1, \quad A \vec{x} = \vec{b}_2, \quad \ldots, \quad A \vec{x} = \vec{b}_\ell$
 
 Diese Aufgabe ist gleichbedeutend mit der Lösung der Matrixgleichung
 
-$A X=B,$
+$AX = B,$
 
-wobei $X \in \mathbb{R}^{n \times \ell}$ gesucht ist, und $B \in \mathbb{R}^{n \times \ell}$ als Spalten gerade die rechten Seiten $\vec{b}_{i}$ enthält.
+wobei $X \in \mathbb{R}^{n \times \ell}$ gesucht ist, und $B \in \mathbb{R}^{n \times \ell}$ als Spalten gerade die rechten Seiten $\vec{b}_i$ enthält.

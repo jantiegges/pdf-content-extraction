@@ -23,7 +23,3 @@
 - **Multilingual**
   - mBERT, MBart, XLM-family
 ```
-
-[image-1:Berlin logo]
-[image-2:Colorful abstract image]
-```

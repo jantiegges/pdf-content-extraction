@@ -8,4 +8,4 @@ $\begin{aligned} & \text { Erregungsmuster von Herzschlag } \\ & \text { und Tem
 
 - Ärger führt zur "Erhitzung", Furcht ließ "erkalten".
 
-[image-1:Bar chart showing changes in heart rate and temperature for different emotions]
+[image-0:Bar chart showing changes in heart rate and temperature for different emotions]

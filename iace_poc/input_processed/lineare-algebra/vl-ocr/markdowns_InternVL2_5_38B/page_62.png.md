@@ -16,9 +16,5 @@ Beim Gauß-Algorithmus wird das LGS \( A\vec{x} = \vec{b} \) in ein äquivalente
 
 mit \( \tilde{a}_{j,j} \neq 0 \ (j = 1, \ldots, r) \).
 
-Die Lösung solcher „gestaffelter“ Gleichungssysteme ist durch Rückwärtsschritt leicht zu bestimmen.
-
-[image-1:Matrix in Trapezform]
+Die Lösung solcher „gestaffelter“ Gleichungssysteme ist durch Rückwärtsschalten leicht zu bestimmen.
 ```
-
-image-1:Matrix in Trapezform

@@ -16,7 +16,3 @@ Das lineare Gleichungssystem \( A \vec{x} = \vec{b} \) ist genau dann *eindeutig
 
 \[ A \vec{x} = \vec{b} \text{ ist eindeutig lösbar} \iff \vec{b} \in \mathcal{R}(A) \text{ und } \text{rang}(A) = n. \]
 ```
-
-[image-1:Slide on the solvability of linear equation systems]
-```markdown
-```

@@ -14,10 +14,5 @@ Sei \( V \) ein \( \mathbb{K} \)-Vektorraum. Dann gelten:
 
 Dem Anwender dürften diese Regeln intuitiv klar sein; aber genauenommen müssen sie aus Definition 3.1 hergeleitet werden.
 
-Machen Sie sich für mindestens einen Punkt klar, wie das geschehen könnte.
-```
-
-[image-1:Slide on vector spaces and calculation rules]
-```markdown
-image-1
+> Machen Sie sich für mindestens einen Punkt klar, wie das geschehen könnte.
 ```

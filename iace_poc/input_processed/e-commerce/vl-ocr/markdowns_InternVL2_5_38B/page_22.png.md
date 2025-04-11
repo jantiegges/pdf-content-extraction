@@ -2,7 +2,16 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## KEY RESOURCES (III)
 
-![image-22:Business Model Canvas](image-22.png)
+![image-1:Business Model Canvas Diagram](image-1:Business Model Canvas Diagram)
+
+- **Key partners**
+- **Key activities**
+- **Value proposition**
+- **Customer relationships**
+- **Customer segments**
+- **Channels**
+- **Cost structure**
+- **Revenue streams**
 
 ### PHYSICAL
 - Includes physical assets like manufacturing facilities, building, vehicles, machines, systems, point-of-sales systems, and distribution networks
@@ -17,5 +26,3 @@
 ### FINANCIAL
 - Some business models require financial resources and/or financial guarantees, for example, cash, lines of credit, or stock options for hiring key employees
 ```
-
-image-22:Business Model Canvas

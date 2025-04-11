@@ -10,5 +10,3 @@ Transformers consist of several processing blocks, i.e.
 
 [image-0:Diagram of a Transformer block showing tokenization & embedding, positional encoding, multi-head attention, add & layer normalization, linear layer, and another add & layer normalization.]
 ```
-
-image-0

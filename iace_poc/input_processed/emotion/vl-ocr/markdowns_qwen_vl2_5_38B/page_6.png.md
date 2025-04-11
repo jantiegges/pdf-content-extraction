@@ -8,5 +8,5 @@
   - Personen, die sich in einem dieser Zustände befinden, haben normalerweise ein charakteristisches Erleben (kognitiver und Erlebensaspekt)
   - häufig treten auch bestimmte physiologische Veränderungen (physiologischer Aspekt) auf
   - Verhaltensweisen (Verhaltens- oder motorischer Aspekt) auf
-  - Reaktionstrias
+  - $\rightarrow$ Reaktionstrias
 ```

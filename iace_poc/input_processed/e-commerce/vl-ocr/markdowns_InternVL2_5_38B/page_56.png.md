@@ -2,36 +2,45 @@
 # 3.5 VALUE PROPOSITION DESIGN
 ## SAME CUSTOMER, DIFFERENT SOLUTIONS
 
-- **dinner in town**
-  - ideal for conversation
-  - intimate setting
+![image-1:Value Proposition Design Diagrams](image-1.png)
 
-- **movies on big screen**
-  - movie website
-  - big screen & surround sound
-  - advanced online booking
-  - duo seats
+1. **dinner in town**
+   - ideal for conversation
+   - intimate setting
 
-- **spa for couples**
-  - ideal for conversation
-  - stress relief
-  - choose time to go
+2. **movies on big screen**
+   - movie website
+   - big screen & surround sound
+   - advanced online booking
+   - duo seats
 
-- **movie home rentals**
-  - home comfort
-  - largest library
-  - control of experience
-  - instant access
+3. **spa for couples**
+   - ideal for conversation
+   - stress relief
+   - choose time to go
 
-- **online visual art exhibit**
-  - home comfort
-  - intellectually stimulating
-  - instant access
-  - no babysitter needed
+4. **movie home rentals**
+   - home comfort
+   - largest library
+   - control of experience
+   - instant access
 
-![image-1:Value Proposition Design for dinner in town, movies on big screen, spa for couples, movie home rentals, and online visual art exhibit]
+5. **online visual art exhibit**
+   - home comfort
+   - intellectually stimulating
+   - instant access
+   - no babysitter needed
 
-![image-2:Customer Pains and Gains Wheel showing both enjoyed moment, leads to great conversation, share moment of fun, connect with each other, waiting in line, not able to get babysitter, not intimate enough]
+![image-0:Customer Needs and Pains Diagram](image-0.png)
+
+- **Pleasures**
+  - leads to great conversation
+  - both enjoyed moment
+  - share moment of fun
+  - connect with each other
+
+- **Pains**
+  - waiting in line
+  - not able to get babysitter
+  - not intimate enough
 ```
-
-image-1:Value Proposition Design for dinner in town, movies on big screen, spa for couples, movie home rentals, and online visual art exhibit, image-2:Customer Pains and Gains Wheel showing both enjoyed moment, leads to great conversation, share moment of fun, connect with each other, waiting in line, not able to get babysitter, not intimate enough]

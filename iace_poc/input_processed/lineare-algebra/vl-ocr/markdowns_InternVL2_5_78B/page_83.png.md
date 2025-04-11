@@ -6,9 +6,9 @@
 
 Seien \( A, B \in \mathbb{K}^{n \times n}, A = [a_{i,j}] \) und \( \lambda \in \mathbb{K} \). Dann gelten:
 
-- \( \det(\lambda A) = \lambda^n \det(A) \).
-- \( \det(A^T) = \det(A) \).
-- \( \det(AB) = \det(A) \det(B) \).
+- \(\det(\lambda A) = \lambda^n \det(A).\)
+- \(\det(A^T) = \det(A).\)
+- \(\det(AB) = \det(A) \det(B).\)
 
 Ist \( A \) eine Dreiecksmatrix (d. h. \( a_{i,j} = 0 \) für alle \( i < j \) oder alle \( i > j \)), dann gilt
 

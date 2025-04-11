@@ -1,7 +1,3 @@
-Wie entstehen Emotionen?
-
-behavioristische Emotionstheorie
-
 * Emotionen ohne subjektive Komponente
 * erlernte / ererbte Reaktionsmuster (Watson, 1913)
     - Furcht, Wut und Liebe als angeboren

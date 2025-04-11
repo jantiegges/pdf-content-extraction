@@ -1,7 +1,7 @@
 ```markdown
 # 3.1 BUSINESS MODEL CANVAS VALUE PROPOSITION (III)
 
-![image-8:Business Model Canvas](image-8:Business Model Canvas)
+![image-8:Business Model Canvas Diagram](image-8:Business Model Canvas Diagram)
 
 - **Key partners**
 - **Key activities**
@@ -28,10 +28,4 @@
 
 ## "GETTING THE JOB DONE"
 - Value can be created simply by helping customers get certain jobs done
-
----
-
-ELECTRONIC COMMERCE | 2023 | CHAPTER 3
 ```
-
-image-8:Business Model Canvas

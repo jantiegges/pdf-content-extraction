@@ -2,7 +2,7 @@
 # Matrizen und lineare Abbildungen
 ## Matrizenmultiplikation
 
-**Definition 3.11**
+### Definition 3.11
 
 Für \( A = [a_{i,j}] \in \mathbb{K}^{m \times n} \) und \( B = [b_{i,j}] \in \mathbb{K}^{n \times p} \) ist das Produkt
 
@@ -14,13 +14,5 @@ definiert durch
 
 **Anmerkung:** Das Produkt \( C = AB \) ist nur dann erklärt, wenn \( A \) so viele Spalten wie \( B \) Zeilen hat. In diesem Fall übernimmt das Ergebnis \( C \) die Zeilenanzahl von \( A \) und die Spaltenanzahl von \( B \), symbolisch:
 
-\[ \begin{array}{c}
-\underbrace{\left[ \begin{array}{c} A \end{array} \right]}_{0} \cdot \underbrace{\left[ \begin{array}{c} B \end{array} \right]}_{1} = \underbrace{\left[ \begin{array}{c} C \end{array} \right]}_{2}
-\end{array} \]
-
-[image-0:Matrix A with blue border]
-[image-1:Matrix B with red border]
-[image-2:Matrix C with green border]
+[image-0:Illustration of matrix multiplication showing matrices A, B, and C with corresponding dimensions]
 ```
-
-image-0, image-1, image-2

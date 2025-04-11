@@ -4,7 +4,7 @@
 
 Gain creators describe how products and services create customer gains.
 
-### EXAMPLES
+#### EXAMPLES
 - Create savings that please the customer
 - Produce outcomes that customers expect or exceed their expectations
 - Outperform current value propositions
@@ -14,5 +14,5 @@ Gain creators describe how products and services create customer gains.
 - Fulfill a desire customers dream about
 - Produce positive outcomes matching a customer's success and failure criteria
 
-![image-1: A diagram illustrating the concept of gain creators, products/services, and pain relievers. The diagram is divided into three sections: "Gain creators" (red section with icons of a bar graph and a gift box), "Products & services" (white section with icons of a cloud and a gift box), and "Pain relievers" (white section with an icon of a pill).](image-1)
+![image-0: Diagram illustrating the relationship between products/services, gain creators, and pain relievers. The diagram shows a red section labeled "Gain creators" and a white section labeled "Pain relievers," with products and services positioned between them.](image-0.png)
 ```

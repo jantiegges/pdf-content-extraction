@@ -14,7 +14,7 @@ It is the derivative of utility with respect to \(X_1\) keeping \(X_2\) constant
 Example:
 
 \[
-u(X_1, X_2) = \sqrt{X_1} \cdot \sqrt{X_2} \Rightarrow \frac{\partial u}{\partial X_1} = \frac{\sqrt{X_2}}{2\sqrt{X_1}}
+u(X_1, X_2) = \sqrt{X_1} \cdot \sqrt{X_2} \implies \frac{\partial u}{\partial X_1} = \frac{\sqrt{X_2}}{2\sqrt{X_1}}
 \]
 
 This utility function described exhibits the important principle of **diminishing marginal utility**: \(\frac{\partial u}{\partial X_1}\) decreases with \(X_1\): the consumption of each additional unit of a good gives less extra utility than the consumption of the previous unit

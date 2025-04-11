@@ -4,8 +4,14 @@
   - aktuelle psychische Zustände von Personen
   - haben eine bestimmte Qualität, Intensität und Dauer
 
-[image-3:Six different facial expressions of a baby, illustrating the concept of quality in emotions]
+[image-2:Six images of a baby displaying different emotional expressions]
 
-[image-1:Three figures with increasing complexity, illustrating the concept of intensity in emotions]
+Qualität
 
-[image-2:A pie chart showing a small portion labeled 'Emotion' and a large portion labeled 'Stimmung', illustrating the concept of duration in emotions]
+[image-0:Three diagrams showing increasing complexity and detail]
+
+Intensität
+
+[image-1:A pie chart showing a small section labeled 'Emotion' and a large section labeled 'Stimmung']
+
+Dauer

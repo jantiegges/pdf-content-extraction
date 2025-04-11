@@ -1,14 +1,38 @@
-$\text { Darwins Emotionstheorie }$
+$\bullet$ Zusammenge nommen zielen diese
 
-$\begin{aligned}& \text { Zusammenge nommen zielen diese } \\& \text { Funktionen auf eine Verbesserung } \\& \text { der Anpassung an die } \\& \text { bestehenden Umweltbedingungen. }\end{aligned}$
+Funktionen auf eine $\underline{\text { Verbesserung }}$
 
-$\begin{aligned}& \text { In der Tradition Darwins wird diese } \\& \text { Sichtweise zu einem funktionalen } \\& \text { Emotionsbegriff verdichtet: }\end{aligned}$
+der Anpassung an die
 
-- Emotionale Reaktionssysteme erhöhen "fitness" und damit die Wahrscheinlichkeit für den einzelnen Organismus, seine Gene weiterzugeben oder zumindest die Weitergabe der Gene von Gruppenmitgliedern oder Artgenossen zu ermöglichen
+bestehenden Umweltbedingungen.
+
+$\bullet$ In der Tradition Darwins wird diese
+
+Sichtweise zu einem funktionalen
+
+Emotionsbegriff verdichtet:
+
+- Emotionale Reaktionssysteme
+
+erhöhen "fitness" und damit die
+
+Wahrscheinlichkeit für den einzelnen
+
+Organismus, seine Gene
+
+weiterzugeben oder zumindest die
+
+Weitergabe der Gene von
+
+Gruppenmitgliedern oder
+
+Artgenossen zu ermöglichen
 
 Beispiel Furcht:
 
-weit geöffnete Augen / Pupillen $\rightarrow$ weites Sichtfeld zur Erken-
+weit geöffnete Augen / Pupillen
+
+$\rightarrow$ weites Sichtfeld zur Erken-
 
 nung unerwarteter Reize
 
@@ -22,6 +46,10 @@ kommunikative Funktion
 
 $\rightarrow$ warnt andere
 
-"Artgenossen" vor potentieller Bedrohung
+"Artgenossen" vor potentieller
 
-insbesondere bei negativen Emotionen gut erforscht
+Bedrohung
+
+insbesondere bei negativen
+
+Emotionen gut erforscht

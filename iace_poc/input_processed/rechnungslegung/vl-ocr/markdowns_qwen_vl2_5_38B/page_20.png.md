@@ -7,7 +7,7 @@
 |-----------------------------|------------|------------|
 | **Dienstzeitaufwand der Periode** |
 | laufender Dienstzeitaufwand | 5.714,29   | 7.000,00   |
-| +/- nachzuverrechnender Dienstzeitaufwand |            |            |
+| +/- nachzuverrechnender Dienstzeitaufwand |           |            |
 | +/- Abgeltungen             |            |            |
 | +/- Nettozinsaufwand        |            | 119,05     |
 | = Pensionsaufwand bzw. –ertrag der Periode (GuV) | 5.714,29   | 7.119,05   |

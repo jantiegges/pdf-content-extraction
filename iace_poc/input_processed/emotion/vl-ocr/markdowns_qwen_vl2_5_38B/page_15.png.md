@@ -10,6 +10,5 @@
 
 ### Abbildungen:
 - [image-1: Schema der Elektromyografie mit Anordnung der Elektroden am Gesicht]
-- [image-2: Detailansicht der Elektrodenpositionen am Gesicht mit Beschriftung der Muskeln]
-- [image-3: Kind, das lacht]
-- [image-4: Person mit Gesichtsausdruck und computergestützter Analyse]
+- [image-2: Bild eines lachenden Kindes]
+- [image-3: Screenshot eines Face-Reader-Tools mit Gesichtsanalyse]

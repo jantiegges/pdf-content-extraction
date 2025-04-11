@@ -2,7 +2,7 @@
 
 ## COST STRUCTURE (I)
 
-[image-1:Business Model Canvas with highlighted cost structure]
+[image-0:Business Model Canvas with highlighted sections for key partners, key activities, key resources, value proposition, customer relationships, channels, customer segments, cost structure, and revenue streams]
 
 ### KEY QUESTIONS
 - What are the most important costs inherent in our business model?

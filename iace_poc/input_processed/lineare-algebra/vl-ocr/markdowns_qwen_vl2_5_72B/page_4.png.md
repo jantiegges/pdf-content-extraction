@@ -7,4 +7,4 @@ Die Entwicklung der modernen linearen Algebra erfolgte vor allem in der Mitte de
 * Herrmann Graßmann (1809-1877, deutscher Mathematiker),
 * Arthur Cayley (1821-1895, englischer Mathematiker).
 
-[image-0: Four portraits of mathematicians: Gabriel Cramer, Sir William Rowan Hamilton, Herrmann Graßmann, and Arthur Cayley.]
+[image-0: Portraits of four mathematicians: Gabriel Cramer, Sir William Rowan Hamilton, Herrmann Graßmann, and Arthur Cayley.]

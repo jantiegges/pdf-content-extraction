@@ -1,4 +1,5 @@
 # Matrizen und lineare Abbildungen
+
 ## Gleichheit von Matrizen, Vektoren als Spezialfall
 
 Zwei Matrizen $A, B \in \mathbb{K}^{m \times n}$ mit $A = [a_{i,j}]_{1 \leq i \leq m, 1 \leq j \leq n}$ und $B = [b_{i,j}]_{1 \leq i \leq m, 1 \leq j \leq n}$ sind genau dann gleich, wenn

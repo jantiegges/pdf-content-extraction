@@ -9,4 +9,6 @@ Der physiologische Aspekt
 * Methoden zur Messung auf physiologischer Ebene:
     * Messung autonomer Parameter, z. B. Elektrokardiogramm (EKG) $\rightarrow$ Herzfrequenz, Puls, Hautleitfähigkeit, Atemfrequenz, usw.
 
-[image-0:Diagram showing the human body with the parasympathetic and sympathetic nervous system pathways highlighted. Various organs are labeled, and the pathways are color-coded to differentiate between the two systems.]
+[image-0:Diagram showing the parasympathetic and sympathetic parts of the autonomic nervous system, including connections to various organs and the chain of sympathetic ganglia.]
+
+$\text{Parasympathischer Teil} \quad \text{Sympathischer Teil}$

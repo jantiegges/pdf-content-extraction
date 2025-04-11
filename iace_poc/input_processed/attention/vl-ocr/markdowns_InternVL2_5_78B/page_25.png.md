@@ -5,13 +5,11 @@
 
 | Layer           | (a) Complexity per Layer | (b) Sequential Operations | (c) Max. Path Length |
 |------------------|---------------------------|--------------------------|----------------------|
-| Self-Attention   | \(O(N^2 \cdot D)\)           | \(O(1)\)                  | \(O(1)\)                |
-| Recurrent       | \(O(N \cdot D^2)\)            | \(O(N)\)                  | \(O(N)\)                |
-| Convolutional  | \(O(K \cdot N \cdot D^2)\)      | \(O(1)\)                  | \(O(\log_K N)\)         |
+| Self-Attention   | \(O(N^2 \cdot D)\)           | \(O(1)\)                 | \(O(1)\)               |
+| Recurrent       | \(O(N \cdot D^2)\)           | \(O(N)\)                 | \(O(N)\)               |
+| Convolutional  | \(O(K \cdot N \cdot D^2)\)     | \(O(1)\)                 | \(O(\log_K N)\)         |
 
-- \(N\): sequence length
-- \(D\): hidden dimension
-- \(K\): kernel size
+- \(N\): sequence length, \(D\): hidden dimension, \(K\): kernel size
 - Max. Path Length: shortest path between first encoder input and last decoder output
 
 (a) Self-Attention layers are more computationally efficient than recurrent and convolutional layers when the sequence length is smaller than the size of the hidden dimension (when is this realistic?).
@@ -20,5 +18,5 @@
 
 (c) Self-attention reduces maximal path length between long range dependencies of input and output (attending all elements at the same time).
 
-[image-a: Table showing complexity per layer, sequential operations, and maximum path length for self-attention, recurrent, and convolutional layers.]
+[image-a: Table showing complexity, sequential operations, and maximum path length for different layers]
 ```

@@ -16,4 +16,4 @@ $$
 
 Die Zahl $a_{i,j}$, die in der $i$-ten Zeile und $j$-ten Spalte von $A$ steht, heißt der $(i,j)$-te Eintrag von $A$.
 
-Die Menge der reellen (komplexen) $m \times n$-Matrizen wird mit $\mathbb{R}^{m \times n}$ ($\mathbb{C}^{m \times n}$) bezeichnet. Um beide Fälle zu erfassen schreiben wir $\mathbb{K}^{m \times n}$.
+Die Menge der reellen (komplexen) $m \times n$-Matrizen wird mit $\mathbb{R}^{m \times n}$ ($\mathbb{C}^{m \times n}$) bezeichnet. Um beide Fälle zu erfassen, schreiben wir $\mathbb{K}^{m \times n}$.

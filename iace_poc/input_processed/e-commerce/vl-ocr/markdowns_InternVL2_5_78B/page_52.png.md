@@ -14,5 +14,5 @@
 - Limit common mistakes customers make
 - Eliminate barriers that are keeping customers from adopting value propositions
 
-[image-1: Diagram showing "Gain creators" and "Pain relievers" with icons representing products and services]
+[image-0: Diagram showing "Products & services" at the center, divided into "Gain creators" and "Pain relievers"]
 ```

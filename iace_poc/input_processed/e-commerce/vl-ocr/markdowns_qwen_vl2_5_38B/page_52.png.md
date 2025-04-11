@@ -14,4 +14,4 @@ Pain relievers describe how products and services alleviate specific customer pa
 - Limit common mistakes customers make
 - Eliminate barriers that are keeping customers from adopting value propositions
 
-![image-1: A diagram illustrating the relationship between products/services, gain creators, and pain relievers. The diagram shows a triangle divided into three sections: "Products & services" at the bottom, "Gain creators" at the top, and "Pain relievers" on the right side. Icons representing different aspects of value are placed within the sections.](image-1)
+![image-1: A diagram illustrating the relationship between products/services, gain creators, and pain relievers. The diagram shows a triangle divided into two sections: "Gain creators" at the top and "Pain relievers" at the bottom. Products and services are positioned at the intersection of these two sections.](image-1)

@@ -15,8 +15,9 @@ verbal
 | --- | --- |
 |  | interested |
 |  | excited |
-|  | scared | 1 very slightly |
-|  | strong | ... |
-|  | afraid | 5 extremely |
-
-Items der Positive Negative Affect Scale
+|  | scared |
+|  | strong |
+|  | afraid |
+| 1 | very slightly |
+|  | ... |
+| 5 | extremely |

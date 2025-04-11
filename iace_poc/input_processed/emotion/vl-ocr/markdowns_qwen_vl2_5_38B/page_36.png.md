@@ -1,9 +1,11 @@
-## Wie können Emotionen untersucht werden?
+```markdown
+# Wie können Emotionen untersucht werden?
 
-### Emotionsinduktion
+## Emotionsinduktion
 - Wie können Emotionen (im Labor) erzeugt werden?
 - Emotionen als unabhängige Variablen
 
-### Emotionserfassung
+## Emotionserfassung
 - Wie können Emotionen (im Labor) gemessen werden?
 - Emotionen als abhängige Variablen
+```

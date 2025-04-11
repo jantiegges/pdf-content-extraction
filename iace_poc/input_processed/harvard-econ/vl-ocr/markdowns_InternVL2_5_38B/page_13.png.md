@@ -17,7 +17,3 @@ Budget constraint \(p_1 X_1 + p_2 X_2 = Y\) implies \(p_1 X_1 = p_2 X_2 = Y / 2\
 
 Demand functions: \(X_1(\mathbf{p}, Y) = Y / (2 p_1)\) and \(X_2(\mathbf{p}, Y) = Y / (2 p_2)\)
 ```
-
-[image-13:Slide on Income and Substitution Effects]
-```markdown
-```

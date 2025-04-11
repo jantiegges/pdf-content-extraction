@@ -2,7 +2,7 @@
 
 ## CUSTOMER RELATIONSHIPS (II)
 
-![image-1:Business Model Canvas with highlighted Customer Relationships block]
+![image-0: Business Model Canvas with highlighted Customer Relationships block]
 
 - Customer Relationship building block describes the types of relationships a company establishes with specific customer segments
 - Can range from personal to automated

@@ -1,3 +1,9 @@
-[image-0:Supply and demand graph showing producer surplus]
+[image-0:Graph showing producer surplus in a market equilibrium with price P* and quantity Q*. The green shaded area represents the producer surplus, which is the area above the supply curve S(p) and below the price P*.]
 
-The figure illustrates the concept of producer surplus in a market. The supply curve, denoted as \( S(p) \), is shown as an upward-sloping line. The producer surplus is the area above the supply curve and below the market price \( P^* \), which is represented by the green shaded region. The market equilibrium is at the point where the supply curve intersects the horizontal line at \( P^* \), corresponding to the quantity \( Q^* \).
+The graph illustrates the concept of producer surplus in a market. The producer surplus is the difference between the actual price received by producers and the minimum price they are willing to accept. In the graph:
+
+- The x-axis represents the quantity (Q).
+- The y-axis represents the price (P).
+- The supply curve is denoted as \( S(p) \).
+- The equilibrium price is \( P^* \) and the equilibrium quantity is \( Q^* \).
+- The green shaded area represents the producer surplus, which is the area above the supply curve and below the price \( P^* \).

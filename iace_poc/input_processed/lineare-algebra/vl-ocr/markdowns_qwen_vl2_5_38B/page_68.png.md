@@ -1,4 +1,3 @@
-```markdown
 # Lineare Gleichungssysteme
 ## Rangbestimmung mittels Gauß-Verfahren
 
@@ -15,4 +14,3 @@ Somit steht uns mit dem Gauß-Verfahren auch ein effizientes Verfahren zur Rangb
 ---
 
 **Geben Sie die Ränge der Koeffizientenmatrizen aus den Beispielen von S. 163 an.**
-```

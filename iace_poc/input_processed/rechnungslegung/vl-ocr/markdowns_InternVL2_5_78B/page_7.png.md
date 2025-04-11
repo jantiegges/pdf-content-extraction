@@ -1,7 +1,7 @@
 ```markdown
 # Relevante Normen
 
-- **IAS 19 „Leistungen an Arbeitnehmer“**
+- **IAS 19 „Leistungen an Arbeitnehmern“**
   - Anwärtschaftsbarwertverfahren
   - Zinsatz für langfristige Industrieanleihen besser Bonität
 

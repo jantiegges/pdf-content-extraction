@@ -13,5 +13,3 @@ The outputs \( y_i^r \) of different heads are then concatenated and projected t
 
 \[ y_i = W_y \text{concat} [y_i^1, \ldots, y_i^R] \]
 ```
-
-[image-1:Berlin logo]

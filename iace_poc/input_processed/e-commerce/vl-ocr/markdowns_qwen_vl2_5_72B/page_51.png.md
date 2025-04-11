@@ -1,17 +1,17 @@
-## 3.5 Value Proposition Design
+# 3.5 Value Proposition Design
 
-### Products & Services
+## Products & Services
 
-[image-1: A diagram illustrating the concept of products and services as gain creators and pain relievers]
+![image-0: Diagram illustrating the value proposition design with products and services categorized as gain creators and pain relievers]
 
-### Physical/Tangible
+### PHYSICAL/TANGIBLE
 - Goods, such as manufactured products
 
-### Intangible
+### INTANGIBLE
 - Products such as copyrights or services such as after-sales assistance
 
-### Digital
+### DIGITAL
 - Products such as music downloads or services such as online recommendations
 
-### Financial
+### FINANCIAL
 - Products such as investment funds and insurances or services such as the financing of a purchase

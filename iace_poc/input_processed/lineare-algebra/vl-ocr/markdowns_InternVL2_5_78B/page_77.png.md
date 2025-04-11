@@ -1,6 +1,6 @@
 ```markdown
 # Determinanten
-## Determinanten für \( n \leq 3 \)
+Determinanten für \( n \leq 3 \)
 
 Wir werden den axiomatischen Aufbau hier umgehen und für die Fälle mit \( n \leq 3 \) explizite Formeln angeben. Für \( n > 3 \) definieren wir die Determinante induktiv.
 

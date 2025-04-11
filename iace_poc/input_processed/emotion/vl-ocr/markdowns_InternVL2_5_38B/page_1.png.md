@@ -9,5 +9,3 @@ Felix Kretschmer
 
 [image-0:WiSe 21/22 TU Berlin logo]
 ```
-
-image-0

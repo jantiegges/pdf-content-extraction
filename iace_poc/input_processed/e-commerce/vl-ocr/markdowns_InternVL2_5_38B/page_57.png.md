@@ -1,5 +1,5 @@
 ```markdown
-![image-3:Illustration of an online store on a smartphone with icons for Wi-Fi, chat, credit card, and shopping cart.](image-3.png)
+![image-2:Online Store with Icons](https://via.placeholder.com/150)
 
 **ONLINE STORE**
 
@@ -7,6 +7,9 @@
 - **Chat Icon**
 - **Credit Card Icon**
 - **Shop Now Button**
+- **Wi-Fi Icon**
+- **Delivery Truck Icon**
+- **Globe Icon**
 
 ---
 
@@ -17,13 +20,11 @@ Prof. Dr. Axel Küpper
 TU Berlin | T-Labs | Fachgebiet Service-centric Networking  
 Ernst-Reuter-Platz 7 | 10587 Berlin | Germany
 
-- Email: axel.kuepper@tu-berlin.de
-- LinkedIn: [https://www.linkedin.com/in/axelkuepper/](https://www.linkedin.com/in/axelkuepper/)
-- Website: [http://www.snet.tu-berlin.de/kuelper](http://www.snet.tu-berlin.de/kuelper)
+- **Email**: axel.kuepper@tu-berlin.de
+- **LinkedIn**: [https://www.linkedin.com/in/axelkuepper/](https://www.linkedin.com/in/axelkuepper/)
+- **Website**: [http://www.snet.tu-berlin.de/kuepper](http://www.snet.tu-berlin.de/kuepper)
 
-![TECHNISCHE UNIVERSITÄT BERLIN Logo](image-3.png)
-![SNET Logo](image-3.png)
-![T-LABS Logo](image-3.png)
+![Technische Universität Berlin Logo](https://via.placeholder.com/15)
+![SNET Logo](https://via.placeholder.com/15)
+![T-LABS Logo](https://via.placeholder.com/15)
 ```
-
-image-3:Illustration of an online store on a smartphone with icons for Wi-Fi, chat, credit card, and shopping cart.

@@ -1,5 +1,5 @@
 # Attentional Capture
 
-[image-1: A crying baby lying in a crib]
+[image-0: A crying baby lying in a crib]
 
-S
+O + S

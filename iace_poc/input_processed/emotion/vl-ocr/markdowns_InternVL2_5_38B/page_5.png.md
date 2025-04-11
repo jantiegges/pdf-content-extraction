@@ -9,6 +9,3 @@
 [image-1:Red milk snake (Lampropeltis triangulum sylpila)]
 [image-0:Goliath birdeater (Theraphosa blondi)]
 ```
-
-image-1, image-0
-```

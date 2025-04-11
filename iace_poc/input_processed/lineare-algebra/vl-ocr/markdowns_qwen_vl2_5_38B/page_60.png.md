@@ -11,4 +11,4 @@ Für diese Aufgabe stehen verschiedenste Algorithmen zur Verfügung, so zum Beis
 
 Des Weiteren gibt es eine ganze Reihe numerischer Algorithmen, die Sie mittels Literatur oder in einer Numerik-Vorlesung erlernen können.
 
-Die hier vorgestellten exakten Verfahren beruhen auf Umformungen in ein äquivalentes Gleichungssystem $ \widetilde{A}\vec{x} = \widetilde{\vec{b}} $, für das man die Lösung relativ mühelos angeben kann.
+Die hier vorgestellten exakten Verfahren beruhen auf Umformungen in ein äquivalentes Gleichungssystem $ \widetilde{A}\vec{x} = \widetilde{b} $, für das man die Lösung relativ mühelos angeben kann.

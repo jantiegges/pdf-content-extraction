@@ -14,5 +14,5 @@ diskreter vs. dimensionaler Ansatz
 - häufig zu **starke** Vereinfachung durch wenige Dimensionen
 - starke Beschränkung auf **psychophysiologische** Auswertung
 - schlechte **Verbalisierbarkeit** von Emotionen
-- keine **überzeugende** Erklärung von **Ausdruckskonhalten**
+- keine **überzeugende** Erklärung von **Ausdruckskverhalten**
 ```

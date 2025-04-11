@@ -6,4 +6,4 @@
 ## Low road:
 - Vom Thalamus direkt zur Amygdala, wo eine "quick and dirty" Bewertung des Reizes vorgenommen wird und dann (über andere Strukturen) autonome und endokrine Reaktionen und beobachtbares Verhalten aktiviert werden. Dies ist der phylogenetisch ältere Weg. Er ermöglicht, basale Gefahren sehr schnell zu erkennen und unbewusst entsprechend zu reagieren.
 
-![image-0:Diagram showing the high and low road pathways in the brain, with labels for the prefrontal cortex, sensory cortex, thalamus, amygdala, and hippocampus.]
+![image-0: Diagram showing the high and low road pathways in the brain, with labels for the prefrontal cortex, sensory cortex, thalamus, amygdala, and hippocampus.]

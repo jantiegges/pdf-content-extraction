@@ -14,5 +14,3 @@
   - Nachstellen eines Gesichtsausdrucks
   - Experimentell hergestellte emotionsauslösende Ereignisse
 ```
-
-[image-1:Berlin logo]

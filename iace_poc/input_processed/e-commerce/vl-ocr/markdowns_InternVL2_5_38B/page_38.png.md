@@ -4,11 +4,10 @@
 
 - **Key partners**
 - **Key activities**
-- **Value proposition**
-  - Targeted Ads
-  - Free search
 - **Key resources**
-  - Monetizing content
+- **Value proposition**
+  - Free search
+  - Targeted Ads
 - **Customer relationships**
 - **Channels**
 - **Customer segments**
@@ -17,6 +16,7 @@
   - Content owners
 - **Cost structure**
 - **Revenue streams**
+  - Monetizing content
   - Keyword auctions
   - Free
 
@@ -27,7 +27,5 @@
 - To extend its reach even further, Google introduced AdSense, which enables its ads to be displayed on non-Google Web sites
 - Third parties can earn a portion of Google’s advertising revenue by showing Google ads on their own sites
 
-[image-1:Business Model Canvas for Google]
+[image-0:Business Model Canvas for Google]
 ```
-
-image-1:Business Model Canvas for Google

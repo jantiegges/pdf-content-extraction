@@ -1,21 +1,17 @@
 # Ausgestaltung und Finanzierung betrieblicher Pensionszusagen
 
-[image-0:Flowchart showing the structure of pension commitments and their financing methods]
+[image-0:Flowchart showing the structure of pension commitments and their financing methods, including contribution-oriented and performance-oriented commitments, internal financing through provisions, and external financing through pension funds.]
 
-$\text { Pensionszusagen }$
+$\text{Pensionszusagen}$
 
-$\begin{aligned}& \text { beitragsorientierte } \\& \text { Zusagen }\end{aligned}$
+$\text{beitragsorientierte Zusagen}$
 
-$\begin{aligned}& \text { leistungsorientierte } \\& \text { Zusagen }\end{aligned}$
+$\text{leistungsorientierte Zusagen}$
 
-$\begin{aligned}& \text { interne Finanzierung } \\& \text { durch Rückstellungsbildung }\end{aligned}$
+$\text{interne Finanzierung durch Rückstellungsbildung}$
 
-$\begin{aligned}& \text { externe Finanzierung } \\& \text { durch Pensionsfonds }\end{aligned}$
+$\text{externe Finanzierung durch Pensionsfonds}$
 
-$\begin{aligned}& \text { Unternehmen } \\& \rightarrow \text { Pensionäre }\end{aligned}$
+$\text{Unternehmen} \rightarrow \text{Pensionäre}$
 
-$\begin{aligned}& \text { Unternehmen } \\& \text { Pensionäre }\end{aligned}$
-
-$\text { Pensions- }$
-
-$\text { fonds }$
+$\text{Unternehmen} \rightarrow \text{Pensionsfonds} \rightarrow \text{Pensionäre}$

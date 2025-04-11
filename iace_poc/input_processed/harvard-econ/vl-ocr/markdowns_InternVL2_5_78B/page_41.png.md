@@ -13,3 +13,5 @@ Individual C gets $15,000 per year in Unemployment Benefits and has no other res
 
 Individual D gets $15,000 per year in Welfare Benefits and Food Stamps and has no other resources. She is not looking for a job actively because she can get by by living off those government provided benefits.
 ```
+[image-1: Slide with text about government benefits and individuals A, B, C, and D.]
+```

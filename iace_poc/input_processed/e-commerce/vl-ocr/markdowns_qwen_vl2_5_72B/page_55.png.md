@@ -1,26 +1,30 @@
-# 3.5 VALUE PROPOSITION DESIGN
-## SAME CUSTOMER, DIFFERENT CONTEXTS
+# 3.5 Value Proposition Design
 
-## THE KIDS' AFTERNOON OFF
-- **WHEN?** Wednesday afternoon
-- **WHERE?** Leaving from home
-- **WITH WHOM?** Kids and maybe their friends
-- **CONSTRAINTS?** After school, before dinner time
+## Same Customer, Different Contexts
 
-[image-1: Diagram showing gains and pains for kids' afternoon off]
+### The Kids' Afternoon Off
 
-## DATE NIGHT
-- **WHEN?** Saturday evening
-- **WHERE?** Leaving from home
-- **WITH WHOM?** Partner
-- **CONSTRAINTS?** Kids taken care of
+- **When?** Wednesday afternoon
+- **Where?** Leaving from home
+- **With Whom?** Kids and maybe their friends
+- **Constraints?** After school, before dinner time
 
-[image-2: Diagram showing gains and pains for date night]
+[image-2: Diagram showing gains, pains, and jobs for managing kids' attention during a busy weekend]
 
-## PERSONAL RESEARCH
-- **WHEN?** Any time
-- **WHERE?** Leaving from home
-- **WITH WHOM?** Alone
-- **CONSTRAINTS?** Needs to be able to take notes
+### Date Night
 
-[image-3: Diagram showing gains and pains for personal research]
+- **When?** Saturday evening
+- **Where?** Leaving from home
+- **With Whom?** Partner
+- **Constraints?** Kids taken care of
+
+[image-1: Diagram showing gains, pains, and jobs for a couple sharing a moment of fun and connecting with each other]
+
+### Personal Research
+
+- **When?** Any time
+- **Where?** Leaving from home
+- **With Whom?** Alone
+- **Constraints?** Needs to be able to take notes
+
+[image-0: Diagram showing gains, pains, and jobs for personal research, including deepening expertise and consulting the internet for more information]

@@ -1,5 +1,5 @@
-## Vektorräume
-### Linearkombinationen, lineare Hülle
+# Vektorräume
+## Linearkombinationen, lineare Hülle
 
 Die lineare Hülle $\operatorname{span}(X)$ ist also gerade die Menge aller Linearkombinationen von Vektoren aus $X$.
 

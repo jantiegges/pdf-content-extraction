@@ -1,8 +1,8 @@
-# 3.1 BUSINESS MODEL CANVAS
+## 3.1 BUSINESS MODEL CANVAS
 
-## CHANNELS (II)
+### CHANNELS (II)
 
-[image-1:Business Model Canvas with highlighted "Channels" block]
+[image-1: Business Model Canvas highlighting the Channels block]
 
 - Channel building block describes how a company communicates with and reaches its customer segments to deliver a value proposition
 - Communication, distribution, and sales channels comprise a company's interface with customers

@@ -1,9 +1,9 @@
 ```markdown
-## 3.1 BUSINESS MODEL CANVAS
+# 3.1 BUSINESS MODEL CANVAS
 
-### CHANNELS (I)
+## CHANNELS (I)
 
-[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Value proposition, Customer relationships, Customer segments, Key resources, Channels, Cost structure, and Revenue streams]
+[image-1: Business Model Canvas with sections labeled Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams.]
 
 ### KEY QUESTIONS
 

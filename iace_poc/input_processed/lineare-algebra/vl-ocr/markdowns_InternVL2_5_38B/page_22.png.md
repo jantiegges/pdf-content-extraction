@@ -1,5 +1,6 @@
 ```markdown
 # Vektorräume
+
 ## Lineare Unabhängigkeit: Beispiele
 
 Wir werden später effiziente Möglichkeiten kennenlernen, Informationen über lineare Unabhängigkeit zu erhalten. Wir versuchen uns trotzdem bereits hier an folgender Aufgabe:
@@ -16,5 +17,3 @@ X_3 = \left\{ \begin{bmatrix} 1 \\ 2 \end{bmatrix}, \begin{bmatrix} 2 \\ 1 \end{
 X_4 = \left\{ \begin{bmatrix} 1 \\ 0 \end{bmatrix}, \begin{bmatrix} 4 \\ 0 \end{bmatrix} \right\}
 \]
 ```
-
-[image-1:Slide on linear independence in vector spaces]

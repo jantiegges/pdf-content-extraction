@@ -16,6 +16,3 @@ Die Abbildung \( A \) besitzt zwei bemerkenswerte Eigenschaften:
 
 Diese beiden Eigenschaften fasst man unter dem Begriff der Linearität zusammen.
 ```
-
-[image-1:Slide on linear mappings and matrices]
-``` ```

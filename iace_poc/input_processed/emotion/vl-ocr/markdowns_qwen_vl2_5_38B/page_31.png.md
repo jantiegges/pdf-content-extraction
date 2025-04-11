@@ -5,15 +5,14 @@ diskreter vs. dimensionaler Ansatz
 ## Dimensionaler Ansatz
 - Emotionale Zustände / Reaktionen anhand von wenigen Dimensionen charakterisierbar (Mehrabian & Russell, 1974)
 - Am häufigsten Core Affects (Russell, 2003)
-  - Arousal – Erregungskomponente / Energiemobilisierung, hohe Erregung – keine Erregung
-  - Valenz – Bewertungskomponente, positiv (angenehm) vs. negativ
+  - **Arousal** – Erregungskomponente / Energiemobilisierung, hohe Erregung – keine Erregung
+  - **Valenz** – Bewertungskomponente, positiv (angenehm) vs. negativ (unangenehm)
 
-### [image-1: Diagramm der Core Affects]
-```markdown
-| Valenz | (unangenehm) | Activation |
-|--------|--------------|------------|
-|        | Unpleasant   |            |
-|        |              | Deactivation |
-|        | Arousal      |            |
-```
+### [image-0: Diagramm zur Darstellung von Valenz und Arousal]
+- **Valenz**: Von negativ (unangenehm) bis positiv (angenehm)
+- **Arousal**: Von deaktiviert (keine Erregung) bis aktiviert (hohe Erregung)
+- **Activation**: Aktivierter Zustand
+- **Deactivation**: Deaktiverter Zustand
+- **Pleasant**: Angenehmer Zustand
+- **Unpleasant**: Unangenehmer Zustand
 ```

@@ -7,15 +7,15 @@
 
 #### BUYER OF VALUE
 - Jobs related to buying value
-- Examples: comparing offers, deciding which products to buy, standing in a checkout line, completing a purchase
+  - Examples: comparing offers, deciding which products to buy, standing in a checkout line, completing a purchase
 
 #### COCREATOR OF VALUE
 - Jobs related to cocreating value within an organization
-- Examples: posting product reviews, participating in the design of a new product or service
+  - Examples: posting product reviews, participating in the design of a new product or service
 
 #### TRANSFERRER OF VALUE
 - Related to the end of a value proposition's life cycle
-- Examples: canceling a subscription, disposing of a product,...
+  - Examples: canceling a subscription, disposing of a product,...
 
-![image-1: A diagram illustrating customer jobs, gains, and pains. The diagram is divided into sections labeled "Gains," "Customer jobs," and "Pains." The "Customer jobs" section is highlighted in red, indicating its importance.](image-1: A diagram illustrating customer jobs, gains, and pains. The diagram is divided into sections labeled "Gains," "Customer jobs," and "Pains." The "Customer jobs" section is highlighted in red, indicating its importance.)
+![image-0: A diagram illustrating customer jobs, gains, and pains. The diagram is divided into sections labeled "Gains," "Customer jobs," and "Pains." The "Customer jobs" section is highlighted in red and contains icons representing different roles such as "Buyer of Value," "Cocreator of Value," and "Transferrer of Value." The "Gains" section is marked with a smiling face, and the "Pains" section is marked with a frowning face.](image-0)
 ```

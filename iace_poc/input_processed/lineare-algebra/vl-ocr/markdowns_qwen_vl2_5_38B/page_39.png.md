@@ -1,4 +1,3 @@
-```markdown
 # Matrizen und lineare Abbildungen
 ## Anleitung zum Falk-Schema
 
@@ -23,4 +22,3 @@ B = \begin{bmatrix}
 $$
 
 die Produkte $AB$ und $BA$ und vergleichen Sie die Ergebnisse. Was können Sie aus dem Vergleich schließen?
-```

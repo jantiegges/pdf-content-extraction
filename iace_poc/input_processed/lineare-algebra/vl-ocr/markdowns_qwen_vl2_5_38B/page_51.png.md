@@ -1,7 +1,7 @@
 # Matrizen und lineare Abbildungen
 ## Matrizen in Trapezform
 
-Es gibt aber Matrizen, bei denen man den Rang sofort ablesen kann. Ein Beispiel sind Matrizen in **Trapezform**:
+Es gibt aber Matrizen, bei denen man den Rang sofort ablesen kann. Ein Beispiel sind Matrizen in **Trapezform**
 
 $$
 A =

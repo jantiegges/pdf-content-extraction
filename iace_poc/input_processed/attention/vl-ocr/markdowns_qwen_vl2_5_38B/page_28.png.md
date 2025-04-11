@@ -22,8 +22,7 @@
    In A. Beygelzimer, Y. Dauphin, P. Liang, and J. W. Vaughan, editors, *Advances in Neural Information Processing Systems*, 2021.
 
 6. D. Patterson, J. Gonzalez, Q. Le, C. Liang, L.-M. Munguia, D. Rothchild, D. So, M. Texier, and J. Dean.  
-   **Carbon emissions and large neural network training.**  
-   2021.
+   **Carbon emissions and large neural network training**, 2021.
 
 7. H. Peng, N. Pappas, D. Yogatama, R. Schwartz, N. A. Smith, and L. Kong.  
    **Random feature attention.**  

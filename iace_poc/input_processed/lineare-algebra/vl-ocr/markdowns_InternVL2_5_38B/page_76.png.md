@@ -1,7 +1,7 @@
 ```markdown
 # Determinanten
 
-Die Determinante ist eine Abbildung, die einer quadratischen Matrix \( A \in \mathbb{K}^{n \times n} \) eine Zahl zuordnet. Sie wird u. a. benutzt um
+Die Determinante ist eine Abbildung, die einer quadratischen Matrix \( A \in \mathbb{K}^{n \times n} \) eine Zahl zuordnet. Sie wird u. A. benutzt um
 
 - die eindeutige Lösbarkeit von LGS,
 - die lineare Unabhängigkeit von \( n \) Vektoren,
@@ -11,13 +11,5 @@ zu beschreiben.
 
 ## Historisches zum Determinantenbegriff
 
-Determinanten mit \( n = 2 \) wurden erstmal am Ende des 16. Jh. von Cardano, größere ca. 100 Jahre später von Leibniz behandelt. Ein moderner axiomatischer Ansatz (1864) geht auf Weierstraß zurück.
-```
-
-[image-1:Slide on Determinants in Mathematics]
-```markdown
-Oliver Ernst (Numerische Mathematik)
-Mathematik I
-Wintersemester 2015/16
-172 / 303
+Determinanten mit \( n = 2 \) wurden erstmal am Ende des 16. Jh. von Cardano, größere ca. 100 Jahre später von Leibniz behandelt. Ein moderner axiomatischer Ansatz (1864) geht auf Weierstraß zurück.
 ```

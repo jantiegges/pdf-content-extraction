@@ -12,4 +12,4 @@ Individual C gets $15,000 pear year in Unemployment Benefits and has no other re
 
 Individual D gets $15,000 per year in Welfare Benefits and Food Stamps and has no other resources. She is not looking for a job actively because she can get by living off those government provided benefits.
 
-[image-1: A slide with a blue border and a white background. The slide contains text about government benefits and four individuals who are eligible for an increase in benefits. The text is in red and black, and there are four boxes on the left side of the slide where the individuals can be dragged and dropped.]
+[image-1:Government benefits increase decision slide]

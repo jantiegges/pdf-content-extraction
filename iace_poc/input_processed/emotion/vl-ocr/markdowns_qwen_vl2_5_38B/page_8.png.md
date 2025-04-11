@@ -3,16 +3,16 @@
 ## Ebenen der Emotion und die Reaktionstrias
 
 ### Erlebensaspekt (subjektiv / kognitiv)
-- **Bewertung**
-- **Erleben**
+- Bewertung
+- Erleben
 
 ### Ebenen der Emotionen (Reaktionstrias)
 
 #### physiologischer Aspekt
-- **ZNS** (Zentralnervensystem)
-- **ANS** (Autonome Nervensystem)
+- ZNS (Zentralnervensystem)
+- ANS (Autonome Nervensystem)
 
 #### Verhaltensaspekt
-- **Ausdruck** (expressiv)
-- **Handlungen** (instrumentell)
+- Ausdruck (expressiv)
+- Handlungen (instrumentell)
 ```

@@ -1,5 +1,5 @@
-## Lineare Gleichungssysteme
-### Gauß-Algorithmus
+# Lineare Gleichungssysteme
+## Gauß-Algorithmus
 
 Beim Gauß-Algorithmus wird das LGS $ A \vec{x} = \vec{b} $ in ein äquivalentes System $ \tilde{A} \vec{x} = \tilde{\vec{b}} $ mit einer Matrix $ [\tilde{A} \mid \tilde{\vec{b}}] $ in Trapezform überführt:
 

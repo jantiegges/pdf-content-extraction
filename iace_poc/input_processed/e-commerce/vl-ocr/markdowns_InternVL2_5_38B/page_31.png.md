@@ -2,15 +2,15 @@
 # 3.1 BUSINESS MODEL CANVAS
 ## COST STRUCTURE (III)
 
-![image-31:Business Model Canvas](image-31.png)
+![image-0:Business Model Canvas](image-placeholder)
 
 - **Key partners**
 - **Key activities**
-- **Key resources**
 - **Value proposition**
 - **Customer relationships**
-- **Channels**
 - **Customer segments**
+- **Key resources**
+- **Channels**
 - **Cost structure**
 - **Revenue streams**
 
@@ -30,5 +30,3 @@
 - Cost advantages a business enjoys due to a larger scope of operation
 - In large companies the same marketing activities or distribution channels may support multiple products
 ```
-
-image-31:Business Model Canvas

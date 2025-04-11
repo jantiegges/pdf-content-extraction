@@ -5,6 +5,6 @@
   - haben eine bestimmte Qualität, Intensität und Dauer
   - in der Regel objektgerichtet und treten zumeist unwillkürlich als Reaktion auf bestimmte externe oder interne Reize auf
 
-![image-1:A red milk snake coiled on a rock]()
+![image-1:A red milk snake coiled on the ground]
 
-![image-2:A Goliath birdeater spider]()
+![image-0:A Goliath birdeater spider]

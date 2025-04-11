@@ -1,7 +1,3 @@
-Determinanten
-
-Notation, Beispiele
-
 Man verwendet für Determinanten mit $n \geq 2$ auch folgende verkürzende Schreibweise:
 
 [image-1:Matrix notation for determinants]

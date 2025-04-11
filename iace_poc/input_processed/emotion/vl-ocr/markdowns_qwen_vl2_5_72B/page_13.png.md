@@ -15,6 +15,8 @@ Das autonome Nervensystem kontrolliert die physiologische Erregung
 | Schüttet Stress-hormone aus | NEBENNIERE | Verringert die Ausschüttung von Stresshormonen |
 | Ist reduziert | FUNKTION DES IMMUNSYSTEMS | Ist verbessert |
 
-[image-0:A man and a child on a wooden dock, appearing to be in a state of alarm or excitement.]
+[image-0:A man and a child on a dock, appearing to be in a state of excitement or fear.]
 
-[image-1:A man and a child on a wooden dock, appearing calm and relaxed.]
+[image-1:A man and a child on a dock, appearing calm and relaxed.]
+
+Abb. 13.6 Emotionale Erregung. Wie ein Krisenkontrollzentrum regt das autonome Nervensystem den Körper in einer kritischen Situation an und beruhigt ihn, wenn die Gefahr vorüber ist

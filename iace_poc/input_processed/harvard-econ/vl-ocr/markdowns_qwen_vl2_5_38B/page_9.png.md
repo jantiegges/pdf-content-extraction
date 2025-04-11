@@ -1,4 +1,4 @@
-# Budget Constraint
+# BUDGET CONSTRAINT
 
 **Budget constraint:** A mathematical representation of all the combinations of goods an individual can afford to buy if she spends her entire income.
 

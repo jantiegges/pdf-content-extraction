@@ -3,7 +3,7 @@ Bibliography II
 
 [9] A. M. Treisman and G. Gelade.  
 _A feature-integration theory of attention._  
-_Cognitive Psychology_, 12(1):97–136, 1980.
+Cognitive Psychology, 12(1):97–136, 1980.
 
 [10] A. Vaswani, N. Shazeer, N. Parmar, J. Uszkoreit, L. Jones, A. N. Gomez, L. Kaiser, and I. Polosukhin.  
 _Attention is all you need._  
@@ -17,5 +17,3 @@ In Proceedings of the 2019 Conference on Empirical Methods in Natural Language P
 _Eye Movements and Vision._  
 Plenum. New York, 1967.
 ```
-
-[image-1:Berlin logo], [image-2:Colorful abstract design]

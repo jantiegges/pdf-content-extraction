@@ -2,7 +2,15 @@
 
 - Emotionale Zustände / Reaktionen anhand von wenigen Dimensionen charakterisierbar (Mehrabian & Russell, 1974)
 - Am häufigsten Core Affects (Russell, 2003)
-  - Arousal – Erregungskomponente / Energiemobilisierung, hohe Erregung - keine Erregung
-  - Valenz – Bewertungskomponente, positiv (angenehm) vs. negativ
+  - Arousal – Erregungskomponente / Energiemobilisierung, hohe Erregung-keine Erregung
+  - Valenz – Bewertungskomponente, positiv (angenehm) vs. negativ (unangenehm)
 
-[image-1: A 2D plot showing the relationship between Valenz and Arousal, with axes labeled as Valenz and Arousal. The plot includes labels for Activation, Deactivation, Pleasant, and Unpleasant.]
+[image-0: A two-dimensional space with axes labeled 'Valenz' and 'Arousal'. The 'Valenz' axis ranges from negative (unpleasant) to positive (pleasant), and the 'Arousal' axis ranges from negative (deactivation) to positive (activation).]
+
+$\text{Activation}$
+
+$\text{Deactivation}$
+
+$\text{Pleasant}$
+
+$\text{Unpleasant}$

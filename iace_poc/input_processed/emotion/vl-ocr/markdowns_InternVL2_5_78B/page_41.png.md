@@ -1,9 +1,10 @@
+```markdown
 # Conditioning a Rat Phobia in "Little Albert"
 (Watson & Rayner, 1920)
 
-[image-1: Black and white video still showing an experiment with a baby and a rat]
+[image-1: Screenshot of a YouTube video titled "Baby Albert Experiments" showing a baby and an adult in a laboratory setting]
 
-Baby Albert Experiments
+Jaap van der Steen
+```
 
-Jaap van der Steen  
-276 Abonnenten
+Note: The image description is based on the visible content of the image marked with a blue bounding-box.

@@ -8,7 +8,7 @@ We have seen supporting evidence for this from our previous search experiment:
 
 ## Pop-Out Effect
 
-[image-1:Panel with a blue square containing a unique target that stands out due to a single feature dimension]
+[image-1: A panel with a blue border and a red dashed line pattern]
 
 The panel is first disassembled into basic color, orientation or intensity maps, thus the target is unique with respect to a single feature dimension. $\rightarrow$ fast target pop-out
 

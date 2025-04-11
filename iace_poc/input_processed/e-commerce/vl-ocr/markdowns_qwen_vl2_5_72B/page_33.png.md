@@ -1,21 +1,23 @@
-# 3.2 LONG TAIL BUSINESS MODELS
+## 3.2 Long Tail Business Models
 
-EXAMPLE: LULU.COM (I)
+### Example: Lulu.com (I)
 
-![image-1:A screenshot of the Lulu.com website, showcasing options for publishing, distributing, and learning about publishing.]
+![image-0:A screenshot of the Lulu.com homepage, showcasing options for creating, publishing, and selling books for free, along with services for global distribution, support for indie authors, and learning resources for publishing.]
 
-$\text { Create, publish and sell your book for free. }$
+$\text{Create, publish and sell your book for free.}$
 
-| PUBLISH | DISTRIBUTE | SUPPORT INDIE | LEARN HOW |
-| --- | --- | --- | --- |
-| FOR FREE | GLOBALLY | AUTHORS | TO PUBLISH |
+- **Publish for Free**
+- **Distribute Globally**
+- **Support Indie Authors**
+- **Learn How to Publish**
 
-Create Your Book » Sell Your Book » Shop Our Store » Learn How To Publish »
+$\text{Create Your Book » Sell Your Book » Shop Our Store » Learn How To Publish »}$
 
-| AUTHOR | ACADEMIC | NEED 100+ | LULU VIDEO |
-| --- | --- | --- | --- |
-| SERVICES | PUBLISHING | COPIES? | CHANNEL |
+- **Author Services**
+- **Academic Publishing**
+- **Need 100+ Copies?**
+- **Lulu Video Channel**
 
-Professional Services » Introducing Glasstree » Bulk Discounts » Video Channel »
+$\text{Professional Services » Introducing Glasstree » Bulk Discounts » Video Channel »}$
 
-Sell your book around the world. It's free.
+$\text{Sell your book around the world. It's free.}$

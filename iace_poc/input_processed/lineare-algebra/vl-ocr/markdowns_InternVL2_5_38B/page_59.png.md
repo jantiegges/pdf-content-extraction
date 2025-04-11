@@ -15,8 +15,3 @@
 
 Lineare Gleichungssysteme mit mehr als einer, aber nur endlich vielen Lösungen existieren nicht.
 ```
-
-[image-1:Slide on linear equation systems summarizing the solvability of linear systems]
-```markdown
-image-1
-```

@@ -15,5 +15,3 @@
 
 - Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and validation of brief measures of positive and negative affect: the PANAS scales. *Journal of Personality and Social Psychology*, 54(6), 1063–1070.
 ```
-
-[image-1:Berlin logo]

@@ -1,5 +1,10 @@
-[image-1:Market equilibrium graph showing supply and demand curves intersecting at the equilibrium point, with labels for price (P), quantity (Q), supply (S(p)), and demand (D(p)).]
+[image-1:Market equilibrium graph showing supply and demand curves intersecting at the equilibrium point (P*, Q*)]
 
-The market equilibrium is the point where the supply and demand curves intersect. At this point, the quantity supplied equals the quantity demanded. The equilibrium price is denoted as \( P^* \) and the equilibrium quantity as \( Q^* \).
+The graph illustrates the concept of market equilibrium. The supply curve, denoted as \( S(p) \), and the demand curve, denoted as \( D(p) \), intersect at the point labeled "Market equilibrium." This intersection point is the equilibrium price \( P^* \) and the equilibrium quantity \( Q^* \).
 
-The supply curve \( S(p) \) is upward sloping, indicating that as the price increases, the quantity supplied also increases. The demand curve \( D(p) \) is downward sloping, indicating that as the price increases, the quantity demanded decreases. The intersection of these two curves determines the market equilibrium.
+- The supply curve \( S(p) \) is upward sloping, indicating that as the price increases, the quantity supplied also increases.
+- The demand curve \( D(p) \) is downward sloping, indicating that as the price increases, the quantity demanded decreases.
+
+At the equilibrium point:
+- The quantity supplied equals the quantity demanded.
+- The market clears, meaning there is no excess supply or demand.

@@ -20,11 +20,3 @@ Ist \(A \in \mathbb{K}^{m \times n}\) und ist \(\vec{b} \in \mathcal{R}(A)\), d.
 
 (3.3)
 ```
-
-[image-1:Slide on linear equation systems and their solvability]
-```markdown
-Oliver Ernst (Numerische Mathematik)
-Mathematik I
-Wintersemester 2015/16
-151 / 303
-```

@@ -1,6 +1,6 @@
-# 3.5 Value Proposition Design
+## 3.5 Value Proposition Design
 
-## Gain Creators
+### Gain Creators
 
 - Gain creators describe how products and services create customer gains
 
@@ -15,4 +15,4 @@
 - Fulfill a desire customers dream about
 - Produce positive outcomes matching a customer's success and failure criteria
 
-![image-1:Diagram showing the relationship between products/services, gain creators, and pain relievers]
+![image-0:[A diagram illustrating the relationship between products/services, gain creators, and pain relievers.]]

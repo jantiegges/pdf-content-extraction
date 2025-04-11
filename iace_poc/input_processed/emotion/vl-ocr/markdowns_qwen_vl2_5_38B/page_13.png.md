@@ -3,19 +3,30 @@
 
 Das autonome Nervensystem kontrolliert die physiologische Erregung.
 
-| **Sympathikus (erregend)** | **AUGEN** | **Parasympathikus (hemmend)** |
-|-----------------------------|-----------|--------------------------------|
-| Pupillen weiten sich        |           | Pupillen verengen sich        |
-| Nimmt ab                    | SPEICHELFLUSS | Nimmt zu                     |
-| Schwitzt                    | HAUT      | Trocknet                      |
-| Beschleunigt sich           | ATMUNG    | Verlangsamt sich              |
-| Beschleunigt sich           | HERZSCHLAG | Verlangsamt sich              |
-| Wird gehemmt                 | VERDAUUNG | Wird aktiviert                |
-| Schüttet Stress-<br>hormone aus | NEBENRIESE | Verringert die Ausschüttung von<br>Stresshormonen |
-| Ist reduziert                | FUNKTION des<br>IMMUNSYSTEMS | Ist verbessert                |
+| **Sympathikus (erregend)** | **Parasympathikus (hemmend)** |
+|----------------------------|-------------------------------|
+| **AUGEN**                  |                               |
+| Pupillen weiten sich       | Pupillen verengen sich        |
+| **SPEICHELFLUSS**          |                               |
+| Nimmt ab                   | Nimmt zu                     |
+| **HAUT**                   |                               |
+| Schwitzt                   | Trocknet                     |
+| **ATMUNG**                 |                               |
+| Beschleunigt sich          | Verlangsamt sich             |
+| **HERZSCHLAG**             |                               |
+| Beschleunigt sich          | Verlangsamt sich             |
+| **VERDAUUNG**              |                               |
+| Wird gehemmt                | Wird aktiviert               |
+| **NEBENRIE**               |                               |
+| Schüttet Stress-<br>hormone aus | Verringert die Ausschüttung von Stresshormonen |
+| **FUNKTION des IMMUNSYSTEMS** |                             |
+| Ist reduziert               | Ist verbessert               |
 
 ### Abb. 13.6 Emotionale Erregung
 Wie ein Krisenkontrollzentrum regt das autonome Nervensystem den Körper in einer kritischen Situation an und beruhigt ihn, wenn die Gefahr vorüber ist.
 
-- **[image-0: Vater und Kind auf einer schwankenden Holzbrücke]**: Ein Vater hält ein Kind fest, während sie auf einer schwankenden Holzbrücke stehen. Das Kind zeigt Anzeichen von Angst oder Unsicherheit.
-- **[image-1: Vater und Kind auf einer stabilen Holzbrücke]**: Das gleiche Vater-Kind-Paar steht nun auf einer stabilen Holzbrücke. Das Kind wirkt beruhigt und lächelt.
+---
+
+### Bilder
+- **[image-0: Vater und Kind auf einer schwankenden Holzbrücke]**: Ein Vater und ein Kind stehen auf einer schwankenden Holzbrücke über Wasser. Der Vater hält das Kind fest, während es Angst zeigt.
+- **[image-1: Vater und Kind auf einer stabilen Holzbrücke]**: Der gleiche Vater und Kind stehen nun auf einer stabilen Holzbrücke. Der Vater hält das Kind weiterhin fest, aber die Situation wirkt entspannter.

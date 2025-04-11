@@ -4,12 +4,12 @@
 
 | Key partners | Key activities | Value proposition | Customer relationships | Customer segments |
 |--------------|----------------|-------------------|------------------------|-------------------|
-| [image-1: Handshake icon] | [image-2: Waveform icon] | [image-3: Plus and minus icons] | [image-4: Puzzle piece icon] | [image-5: People icon] |
-| Key resources | [image-6: Water droplets icon] |  | [image-7: Megaphone icon] |  |
+| [image-0: Handshake icon] | [image-1: Waveform icon] | [image-2: Plus and minus icons] | [image-3: Book icon] | [image-4: People icon] |
+| Key resources |  |  | [image-5: Megaphone icon] |  |
 
 | Cost structure | Revenue streams |
 |----------------|-----------------|
-| [image-8: Dollar bill icon] | [image-9: Money bag icon] |
+| [image-6: Dollar bill icon] | [image-7: Money bag icon] |
 
 ### KEY QUESTIONS
 - Through which channels do our customer segments want to be reached?

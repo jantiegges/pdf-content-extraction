@@ -10,5 +10,3 @@
 
 - **Kognitionen** können der Emotion **vorangehen**, sie **begleiten** und auf sie **folgen**
 ```
-
-[image-1:Logo of TU Berlin with text "PFI WiSe21/22 TEIL I"]

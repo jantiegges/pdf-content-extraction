@@ -10,10 +10,10 @@ $\bullet$ Messung des Verhaltensaspekts:
 
 - Mimik-Analyse-Tools (computergestützt, Face Reader)
 
-[image-1: A diagram showing the placement of electrodes on a face for measuring muscle activity]
+[image-1: A diagram showing the placement of electrodes on a person's face for measuring muscle activity related to emotions.]
 
-[image-2: A close-up of a face with electrodes attached to specific muscle groups]
+[image-0: A close-up of a person's face with electrodes attached, highlighting specific muscle groups like the Corrugator Supercilii, Orbicularis oculi, and Zygomaticus major.]
 
-[image-3: A black and white photo of a smiling child]
+[image-2: A black and white image of a smiling child.]
 
-[image-4: A face with a grid overlay for facial analysis]
+[image-3: A person with a grid overlay on their face, likely for facial recognition or emotion analysis.]

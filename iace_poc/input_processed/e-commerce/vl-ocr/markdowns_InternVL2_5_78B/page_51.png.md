@@ -1,6 +1,6 @@
 # 3.5 VALUE PROPOSITION DESIGN PRODUCTS & SERVICES
 
-[image-1: Diagram showing "Products & services" as a central element, divided into "Gain creators" and "Pain relievers"]
+[image-10: Diagram showing "Products & services" as a central element with "Gain creators" and "Pain relievers" as surrounding concepts.]
 
 ## PHYSICAL/TANGIBLE
 - Goods, such as manufactured products

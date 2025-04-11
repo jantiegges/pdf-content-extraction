@@ -20,7 +20,7 @@
 
 #### COMMUNITIES
 - Utilizing user communities to become more involved with customer/prospects and facilitation of connections between community members
-- Companies maintain online communities to allow users to exchange knowledge and solve each other's problem
+- Companies maintain online communities to allow users to exchange knowledge and solve each other's problems
 - Often used to help companies to better understand their customers
 
 #### CO-CREATION

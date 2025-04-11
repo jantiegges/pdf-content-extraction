@@ -1,4 +1,4 @@
-# Vanilla Transformer [10]
+# Vanilla Transformer
 
 ## Task
 Typical scenario for Transformers are sequence-to-sequence tasks, e.g. machine translation, which use an encoder-decoder structure to encode the input sentence and also the translated sentence during training time.

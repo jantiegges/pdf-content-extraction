@@ -11,8 +11,3 @@ Even with no market failures, free market outcome might generate substantial ine
 
 ⇒ No conflict between efficiency and equity
 ```
-
-[image-1:Slide explaining the 2nd Welfare Theorem]
-```markdown
-31 | 45
-```

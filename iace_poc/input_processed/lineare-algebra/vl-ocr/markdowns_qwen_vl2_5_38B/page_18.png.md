@@ -1,4 +1,7 @@
-### Definition 3.4 (und Satz)
+### Vektorräume
+#### Linearkombinationen, lineare Hülle
+
+**Definition 3.4 (und Satz)**
 
 Sei $ V $ ein Vektorraum. Ein Vektor $ \boldsymbol{y} $ der Form
 

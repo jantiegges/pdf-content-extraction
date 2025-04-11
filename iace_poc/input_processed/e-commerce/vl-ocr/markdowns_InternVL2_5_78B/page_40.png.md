@@ -30,5 +30,5 @@
 
 - Free products or services generate high platform traffic and increase attractiveness to advertisers
 
-[image-1: Business model canvas with various components such as key partners, key resources, value proposition, customer relationships, customer segments, and cost structure.]
+[image-0: Business model canvas with various components highlighted]
 ```

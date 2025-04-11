@@ -11,12 +11,4 @@ Verifizieren Sie für \( V = \mathbb{R}^n \) einige der in Definition 3.1 genann
 - Die Menge der \( k \)-mal stetig differenzierbaren reellen Funktionen bildet einen Vektorraum (Bezeichnung \( C^k(\mathbb{R}) \)).
 
 In jedem dieser Beispiele sind Addition und Skalarmultiplikation punktweise zu versteht.
-
-Oliver Ernst (Numerische Mathematik)  
-Mathematik I  
-Wintersemester 2015/16  
-109 / 303
-```
-
-[image-1:Slide showing examples of vector spaces in mathematics]
 ```

@@ -4,47 +4,35 @@
 
 \begin{figure}[h]
     \centering
-    \includegraphics[width=\textwidth]{image}
+    \includegraphics[width=\textwidth]{image-0.png}
     \caption{Ebenen der Emotion}
     \label{fig:emotion}
 \end{figure}
 
-\section*{Bewertung}
-
-\subsection*{Negative Bewertung}
-
-\section*{Erleben}
-
-\subsection*{Gefühl der Bedrohung}
-
 \section*{Erlebensaspekt}
 
-\subsection*{subjektiv / kognitiv}
+- subjektiv / kognitiv
+- Bewertung
+- Erleben
+- Negative Bewertung
+- Gefühl der Bedrohung
+
+\section*{physiologischer Aspekt}
+
+- Aktivität im Thalamus und der Amygdala
+- ZNS
+- ANS
+- Sympath. Aktivität (z. B. Herzfrequenz)
+
+\section*{Vehaltensaspekt}
+
+- Ausdruck des Gesichts
+- expressiv
+- Fluchtverhalten
+- instrumentell
 
 \section*{Furcht}
 
 \section*{EBENEN DER EMOTION}
 
-\section*{Ausdruck des Gesichts}
-
-\subsection*{expressiv}
-
-\section*{Aktivität im Thalamus und der Amygdala}
-
-\subsection*{ZNS}
-
-\section*{physiologischer Aspekt}
-
-\subsection*{Sympath. Aktivität (z. B. Herzfrequenz)}
-
-\subsection*{ANS}
-
-\section*{Vehaltensaspekt}
-
-\subsection*{Fluchtverhalten}
-
-\subsection*{instrumentell}
-
-[image-0:Diagram showing the levels of emotion and reaction triads with various aspects like evaluation, experience, physiological activity, and behavioral aspects.]
-
-[image-8:Diagram showing the levels of emotion and reaction triads with various aspects like evaluation, experience, physiological activity, and behavioral aspects.]
+[image-0:Ebenen der Emotion]

@@ -4,11 +4,11 @@
 
 #### Business Model Canvas
 
-| Key partners | Key activities | Value proposition | Customer relationships | Customer segments | Key resources | Monetizing content | Channels | Revenue streams | Cost structure |
-|--------------|----------------|-------------------|------------------------|-------------------|---------------|--------------------|----------|----------------|---------------|
-|              |                | Targeted Ads      |                        | Advertisers       |               |                    |          | Keyword auctions |             |
-|              |                | Free search       |                        | Web surfers       |               |                    |          | Free            |             |
-|              |                |                   |                        | Content owners    |               |                    |          |                |             |
+| Key partners | Key activities | Value proposition | Customer relationships | Customer segments | Key resources | Monetizing content | Revenue streams | Cost structure |
+|--------------|----------------|-------------------|------------------------|--------------------|---------------|--------------------|-----------------|----------------|
+|              |                | Targeted Ads      | Channels              | Advertisers       |               | Keyword auctions   |                 |                |
+|              |                | Free search       |                        | Web surfers       |               | Free               |                 |                |
+|              |                |                   |                        | Content owners    |               |                    |                 |                |
 
 #### Key Points
 

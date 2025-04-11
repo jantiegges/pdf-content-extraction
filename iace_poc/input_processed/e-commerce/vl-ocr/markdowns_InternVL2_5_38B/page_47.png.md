@@ -2,7 +2,7 @@
 # 3.5 VALUE PROPOSITION DESIGN
 ## CUSTOMER JOBS (I)
 
-[image-1:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs]
+[image-0:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs]
 
 ### FUNCTIONAL JOBS
 - When customers try to perform or complete a specific task or solve a specific problem
@@ -17,5 +17,3 @@
 - When customers seek a specific emotional state
 - Examples: feeling good, feeling secure, seeking peace of mind,...
 ```
-
-image-1:Diagram showing Customer Jobs with sections labeled Gains, Pains, and Customer Jobs

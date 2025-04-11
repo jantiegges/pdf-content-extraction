@@ -1,8 +1,8 @@
 ```markdown
 ## 3.4 FREE BUSINESS MODELS
-### BAIT & HOOK (III)
+### BAIT & HOOK (II)
 
-[image-1: Business Model Canvas with elements such as Key Partners, Key Activities, Value Proposition, Customer Relationships, Customer Segments, Key Resources, Channels, Cost Structure, and Revenue Streams. Specific elements highlighted include "Subscription," "Free phones," "Contractual lock-in," and "N x monthly subscription" and "1 x free."]
+[image-0: Business Model Canvas with elements labeled: Key Partners (Device manufacturers), Key Activities (Services), Key Resources (Network), Value Proposition (Subscription, Free phones), Customer Relationships (Contractual lock-in), Channels, Customer Segments (Customers), Cost Structure, and Revenue Streams (N x monthly subscription, 1 x free)]
 
 - **"Bait & Hook"**: business model pattern with an attractive, inexpensive, or free initial offer that encourages continuing future purchases of related products or services
 - Also known as **"Loss Leader"**: refers to a subsidized, money-losing initial offer with the intention of generating profits from subsequent purchases

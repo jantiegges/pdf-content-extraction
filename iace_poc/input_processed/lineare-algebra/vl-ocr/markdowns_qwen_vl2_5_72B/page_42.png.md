@@ -6,9 +6,17 @@
 
 - Für die $m$-dimensionale Einheitsmatrix
 
-$I_{m}:=\left[\begin{array}{ccccc}1 & 0 & \cdots & 0 & 0 \\0 & 1 & & 0 & 0 \\\vdots & & \ddots & \vdots & \vdots \\0 & 0 & & 1 & 0 \\0 & 0 & \cdots & 0 & 1\end{array}\right] \in \mathbb{K}^{m \times m},$
+  $$
+  I_{m}:=\left[\begin{array}{ccccc}
+  1 & 0 & \cdots & 0 & 0 \\
+  0 & 1 & & 0 & 0 \\
+  \vdots & & \ddots & \vdots & \vdots \\
+  0 & 0 & & 1 & 0 \\
+  0 & 0 & \cdots & 0 & 1
+  \end{array}\right] \in \mathbb{K}^{m \times m},
+  $$
 
-gilt $I_{m} A = A$ für alle $A \in \mathbb{K}^{m \times n}$.
+  gilt $I_{m} A = A$ für alle $A \in \mathbb{K}^{m \times n}$.
 
 - Für die $n$-dimensionale Einheitsmatrix $I_{n} \in \mathbb{K}^{n \times n}$ gilt $A I_{n} = A$ für alle $A \in \mathbb{K}^{m \times n}$.
 

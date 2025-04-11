@@ -2,7 +2,7 @@
 
 ## Pains
 
-![image-1: A diagram illustrating the relationship between Gains, Pains, and Customer Jobs]
+![image-0:A pie chart showing the relationship between Gains, Pains, and Customer Jobs]
 
 ### Undesired Outcomes, Problems, Characteristics
 

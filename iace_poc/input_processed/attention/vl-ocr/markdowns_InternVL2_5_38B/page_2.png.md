@@ -23,6 +23,3 @@
 
 - **Limitations and Discussion**
 ```
-
-[image-1:Berlin logo]
-```

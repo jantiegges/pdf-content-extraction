@@ -1,16 +1,25 @@
 ```markdown
 ![image-1:A graph illustrating consumer surplus in a demand curve.](image-1.png)
 
-The graph shows a demand curve labeled as \( D(p) \), where:
+The graph shows a demand curve labeled as \( D(p) \), with the following key elements:
 
-- The vertical axis represents price (\( P \)).
-- The horizontal axis represents quantity (\( Q \)).
+- **Axes:**
+  - The vertical axis represents price (\( P \)).
+  - The horizontal axis represents quantity (\( Q \)).
 
-Key elements in the graph:
+- **Key Points:**
+  - \( P^* \): The equilibrium price.
+  - \( Q^* \): The equilibrium quantity.
+  - The point where the demand curve intersects the price axis is labeled as \( P \).
 
-- The demand curve slopes downward, indicating the relationship between price and quantity demanded.
-- The point where the demand curve intersects the vertical axis is labeled as \( O \).
-- The point where the demand curve intersects the horizontal axis is labeled as \( O^* \).
-- A dashed line is drawn from the point of intersection of the demand curve and the price axis (\( O^* \)) to the horizontal axis, indicating the equilibrium price and quantity.
-- The area above the equilibrium price and below the demand curve is labeled as "Consumer surplus," representing the benefit consumers receive from paying a price lower than what they are willing to pay.
+- **Consumer Surplus:**
+  - The area above the equilibrium price \( P^* \) and below the demand curve \( D(p) \) is shaded and labeled as "Consumer surplus."
+
+- **Demand Curve:**
+  - The demand curve slopes downward, indicating the inverse relationship between price and quantity demanded.
+
+- **Equilibrium:**
+  - The equilibrium point is marked by a red dot at the intersection of the demand curve and the horizontal line at \( P^* \).
+  - A dashed line is drawn from the equilibrium point to the price axis, indicating \( P^* \).
+  - Another dashed line is drawn from the equilibrium point to the quantity axis, indicating \( Q^* \).
 ```

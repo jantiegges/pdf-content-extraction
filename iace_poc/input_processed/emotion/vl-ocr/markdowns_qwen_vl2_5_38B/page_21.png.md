@@ -6,7 +6,5 @@
 
 ### Bilder
 
-1. [image-1: Zeichnung eines Affen, der müde und missmutig aussieht.]
-   - „Chimpanzee looking tired and sulky. Drawn from life by Mr. Wood“
-2. [image-0: Zeichnung eines knurrenden Hundes.]
-   - „Snarling dog from Darwin's Expression of Emotions“
+1. [image-1: Chimpanzee looking tired and sulky.]
+2. [image-0: Head of snarling dog.]

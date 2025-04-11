@@ -29,4 +29,4 @@ $$
 A \vec{x} = \vec{b}.
 $$
 
-Ein lineares Gleichungssystem $ A \vec{x} = \vec{b} $ heißt **homogen**, wenn $ \vec{b} = \vec{0} $, und **inhomogen**, wenn $ \vec{b} \neq \vec{0} $.
+Ein lineares Gleichungssystem $A \vec{x} = \vec{b}$ heißt **homogen**, wenn $\vec{b} = \vec{0}$, und **inhomogen**, wenn $\vec{b} \neq \vec{0}$.

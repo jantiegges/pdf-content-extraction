@@ -1,8 +1,8 @@
 ```markdown
-## 3.1 BUSINESS MODEL CANVAS
-### VALUE PROPOSITION (I)
+# 3.1 BUSINESS MODEL CANVAS
+## VALUE PROPOSITION (I)
 
-[image-1: Business Model Canvas with sections labeled Key partners, Key activities, Key resources, Value proposition, Customer relationships, Channels, Customer segments, Cost structure, and Revenue streams.]
+[image-1: Business Model Canvas with sections labeled Key Partners, Key Activities, Key Resources, Value Proposition, Customer Relationships, Channels, Customer Segments, Cost Structure, and Revenue Streams.]
 
 ### KEY QUESTIONS
 - What value do we deliver to the customer?

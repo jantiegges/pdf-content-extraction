@@ -2,6 +2,9 @@ import os
 import pandas as pd
 from typing import List
 from tqdm import tqdm
+import re
+from pathlib import Path
+import shutil
 
 
 def flatten_recursive(lst: List):
@@ -124,6 +127,29 @@ def get_xlsx_files(folder_path: str) -> List:
         return []
 
 
+def get_markdown_files(folder_path: str) -> List:
+    """
+    Returns a list of all .md files in the given folder.
+
+    Args:
+        folder_path: The path to the folder to search.
+
+    Returns:
+        list: A list of .md file paths.
+    """
+    md_files = []
+    try:
+        for filename in os.listdir(folder_path):
+            if filename.endswith(".md") and ("_linked" not in filename):
+                file_path = os.path.join(folder_path, filename)
+                if os.path.isfile(file_path):
+                    md_files.append(Path(file_path))
+        return md_files
+    except FileNotFoundError:
+        print(f"Error: Folder not found at {folder_path}")
+        return []
+
+
 def xlsx_to_markdown_files(xlsx_path: str) -> None:
     """
     Loads an XLSX file, creates a folder, and saves the content of the second column
@@ -205,5 +231,82 @@ def create_markdowns_from_xlsx(folderpath: str) -> None:
         print(f"An error occurred: {e}")
 
 
-def postprocess_markdowns(folderpath):
-    raise NotImplementedError
+def postprocess_markdowns(
+    folderpath: str, layoutdet_savefld_ext: str, vlocr_savefld_ext: str
+):
+    try:
+        folder = Path(folderpath)
+
+        # Check if the folder exists and is a directory
+        if not folder.exists():
+            print(f"Error: Folderpath '{folder}' does not exist.")
+            return
+        if not folder.is_dir():
+            print(f"Error: '{folder}' is not a directory.")
+            return
+
+        # Copy image crops
+        md_files = []
+        items = list(folder.iterdir())
+        for item in items:
+
+            item_path_layoutdet = item / layoutdet_savefld_ext / "image_crops"
+            item_path_vl_ocr = item / vlocr_savefld_ext / "image_crops"
+
+            for fld in item_path_layoutdet.iterdir():
+                shutil.copytree(
+                    src=fld, dst=item_path_vl_ocr / fld.name, dirs_exist_ok=True
+                )
+
+                # os.symlink(str(fld), str(item_path_vl_ocr / fld.name))
+
+            def get_markdown_folders(path):
+                return [
+                    str(p)
+                    for p in Path(path).iterdir()
+                    if p.is_dir() and "markdowns_" in p.name
+                ]
+
+            item_path_vl_ocr = item / vlocr_savefld_ext
+
+            # Collect markdowns
+            md_folders = get_markdown_folders(str(item_path_vl_ocr))
+            for md_fld in md_folders:
+                md_files.extend(get_markdown_files(folder_path=md_fld))
+
+        process_markdown_files(file_paths=md_files)
+
+    except Exception as e:
+        print(f"An error occurred: {e}")
+
+
+def process_markdown_files(file_paths: List[Path]) -> None:
+    """Processes a list of markdown files and extends with image links.
+
+    Args:
+        file_paths: list of paths to markdown files
+    """
+    for path in tqdm(
+        file_paths, total=len(file_paths), desc="🛠️  Extending markdown filess"
+    ):
+        lines = path.read_text(encoding="utf-8").splitlines(keepends=True)
+
+        filename_no_ext = path.stem  # Get the file name without the extension
+        new_lines = []
+
+        for line in lines:
+            # Find all occurrences of [image-X where X is a number
+            matches = re.findall(r"\[image[- ](\d+)", line)
+            if matches:
+                for x in matches:
+                    # Construct the image markdown line and add it above the current line
+                    name_impr = filename_no_ext.split(".")[0]
+                    image_line = (
+                        f"![image-{x}](../image_crops/{name_impr}/image_{x}.png)\n"
+                    )
+                    new_lines.append(image_line)
+            new_lines.append(line)
+
+        # Create new filename with '_linked' appended before the extension
+        new_filename = path.with_name(f"{path.stem}_linked{path.suffix}")
+        new_filename.write_text("".join(new_lines), encoding="utf-8")

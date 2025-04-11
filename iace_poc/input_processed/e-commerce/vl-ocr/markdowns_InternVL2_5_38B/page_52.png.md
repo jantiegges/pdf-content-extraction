@@ -15,7 +15,5 @@ Pain relievers describe how products and services alleviate specific customer pa
 - Limit common mistakes customers make
 - Eliminate barriers that are keeping customers from adopting value propositions
 
-[image-1:Diagram showing the relationship between products & services, gain creators, and pain relievers]
+[image-0:Diagram showing 'Gain creators' and 'Pain relievers' in relation to 'Products & services']
 ```
-
-image-1:Diagram showing the relationship between products & services, gain creators, and pain relievers

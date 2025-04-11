@@ -11,8 +11,3 @@ where \( X_1, X_2, X_3, \) and so on are the quantity of goods 1,2,3,... consume
 
 Individual utility increases with the level of consumption of each good
 ```
-
-[image-1:Slide explaining utility mapping of preferences with a utility function formula and an example]
-```markdown
-image-1
-```

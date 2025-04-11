@@ -3,9 +3,15 @@
 ## Chapter 3: Business Model Canvas
 
 ### Image Description
-[Image-1: A smartphone displaying an "Online Store" interface with a red and white striped awning. The screen shows a "Shop Now" button with a shopping basket icon. Surrounding the phone are icons representing various features: a 24-hour clock with a Wi-Fi symbol, a speech bubble with lines, a credit card, a Wi-Fi symbol, a delivery truck, and a globe. The background is a world map.]
+- **Image-0**: A smartphone displaying an "Online Store" interface with a red button labeled "SHOP NOW" and a shopping basket icon. The phone is topped with a red and white striped awning, symbolizing a physical store. Surrounding the phone are various icons:
+  - **Top Left**: A 24-hour clock and Wi-Fi symbol, indicating continuous availability and connectivity.
+  - **Left Side**: A credit card icon, representing payment options.
+  - **Right Side**:
+    - Wi-Fi symbol, emphasizing online connectivity.
+    - Delivery truck icon, indicating shipping services.
+    - Globe icon, symbolizing global reach.
 
-### Presenters
+### Presenter
 - **Prof. Dr. Axel Küpper**
 - **Service-Centric Networking**
 - **TU Berlin & T-Labs**

@@ -8,4 +8,4 @@ Felix Kretschmer
 
 31.01.2022
 
-[image-0:Logo of the Berlin University of Applied Sciences for the winter semester 21/22]
+[image-0:Logo of the Technical University of Berlin with the text "WiSe 21/22" and "Berlin"]
