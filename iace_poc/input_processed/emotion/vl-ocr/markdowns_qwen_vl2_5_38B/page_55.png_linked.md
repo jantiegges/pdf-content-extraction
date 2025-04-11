@@ -4,6 +4,7 @@
 
 ### Diagramm: Entstehungsprozess von Emotionen
 
+![image-0](../image_crops/page_55/image_0.png)
 [Image-0: Diagramm zur Erklärung des Entstehungsprozesses von Emotionen]
 
 Das Diagramm zeigt den Prozess des Entstehens von Emotionen, wobei verschiedene Faktoren und Theorien berücksichtigt werden:

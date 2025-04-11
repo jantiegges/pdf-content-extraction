@@ -4,6 +4,7 @@
 
 **TEIL 1**
 
+![image-1](../image_crops/page_41/image_1.png)
 [Image-1: A black-and-white video frame showing a baby lying on a surface, with adults standing around. The baby appears to be reacting to something, possibly a rat, as part of the conditioning experiment.]
 
 **Baby Albert Experiments**

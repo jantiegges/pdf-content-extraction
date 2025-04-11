@@ -3,6 +3,7 @@
 
 ## Teil 1
 
+![image-0](../image_crops/page_27/image_0.png)
 [Image-0: Various facial expressions depicted through stylized masks]
 
 ### Exploring Facial Expressions with Paul Ekman

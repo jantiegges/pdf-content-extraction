@@ -296,7 +296,7 @@ def process_markdown_files(file_paths: List[Path]) -> None:
 
         for line in lines:
             # Find all occurrences of [image-X where X is a number
-            matches = re.findall(r"\[image[- ](\d+)", line)
+            matches = re.findall(r"\[image[- ](\d+)", line, re.IGNORECASE)
             if matches:
                 for x in matches:
                     # Construct the image markdown line and add it above the current line

@@ -6,6 +6,7 @@
 - Fragebögen (verbal/non-verbal), Interview, Auswertung von schriftlichen Dokumenten (z. B. produziertem Text)
 
 #### non-verbal
+![image-0](../image_crops/page_10/image_0.png)
 [Image-0: Self-Assessment Manikin (entnommen aus Bradley & Lang, 1994, S. 51)]
 
 #### verbal

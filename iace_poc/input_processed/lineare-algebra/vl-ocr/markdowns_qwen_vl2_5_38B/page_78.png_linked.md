@@ -3,6 +3,7 @@
 
 Im Falle $n = 3$ verwendet man zur Berechnung einer Determinante gerne folgendes Schema:
 
+![image-1](../image_crops/page_78/image_1.png)
 [Image-1: Schema zur Berechnung der Determinante mit der Regel von Sarrus]
 
 - Man schreibt 1. und 2. Spalte nochmals neben die Determinante.

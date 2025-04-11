@@ -14,6 +14,7 @@
 
 ### Diagram
 
+![image-0](../image_crops/page_46/image_0.png)
 [Image-0: Value Proposition Design Ingredients]
 
 - **Gain creators**: Represented by icons such as a light bulb and a bar graph.

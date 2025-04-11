@@ -10,9 +10,11 @@
 
 ### Diagramm: Affekt, Stimmung, Emotion, Gefühl
 
+![image-1](../image_crops/page_18/image_1.png)
 [Image-1: Diagramm zur Abgrenzung von Affekt, Stimmung, Emotion und Gefühl]
 
 ### Grafik: Stimmung und Emotion über Zeit
 
+![image-0](../image_crops/page_18/image_0.png)
 [Image-0: Grafik, die die Entwicklung von Stimmung (mood) und Emotionen über Zeit zeigt]
 ```
