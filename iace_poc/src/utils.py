@@ -117,7 +117,7 @@ def get_xlsx_files(folder_path: str) -> List:
     xlsx_files = []
     try:
         for filename in os.listdir(folder_path):
-            if filename.endswith(".xlsx") and filename != "outputs_merged.xlsx":
+            if filename.endswith(".xlsx") and (filename != "outputs_merged.xlsx"):
                 file_path = os.path.join(folder_path, filename)
                 if os.path.isfile(file_path):
                     xlsx_files.append(file_path)
