@@ -1,0 +1,22 @@
+```markdown
+![image-0:Konzepte der bilanziellen Abbildung](image-url)
+
+# Konzepte der bilanziellen Abbildung
+
+- **Sachverhalt**
+  - **DBO** (Dritte-Beteiligte-Ordnung)
+  - **Planvermögen**
+  - **Unter-deckung**
+
+- **Mögliche bilanzielle Abbildungen**
+  - **Bruttoausweis**
+    - **Aktiva**
+      - Planvermögen
+      - Unter-deckung
+    - **Passiva**
+      - DBO
+  - **Nettoausweis**
+    - **Aktiva**
+    - **Passiva**
+      - Unter-deckung
+```

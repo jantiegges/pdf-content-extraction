@@ -1,0 +1,20 @@
+```markdown
+## 3.4 FREE BUSINESS MODELS
+### THREE FLAVOURS OF FREEMIUM
+
+- In the **FREE** business model at least one substantial customer segment is able to continuously benefit from a free-of-charge offer
+- Non-paying customers are financed by another part of the business model or by another customer segment
+- Chris Anderson showed that the rise of new free-of-charge offers is closely related to the fundamentally different economics of digital products and services
+
+Three sub-patterns of FREE-based business models
+1. **FREE** offer based on multi-sided platforms (advertising)
+2. **FREE** basic services with optional premium services (freemium model)
+3. Bait & Hook model, whereby a free or inexpensive initial offer lures customers in repeat purchases
+
+![image-1](../image_crops/page_39/image_1.png)
+[image-1: Screenshot of a news website with advertisements]
+![image-2](../image_crops/page_39/image_2.png)
+[image-2: Screenshot of a Skype advertisement on a website]
+![image-3](../image_crops/page_39/image_3.png)
+[image-3: Screenshot of a WELTplus Gold and iPad offer on a website]
+```

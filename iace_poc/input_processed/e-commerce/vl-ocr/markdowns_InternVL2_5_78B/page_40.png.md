@@ -1,0 +1,34 @@
+```markdown
+## 3.4 FREE BUSINESS MODELS ADVERTISING (I)
+
+- With the right product or service and high traffic the platform becomes interesting to advertisers, which allows charging fees to subsidize free products and services
+
+### Key partners
+- Platform management
+- Service provisioning
+- Platform promotion
+
+### Key resources
+- Platform
+
+### Value proposition
+- Ad space and high fragmentation
+- Product or service
+
+### Customer relationships
+- Channels
+
+### Customer segments
+- Advertisers
+- Users
+
+### Cost structure
+- Main costs relate to developing and maintaining the platform
+- Traffic generation and retention costs may also arise
+- Platform management and development
+- User acquisition costs
+
+- Free products or services generate high platform traffic and increase attractiveness to advertisers
+
+[image-0: Business model canvas with various components highlighted]
+```
