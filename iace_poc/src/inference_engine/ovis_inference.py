@@ -2,7 +2,7 @@ import torch
 from PIL import Image
 from transformers import AutoModelForCausalLM
 
-model_folderpath = "models"
+model_folderpath = "../models"
 
 
 def init_ovis2():

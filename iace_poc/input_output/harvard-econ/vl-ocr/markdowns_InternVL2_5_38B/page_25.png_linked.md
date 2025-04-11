@@ -1,0 +1,4 @@
+![image-1](../image_crops/page_25.png/image_1.png)
+[image-1:Graph showing market equilibrium with supply and demand curves intersecting at point (Q*, P*)]
+
+The graph illustrates a market equilibrium where the supply curve \( S(p) \) and the demand curve \( D(p) \) intersect at the equilibrium point \( (Q^*, P^*) \). The vertical axis represents the price \( P \), and the horizontal axis represents the quantity \( Q \). The equilibrium price \( P^* \) and the equilibrium quantity \( Q^* \) are determined at the intersection of the supply and demand curves. The supply curve slopes upward, indicating that as the price increases, the quantity supplied increases. Conversely, the demand curve slopes downward, indicating that as the price increases, the quantity demanded decreases. The market equilibrium is marked by a blue arrow pointing to the intersection point.

@@ -333,16 +333,20 @@ def main(args):
             df.to_excel(excel_filename, index=False, header=True)
 
     if args.create_markdowns:
-        print("Creating markdowns")
+        print("Creating markdowns\n")
         create_markdowns_from_xlsx(folderpath=args.output_path)
 
     if args.merge_xlsx:
-        print("Merging xlsx")
+        print("Merging xlsx\n")
         merge_xlsx_outputs(folderpath=args.output_path)
 
     if args.create_markdowns_linked:
-        print("Linking markdowns with image crops")
-        postprocess_markdowns(folderpath=args.output_path)
+        print("Linking markdowns with image crops\n")
+        postprocess_markdowns(
+            folderpath=args.output_path,
+            layoutdet_savefld_ext=args.layoutdet_savefld_ext,
+            vlocr_savefld_ext=args.vlocr_savefld_ext,
+        )
 
     print("All done. Existing.")
 

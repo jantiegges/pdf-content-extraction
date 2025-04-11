@@ -1,0 +1,2 @@
+![image-1](../image_crops/page_29.png/image_1.png)
+![image-1:Diagram showing market equilibrium with consumer surplus, producer surplus, and deadweight loss. The supply curve is labeled S(p), the demand curve is labeled D(p), and the equilibrium price and quantity are marked as P* and Q*. The consumer surplus is above the equilibrium price, the producer surplus is below the equilibrium price, and the deadweight loss is indicated by the "Burden Triangle" between the supply and demand curves.](image-1.png)
