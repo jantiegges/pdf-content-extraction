@@ -493,6 +493,7 @@ class Results(SimpleClass):
         # Plot Detect results
         if pred_boxes is not None and show_boxes:
             curr_enumeration_tag = 0
+            image_orig = deepcopy(annotator.im)
             for d in reversed(pred_boxes):
                 c, conf, id = (
                     int(d.cls),
@@ -530,7 +531,7 @@ class Results(SimpleClass):
                         cropped_box_path.mkdir(parents=True, exist_ok=True)
 
                         save_cropped_box(
-                            image=annotator.im,
+                            image=image_orig,
                             box_tensor=box,
                             save_folder=str(cropped_box_path),
                             filename="image_" + label + ".png",
