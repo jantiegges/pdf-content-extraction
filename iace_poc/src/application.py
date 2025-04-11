@@ -441,7 +441,7 @@ if __name__ == "__main__":
     parser.add_argument("--layoutdet-imgsz", default=1024, required=False, type=int)
     parser.add_argument(
         "--layoutdet-line-width",
-        default=6,
+        default=None,
         required=False,
         type=int,
         help="Bounding box line width",
@@ -471,7 +471,7 @@ if __name__ == "__main__":
     )
     parser.add_argument(
         "--layoutdet-font-size",
-        default=30,
+        default=None,
         required=False,
         type=int,
         help="Font size for bounding box labels",
