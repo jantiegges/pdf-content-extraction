@@ -609,46 +609,49 @@ class Results(SimpleClass):
                     None if d.id is None else int(d.id.item()),
                 )
 
-                name = ("" if id is None else f"id:{id} ") + names[c]
-                label = (f"{name} {conf:.2f}" if conf else name) if labels else None
+                if c in class_filter:
+                    name = ("" if id is None else f"id:{id} ") + names[c]
+                    label = (f"{name} {conf:.2f}" if conf else name) if labels else None
 
-                if enumeration_tags:
-                    label = str(curr_enumeration_tag)
-                    curr_enumeration_tag += 1
+                    if enumeration_tags:
+                        label = str(curr_enumeration_tag)
+                        curr_enumeration_tag += 1
 
-                box = (
-                    d.xyxyxyxy.reshape(-1, 4, 2).squeeze()
-                    if is_obb
-                    else d.xyxy.squeeze()
-                )
-                # annotator.box_label(
-                #     box, label, color=colors(c, True), rotated=is_obb
-                # )
-
-                # Save box content
-                if enumeration_tags:
-
-                    cropped_box_path = Path(filename)
-                    cropped_box_path = (
-                        cropped_box_path.parent / "image_crops" / cropped_box_path.stem
+                    box = (
+                        d.xyxyxyxy.reshape(-1, 4, 2).squeeze()
+                        if is_obb
+                        else d.xyxy.squeeze()
                     )
-                    cropped_box_path.mkdir(parents=True, exist_ok=True)
+                    # annotator.box_label(
+                    #     box, label, color=colors(c, True), rotated=is_obb
+                    # )
 
-                    save_cropped_box(
-                        image=image_orig,
-                        box_tensor=box,
-                        save_folder=str(cropped_box_path),
-                        filename="image_" + label + ".png",
+                    # Save box content
+                    if enumeration_tags:
+
+                        cropped_box_path = Path(filename)
+                        cropped_box_path = (
+                            cropped_box_path.parent
+                            / "image_crops"
+                            / cropped_box_path.stem
+                        )
+                        cropped_box_path.mkdir(parents=True, exist_ok=True)
+
+                        save_cropped_box(
+                            image=image_orig,
+                            box_tensor=box,
+                            save_folder=str(cropped_box_path),
+                            filename="image_" + label + ".png",
+                        )
+
+                    annotator.box_label(
+                        box,
+                        label,
+                        color=box_color,
+                        txt_color=txt_color,
+                        rotated=is_obb,
+                        label_pos=label_pos,
                     )
-
-                annotator.box_label(
-                    box,
-                    label,
-                    color=box_color,
-                    txt_color=txt_color,
-                    rotated=is_obb,
-                    label_pos=label_pos,
-                )
 
         # Plot Classify results
         if pred_probs is not None and show_probs:
