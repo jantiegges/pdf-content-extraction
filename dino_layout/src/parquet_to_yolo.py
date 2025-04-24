@@ -4,8 +4,8 @@ import tqdm
 import pandas as pd
 from PIL import Image
 
-pq_path = "/p/scratch/westai0039/dny/dino_layout/data/docsynth300k-hf"
-out_path = "/p/scratch/westai0039/dny/dino_layout/data/docsynth300k-yolo"
+pq_path = None
+out_path = None
 
 
 def parquet2yolo(parquet_path: str, output_path: str) -> None:
@@ -64,5 +64,5 @@ def parquet2yolo(parquet_path: str, output_path: str) -> None:
         val.write(line)
     val.close()
 
-
+assert pq_path and out_path
 parquet2yolo(parquet_path=pq_path, output_path=out_path)
