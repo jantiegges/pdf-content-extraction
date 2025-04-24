@@ -4,7 +4,7 @@ import json
 import logging
 
 
-def setup_logging(verbose: bool, log_file: str = "app.log"):
+def setup_logging(verbose: bool, log_file: str = "ap.log"):
 
     level = logging.DEBUG if verbose else logging.INFO
     logging.basicConfig(
