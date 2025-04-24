@@ -9,11 +9,5 @@ snapshot_download(
     repo_id="juliozhao/DocSynth300K",
     local_dir=target_folder,
     repo_type="dataset",
+    # resume_download=True,
 )
-
-# snapshot_download(
-#     repo_id="juliozhao/DocSynth300K",
-#     local_dir=target_folder,
-#     repo_type="dataset",
-#     resume_download=True,
-# )
