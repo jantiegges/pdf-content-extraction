@@ -1,0 +1,22 @@
+model:
+  name: "/p/scratch/westai0039/dny/deepseek_ocr/models/v1"
+  size: "large"  # tiny|small|base|large|gundam
+  cache_dir: "./models"
+
+processing:
+  dpi: 200
+  max_concurrency: 2
+  num_workers: 2
+  skip_repeat: true
+  context_strategy: "coordinates"  # "coordinates" or "visual"
+
+prompts:
+  ocr: "<image>\n<|grounding|>Convert the document to markdown."
+  image_filter: "<image>\nAnalyze this image and classify it. Is this image relevant for the educational content of the slide or metadata/decoration (logo, icon, decorative element, page number)? Answer with one word: RELEVANT or METADATA"
+  image_description: "<image>\nDescribe this image in detail."
+
+mode: "refinement"  # normal | refinement
+
+paths:
+  input: "./input"
+  output: "./output_large_refine_coord"

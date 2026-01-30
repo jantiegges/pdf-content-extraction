@@ -1,0 +1,1 @@
+![<|ref|>A supply and demand curve<|/ref|><|det|>[[110, 192, 775, 865]]<|/det|> is shown. The supply curve is upward sloping and the demand curve is downward sloping. The equilibrium is at the point where the supply and demand curves intersect.](images/page_025_img_0.jpg)

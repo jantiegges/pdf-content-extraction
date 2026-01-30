@@ -1,0 +1,267 @@
+[
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 1.5733401129837148
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 2.871763845003443
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.659127213002648
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.455953633005265
+    },
+    {
+        "classify": [
+            0.8937233980104793
+        ],
+        "description": [
+            1.417566963005811
+        ],
+        "ocr": 1.1534753659798298
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.200470531999599
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.260606135998387
+    },
+    {
+        "classify": [
+            0.888543009001296
+        ],
+        "description": [
+            0.8786263350048102
+        ],
+        "ocr": 1.1379323180008214
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.8234954240033403
+    },
+    {
+        "classify": [
+            0.8908520410186611
+        ],
+        "description": [
+            0.868563058989821
+        ],
+        "ocr": 1.1009584669955075
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.768473816016922
+    },
+    {
+        "classify": [
+            0.894393473980017
+        ],
+        "description": [
+            0.9798923670023214
+        ],
+        "ocr": 1.1733693539863452
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.696862946002511
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.6357527500076685
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.87456452898914
+    },
+    {
+        "classify": [
+            0.8403680810006335
+        ],
+        "description": [
+            0.9436264730175026
+        ],
+        "ocr": 1.2122094930091407
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.469125306000933
+    },
+    {
+        "classify": [
+            0.617758277017856
+        ],
+        "description": [
+            1.007034915004624
+        ],
+        "ocr": 0.8180791899794713
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.162026509002317
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.2717148730007466
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.42072840599576
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.044957195001189
+    },
+    {
+        "classify": [
+            0.6652337090054061
+        ],
+        "description": [
+            0.9655251999793109
+        ],
+        "ocr": 0.8248731940111611
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.498125414014794
+    },
+    {
+        "classify": [
+            0.6201467599894386
+        ],
+        "description": [
+            0.9673323170281947
+        ],
+        "ocr": 0.8148050879826769
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.4344286090054084
+    },
+    {
+        "classify": [
+            0.6698652819904964
+        ],
+        "description": [
+            1.0187140349880792
+        ],
+        "ocr": 0.8178287670016289
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.173842301010154
+    },
+    {
+        "classify": [
+            0.6210355880029965
+        ],
+        "description": [
+            0.9587283659784589
+        ],
+        "ocr": 0.8198911869840231
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.7735989399952814
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.115331649023574
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 2.967566985025769
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.537831248017028
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 2.4547912949929014
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.8095421830075793
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.4613090800121427
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.657780521985842
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.2647964079806115
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.0833512490207795
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.067939061991638
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 6.211104244022863
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 7.949991183006205
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.1239234280074015
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 2.2892379219993018
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.1869214620091952
+    }
+]

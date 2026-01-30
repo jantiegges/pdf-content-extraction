@@ -1,0 +1,124 @@
+[
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.681184899993241
+    },
+    {
+        "classify": [
+            0.8529289740254171
+        ],
+        "description": [
+            0.7083831359923352
+        ],
+        "ocr": 2.196395199978724
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.500116204988444
+    },
+    {
+        "classify": [
+            0.5160856950096786
+        ],
+        "description": [
+            1.2256511710002087
+        ],
+        "ocr": 1.099630648008315
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.493976196012227
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 1.4498493830033112
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.199730257008923
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.820804330025567
+    },
+    {
+        "classify": [
+            0.542624796013115
+        ],
+        "description": [
+            99.38267065701075
+        ],
+        "ocr": 0.7571436669968534
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.5380050679959822
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.505506955989404
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.854399669013219
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.1420316680159885
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 2.825448688992765
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.852143983007409
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.204071615997236
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.150750661996426
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.653849255002569
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 4.863637151982402
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.721262792998459
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 3.550347294018138
+    },
+    {
+        "classify": [],
+        "description": [],
+        "ocr": 5.106484671996441
+    }
+]

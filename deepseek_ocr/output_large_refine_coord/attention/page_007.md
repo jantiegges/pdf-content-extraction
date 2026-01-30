@@ -1,0 +1,7 @@
+<|ref|>sub_title<|/ref|><|det|>[[21, 24, 607, 75]]<|/det|>
+## Saliency Maps and Saliency Modeling
+
+<|ref|>text<|/ref|><|det|>[[113, 130, 904, 430]]<|/det|>
+- Data efficiency: How does the brain efficiently process visual scene understanding from massive retinal input (≈ 10 to 100 million bits/s)?- Attention mechanisms highlight such relevant (salient) regions and filters what regions to store and analyse in more detail- Eye-tracking has been used since the 1940s to study human attention- Yarbus (1967) [12]: Distribution of eye fixations is dependent on the questions asked about a presented scenery (task-specific saliency maps)
+
+![<|ref|>title<|/ref|><|det|>[[21, 25, 608, 75]]<|/det|> # Saliency Maps and Saliency Modeling <|ref|>text<|/ref|><|det|>[[115, 134, 901, 206]]<|/det|> Data efficiency: How does the brain efficiently process visual scene understanding from massive retinal input (≈10 to 100 million bits/s)? <|ref|>text<|/ref|><|det|>[[115, 224, 862, 295]]<|/det|> Attention mechanisms highlight such relevant (salient) regions and filters what regions to store and analyse in more detail <|ref|>text<|/ref|><|det|>[[115, 312, 895, 345]]<|/det|> Eye-tracking has been used since the 1940s to study human attention <|ref|>text<|/ref|><|det|>[[115, 360, 910, 431]]<|/det|> Yarbus (1967) [12]: Distribution of eye fixations is dependent on the questions asked about a presented scenery (task-specific saliency maps) <|ref|>image<|/ref|><|det|>[[145, 444, 900, 900]]<|/det|>](images/page_007_img_0.jpg)

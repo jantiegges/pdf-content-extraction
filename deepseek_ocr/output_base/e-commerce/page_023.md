@@ -1,0 +1,22 @@
+<|ref|>sub_title<|/ref|><|det|>[[29, 39, 390, 140]]<|/det|>
+### 3.1 BUSINESS MODEL CANVAS
+KEY ACTIVITIES (I) 
+
+![](images/page_023_img_0.jpg)
+
+ 
+
+<|ref|>sub_title<|/ref|><|det|>[[505, 680, 639, 710]]<|/det|>
+KEY QUESTIONS 
+
+<|ref|>text<|/ref|><|det|>[[505, 725, 884, 755]]<|/det|>
+- What key activities do our value proposition require? 
+
+<|ref|>text<|/ref|><|det|>[[505, 769, 705, 799]]<|/det|>
+- Our distribution channels? 
+
+<|ref|>text<|/ref|><|det|>[[505, 814, 685, 844]]<|/det|>
+- Customer relationships? 
+
+<|ref|>text<|/ref|><|det|>[[505, 859, 653, 889]]<|/det|>
+- Revenue streams?
